@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Law Firm Backups in BC: A Practical Guide | Clearpine</title>
+<meta name="description" content="What a small BC law firm needs to back up, why &quot;it's in the cloud&quot; isn't enough, how to protect trust accounting data from ransomware and test a restore.">
+<link rel="canonical" href="https://clearpinetech.ca/blog/law-firm-backup-bc">
+
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="theme-color" content="#123b2f">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Clearpine Technologies">
+<meta property="og:locale" content="en_CA">
+<meta property="og:url" content="https://clearpinetech.ca/blog/law-firm-backup-bc">
+<meta property="og:title" content="How Should a Small BC Law Firm Back Up Client Files?">
+<meta property="og:description" content="What a small BC law firm needs to back up, why &quot;it's in the cloud&quot; isn't enough, how to protect trust accounting data from ransomware and test a restore.">
+<meta property="og:image" content="https://clearpinetech.ca/img/og-clearpine.png">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/css/styles.css" as="style">
+<link rel="stylesheet" href="/css/styles.css">
+<script defer src="/js/main.js"></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://clearpinetech.ca/" },
+        { "@type": "ListItem", "position": 2, "name": "Insights", "item": "https://clearpinetech.ca/blog/" },
+        { "@type": "ListItem", "position": 3, "name": "How should a small BC law firm back up client files?", "item": "https://clearpinetech.ca/blog/law-firm-backup-bc" }
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://clearpinetech.ca/blog/law-firm-backup-bc#article",
+      "headline": "How should a small BC law firm back up client files?",
+      "description": "What a small BC law firm needs to back up, why \"it's in the cloud\" isn't enough, how to protect trust accounting data from ransomware and test a restore.",
+      "url": "https://clearpinetech.ca/blog/law-firm-backup-bc",
+      "mainEntityOfPage": { "@type": "WebPage", "@id": "https://clearpinetech.ca/blog/law-firm-backup-bc" },
+      "datePublished": "2026-11-29",
+      "dateModified": "2026-11-29",
+      "inLanguage": "en-CA",
+      "image": "https://clearpinetech.ca/img/og-clearpine.png",
+      "author": { "@id": "https://clearpinetech.ca/#organization" },
+      "publisher": { "@id": "https://clearpinetech.ca/#organization" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "We use Clio. Do we still need our own backup?", "acceptedAnswer": {"@type": "Answer", "text": "Clio and similar platforms run their own backups to protect their service, but those backups exist to restore the platform, not to undo a mistake or an attack on your account. Keep regular exports of your own data, back up the email and documents that sit outside the platform, and ask the vendor how a single-matter restore would work."}},
+        {"@type": "Question", "name": "Isn't Microsoft 365 already backed up by Microsoft?", "acceptedAnswer": {"@type": "Answer", "text": "Microsoft keeps the service running and offers recycle bins, version history and retention policies, but those are time-limited and can be changed or bypassed by an administrator account, including a compromised one. Many firms add a separate backup of mail, OneDrive and SharePoint stored outside their tenant."}},
+        {"@type": "Question", "name": "Is a USB drive in the office enough?", "acceptedAnswer": {"@type": "Answer", "text": "No. A drive that stays connected can be encrypted by ransomware along with everything else, and a drive that stays in the office is lost in a fire or break-in. It can be one of your copies, but you also need an off-site copy that can't be changed or deleted for a set period."}},
+        {"@type": "Question", "name": "How often should a law firm test its backups?", "acceptedAnswer": {"@type": "Answer", "text": "Restore a few files and an email monthly, restore the accounting database quarterly, and run a full recovery exercise once a year. Write down the results so you can show it was done."}},
+        {"@type": "Question", "name": "What does managed IT support cost for a law firm?", "acceptedAnswer": {"@type": "Answer", "text": "Our managed IT support is $95 per user per month, with a minimum of 5 users and a 1-year agreement, delivered remotely during business hours. Microsoft 365 licences, after-hours support and on-site visits are billed separately; on-site visits are free if the problem can't be fixed remotely. Our guide to IT support costs for a law firm in BC has example budgets."}},
+        {"@type": "Question", "name": "Can you check whether our firm's backups would actually work?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Our free IT assessment is free with no obligation, on site at any location within 300 km of Abbotsford, or remote. It can include mapping where your client files, email and accounting data live and reviewing how each is backed up. See IT support for law firms for what ongoing support covers, and our cyber incident response guide for BC law firms for what to do if something has already gone wrong."}}
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/">
+      <svg class="brand-mark" viewBox="0 0 40 40" role="img" aria-label="Clearpine Technologies logo" xmlns="http://www.w3.org/2000/svg">
+        <rect width="40" height="40" rx="9" fill="#123b2f"/>
+        <path d="M20 8l6.5 11h-3.6L27 26.5h-4.4L20 32l-2.6-5.5H13L17.1 19h-3.6L20 8z" fill="#2d8a6b"/>
+        <rect x="18.7" y="27" width="2.6" height="6" rx="1.1" fill="#c9a227"/>
+      </svg>
+      <span class="brand-text">
+        <span class="brand-name">Clearpine</span>
+        <span class="brand-tag">Technologies</span>
+      </span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu">☰</button>
+    <nav class="site-nav" id="site-nav" aria-label="Primary">
+      <ul>
+        <li><a href="/services">Services</a></li>
+        <li><a href="/industries">Industries</a></li>
+        <li><a href="/projects">Case studies</a></li>
+        <li><a href="/capabilities">Capabilities</a></li>
+        <li><a href="/about">About</a></li>
+        <li class="nav-phone"><a href="tel:+12362583060">(236) 258-3060</a></li>
+        <li><a class="btn btn-primary" href="/contact">Contact us</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-header">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="/">Home</a></li>
+          <li><a href="/blog/">Insights</a></li>
+          <li>How should a small BC law firm back up client files?</li>
+        </ol>
+      </nav>
+      <h1>How should a small BC law firm back up client files?</h1>
+      <p class="post-meta">Law firms &middot; <time datetime="2026-11-29">29 November 2026</time></p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <article class="post-content">
+
+<p>Ask a small law firm whether its files are backed up and the answer is usually "yes, it's all in the cloud". Often that's partly true. Matter documents sit in Clio or SharePoint, email is in Microsoft 365, and the accounting system has a backup option someone switched on years ago. What's usually missing is a single answer to the question that matters: if a lawyer's mailbox was wiped, the office computer holding the accounting data died, or ransomware encrypted the shared drive on a Friday afternoon, what exactly could the firm get back, how old would it be, and how long would it take? This guide walks a sole practitioner or small firm through answering that question. It is general technical information, not legal advice. The Law Society of BC, your professional liability insurer and your own counsel can confirm what applies to your practice.</p>
+
+<h2>Why backups matter more for a law firm than for most small offices</h2>
+<p>Every small business needs backups, but a law practice has a few extra reasons to get them right:</p>
+<ul>
+  <li><strong>You hold other people's information.</strong> Lawyers in BC owe clients a duty of confidentiality under the Law Society of BC's <em>Code of Professional Conduct</em>, and the Law Society's guidance on technology and cloud computing expects lawyers to take reasonable steps to protect client information, which includes not losing it. <!-- TODO owner: confirm and link the current Law Society of BC cloud computing / technology guidance and any rule on file retention to cite here. --></li>
+  <li><strong>Records have to be kept for years.</strong> Closed files, trust records and accounting records have to remain available long after a matter ends. A backup plan that only covers the last 30 days doesn't help when a former client calls about a file from six years ago. <!-- TODO owner: confirm the current Law Society of BC retention periods for trust and accounting records before stating any figure. --></li>
+  <li><strong>Deadlines don't move.</strong> A limitation date or a court filing deadline doesn't care that your server is down. Recovery time matters as much as recovery itself.</li>
+  <li><strong>Law firms are targeted.</strong> Firms handle trust funds, real estate closings and confidential documents, which makes them attractive to ransomware groups and payment fraudsters. A ransomware attack that also deletes your backups is the scenario your plan has to survive.</li>
+</ul>
+
+<h2>Step 1: list every place client and firm data lives</h2>
+<p>Before deciding how to back anything up, write down where everything actually is. In a typical small BC firm that list looks something like this:</p>
+<ol>
+  <li><strong>Practice-management software.</strong> A cloud platform such as Clio, Actionstep or LEAP, or a locally installed product on an office computer or server.</li>
+  <li><strong>Accounting and trust accounting.</strong> Sometimes inside the practice-management system, sometimes a separate program. Locally installed products such as PCLaw keep their database on an office machine, which makes that machine the single most important thing in the office to back up.</li>
+  <li><strong>Documents.</strong> A shared drive on a server or NAS, SharePoint or OneDrive in Microsoft 365, the practice software's own document storage, or a dedicated document management system. Many firms have a mix, plus "temporary" folders on desktops that became permanent.</li>
+  <li><strong>Email.</strong> Usually Microsoft 365 or Google Workspace. For many lawyers the mailbox is the real file: instructions, correspondence and attachments that were never saved anywhere else.</li>
+  <li><strong>Scans and dictation.</strong> Scanner destination folders, dictation files and transcriptions, often on one assistant's computer.</li>
+  <li><strong>Precedents and templates.</strong> Years of drafting that live in one folder and would be painful to rebuild.</li>
+  <li><strong>Laptops and home computers.</strong> Anything saved locally by a lawyer working from home or court.</li>
+  <li><strong>Phones.</strong> Texts and photos from clients. Decide as a firm whether these belong in the file, and if so, get them out of the phone and into the matter.</li>
+</ol>
+<p>Next to each item, note who owns it, how much data there is and whether it's backed up today. Most firms find at least one gap on the first pass, usually local accounting data, a desktop folder or email.</p>
+
+<h2>Step 2: understand what "it's in the cloud" does and doesn't cover</h2>
+<p>Cloud services are generally reliable. The vendor is far less likely to lose a data centre than you are to lose an office computer. But cloud platforms protect against <em>their</em> failures, not against yours. They work on a shared-responsibility model:</p>
+<ul>
+  <li><strong>The vendor protects the platform.</strong> Hardware failures, data-centre outages and their own disaster recovery.</li>
+  <li><strong>You protect your use of it.</strong> If a user deletes a matter folder, a compromised account deletes a mailbox, a sync tool overwrites good files with encrypted ones, or a former staff member removes documents on the way out, the platform will usually do exactly what it was told.</li>
+</ul>
+<p>Microsoft 365 is the common example. The recycle bins, version history and retention settings are useful, but they are time-limited and configurable, and an administrator account (or an attacker using one) can change or bypass them. That's why many firms add a separate, third-party backup of Microsoft 365 mail, OneDrive and SharePoint, stored outside the tenant it protects. Ask the same question of your practice-management vendor: what does their backup cover, can they restore one matter or only the whole account, and how long does it take? <!-- TODO owner: confirm which Microsoft 365 backup product the team deploys, if any, before naming one. --></p>
+<p>Our article on <a href="/blog/clio-law-society-bc-security">whether Clio is secure enough for Law Society of BC rules</a> covers the due-diligence questions to ask any cloud practice-management vendor, including backups and export.</p>
+
+<h2>Step 3: decide how much you can afford to lose</h2>
+<p>Two numbers shape the whole plan. Agree them with the lawyers, not just the IT provider:</p>
+<ul>
+  <li><strong>Recovery point:</strong> how much recent work you could afford to redo. If the answer is "an afternoon", a nightly backup of the shared drive isn't enough.</li>
+  <li><strong>Recovery time:</strong> how long you could operate without a system. Most firms can work without the precedent library for a day; very few can be without email and the accounting data on a closing day.</li>
+</ul>
+<p>Set different targets for different systems. Trust accounting data and active matter documents usually need the tightest targets. Closed files can take longer to bring back, as long as they come back.</p>
+
+<h2>Step 4: follow 3-2-1, with one copy ransomware can't reach</h2>
+<p>The familiar 3-2-1 rule is a good starting point: three copies of the data, on two different kinds of storage, with one copy off site. For a law firm today, add one more requirement: at least one copy must be <strong>immutable or offline</strong>, meaning it can't be changed or deleted for a set period, even by someone holding an administrator password.</p>
+<p>That last point matters because modern ransomware doesn't just encrypt files. Attackers look for backup consoles, NAS devices and connected USB drives and delete or encrypt those first. A backup drive permanently plugged into the server, or a NAS that every staff computer can write to, is likely to be encrypted along with everything else.</p>
+<p>A practical layout for a small firm might be:</p>
+<ul>
+  <li>A local backup for fast restores of the office server or the computer that holds accounting data.</li>
+  <li>An off-site, immutable copy with a cloud backup provider, held for long enough to cover an attack you don't notice for a few weeks.</li>
+  <li>A separate backup of Microsoft 365 or Google Workspace, as described above.</li>
+  <li>Regular exports from cloud practice-management software, kept in the firm's own storage and included in the backup.</li>
+</ul>
+<p>If your firm cares where backups are stored, ask each provider where their data centres are, and write down the answer. Some firms prefer Canadian storage for client data; whether that is required for your practice is a question for the Law Society's guidance and your own advisors rather than your IT provider.</p>
+
+<h2>Step 5: protect the accounting and trust data on its own schedule</h2>
+<p>Trust accounting records deserve their own line in the plan. Whatever product you use:</p>
+<ul>
+  <li><strong>Back it up separately and more often.</strong> If accounting runs on a local database, back up that database specifically, using the method the vendor supports, rather than relying on a copy of the folder taken while the program is open.</li>
+  <li><strong>Keep month-end and year-end copies.</strong> Being able to restore to the state just after a reconciliation is valuable when you need to investigate a discrepancy.</li>
+  <li><strong>Restore it somewhere safe and check it opens.</strong> A backup of an accounting database that won't open is a common and nasty surprise.</li>
+  <li><strong>Control who can delete backups.</strong> The bookkeeper needs to use the system; they don't need the ability to erase its backups.</li>
+</ul>
+<p>Our page on <a href="/industries/law-firms#trust-accounting">protecting your trust accounting system</a> covers the security side: named logins, multi-factor authentication and a clean computer for releasing funds.</p>
+
+<h2>Step 6: don't forget email and laptops</h2>
+<p>Email is where many small-firm backup plans quietly fail. If a lawyer files important correspondence by leaving it in the inbox, the mailbox is part of the client file and needs to be backed up and retained like one. The safer long-term habit is filing email to the matter, which our <a href="/industries/law-firms#document-management">document management</a> section explains.</p>
+<p>Laptops are the other gap. A lawyer who drafts on a laptop at home, in court or on a ferry may have the only copy of a document on that machine. The simplest fix is to make local storage unnecessary: documents saved straight to the firm's document store, with known folders redirected so nothing important lives only on the device. Then encrypt the laptop so a lost one is an inconvenience rather than a privacy breach.</p>
+
+<h2>Step 7: test restores, and write down what happened</h2>
+<p>A backup isn't proven until you've restored from it. "The job completed successfully" only tells you the software believes it copied something. Our article on <a href="/blog/backups-probably-not-working">why backups quietly fail</a> covers the usual reasons. A sensible testing routine for a small firm:</p>
+<ol>
+  <li><strong>Monthly:</strong> restore a handful of documents from a real matter, an old email, and confirm they open.</li>
+  <li><strong>Quarterly:</strong> restore the accounting database to a test location and confirm it opens and the balances match the date you restored to.</li>
+  <li><strong>Yearly:</strong> run a full "the office server is gone" or "the Microsoft 365 account is compromised" exercise, and time how long it actually takes to be working again.</li>
+</ol>
+<p>Write down the date, what was restored, how long it took and anything that went wrong. That record is useful to you, and it is good evidence of the reasonable care that the Law Society, your insurer and your clients would expect if something did go wrong.</p>
+
+<h2>Closed files, retention and leaving a vendor</h2>
+<p>Backups and archives aren't the same thing. A backup lets you go back to how things were recently; an archive keeps closed files available for as long as you are required, or choose, to keep them. Decide where closed matters go, how they are kept readable, and who can retrieve them. When a file reaches the end of its retention period, destroy it deliberately, including copies in backups where practical, rather than letting it linger forever.</p>
+<p>Plan for leaving your practice-management vendor before you need to. Find out what an export contains (documents, notes, time entries, trust ledgers), what format it comes in and whether you could actually read it without the vendor's software. Run one export now and keep it. If you're also thinking about firm continuity, make sure someone other than you knows where the backups are and how to reach them. <!-- TODO owner: confirm whether to reference Law Society of BC guidance on practice continuity or designated replacement lawyers here. --></p>
+
+<h2>A law firm backup checklist</h2>
+<ul>
+  <li>Every system holding client or firm data is listed, with an owner and a backup method.</li>
+  <li>Recovery point and recovery time targets are agreed for each system, with trust accounting and active matters first.</li>
+  <li>Three copies, two kinds of storage, one off site, and one copy that is immutable or offline.</li>
+  <li>Microsoft 365 or Google Workspace mail, OneDrive and SharePoint are backed up outside the tenant.</li>
+  <li>Practice-management data is exported regularly and the export is backed up.</li>
+  <li>Accounting data is backed up on its own schedule, with month-end and year-end copies.</li>
+  <li>Only a small number of named administrators can change or delete backups, and they use multi-factor authentication.</li>
+  <li>Laptops save to the firm's document store and are encrypted.</li>
+  <li>Restore tests are scheduled, done and recorded.</li>
+  <li>Closed-file archiving and destruction are defined, and someone besides the principal can find the backups.</li>
+</ul>
+
+<h2>Frequently asked questions</h2>
+<h3>We use Clio. Do we still need our own backup?</h3>
+<p>Clio and similar platforms run their own backups to protect their service, but those backups exist to restore the platform, not to undo a mistake or an attack on your account. Keep regular exports of your own data, back up the email and documents that sit outside the platform, and ask the vendor how a single-matter restore would work.</p>
+<h3>Isn't Microsoft 365 already backed up by Microsoft?</h3>
+<p>Microsoft keeps the service running and offers recycle bins, version history and retention policies, but those are time-limited and can be changed or bypassed by an administrator account, including a compromised one. Many firms add a separate backup of mail, OneDrive and SharePoint stored outside their tenant.</p>
+<h3>Is a USB drive in the office enough?</h3>
+<p>No. A drive that stays connected can be encrypted by ransomware along with everything else, and a drive that stays in the office is lost in a fire or break-in. It can be one of your copies, but you also need an off-site copy that can't be changed or deleted for a set period.</p>
+<h3>How often should a law firm test its backups?</h3>
+<p>Restore a few files and an email monthly, restore the accounting database quarterly, and run a full recovery exercise once a year. Write down the results so you can show it was done.</p>
+<h3>What does managed IT support cost for a law firm?</h3>
+<p>Our managed IT support is $95 per user per month, with a minimum of 5 users and a 1-year agreement, delivered remotely during business hours. Microsoft 365 licences, after-hours support and on-site visits are billed separately; on-site visits are free if the problem can't be fixed remotely. Our guide to <a href="/blog/law-firm-it-support-cost-bc">IT support costs for a law firm in BC</a> has example budgets. <!-- TODO owner: confirm whether backup storage or a Microsoft 365 backup service is included in the per-user price or billed separately before stating either. --></p>
+<h3>Can you check whether our firm's backups would actually work?</h3>
+<p>Yes. Our <a href="/free-it-assessment">free IT assessment</a> is free with no obligation, on site at any location within 300 km of Abbotsford, or remote. It can include mapping where your client files, email and accounting data live and reviewing how each is backed up. See <a href="/industries/law-firms">IT support for law firms</a> for what ongoing support covers, and our <a href="/blog/law-firm-cyber-incident-response-bc">cyber incident response guide for BC law firms</a> for what to do if something has already gone wrong.</p>
+
+      </article>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="cta">
+        <h2>Not sure your firm's backups would survive ransomware?</h2>
+        <p>Book a free IT assessment and we'll map where your client files, email and accounting data live and check that each can actually be restored.</p>
+        <div class="cta-actions">
+          <a class="btn btn-light" href="/free-it-assessment">Book a free IT assessment</a>
+          <a class="btn btn-light" href="tel:+12362583060">Call (236) 258-3060</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4>Clearpine Technologies</h4>
+        <p>Managed IT, cybersecurity and infrastructure deployment for Canadian clinics and public sector. Abbotsford, British Columbia.</p>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="/services#managed-it">Managed IT support</a></li>
+          <li><a href="/free-it-assessment">Free IT assessment</a></li>
+          <li><a href="/services#cybersecurity">Cybersecurity</a></li>
+          <li><a href="/services#deployment">Hardware deployment</a></li>
+          <li><a href="/services#project-management">Project management</a></li>
+          <li><a href="/services#additional">Additional services</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="/industries">Industries</a></li>
+          <li><a href="/projects">Case studies</a></li>
+          <li><a href="/capabilities">Capabilities statement</a></li>
+          <li><a href="/about">About us</a></li>
+          <li><a href="/blog/">Insights</a></li>
+          <li><a href="/contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+12362583060">(236) 258-3060</a></li>
+          <li><a href="mailto:info@clearpinetech.ca">info@clearpinetech.ca</a></li>
+          <li>Abbotsford, BC, Canada &middot; <a href="https://maps.app.goo.gl/QUKnd2QTRrVnYjWF9" rel="noopener">Google Maps</a></li>
+          <li><a href="https://g.page/r/CSSKcdn393goEBM/review" rel="noopener">Leave us a Google review</a></li>
+          <li>Serving the Fraser Valley,<br>Lower Mainland &amp; Canada-wide</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span data-year>2026</span> Clearpine Technologies Inc. All rights reserved.</span>
+      <span>Corporation number 1818348-1 &middot; BC registration A0143401</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

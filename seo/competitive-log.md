@@ -25,3 +25,12 @@ Owned by the **Daily SEO, competitive keywords** routine. Vertical (clinic/law) 
   - Checked pricing on all three pages matches main ($95/user/mo, min 5 users, 1-year term, custom billing under 5 users).
 - Target keywords now covered: best MSP Lower Mainland, small business IT support, business IT support BC, managed IT services Lower Mainland, managed service provider BC, MSP Fraser Valley, managed IT services cost BC, cybersecurity services small business BC.
 - Next steps (once this branch merges): strengthen `/locations/chilliwack` (top Search Console query); `/services/microsoft-365`; `/services/co-managed-it`. Owner: Clutch profile and Google Business Profile reviews for "best MSP" / "near me" queries.
+
+## 2026-11-29
+- Audit: 0 errors at start (on `main`); 0 errors at end (98 pages).
+- **Pipeline still stuck.** The 2026-11-27 consolidation branch (`kind-cray-yz7ztx`) was never opened as a PR, and the 2026-11-28 run (`kind-cray-tgdqb6`) didn't see it and rebuilt `/business-it-support` again from scratch. None of this routine's pages are on `main` yet.
+- Rebuilt the consolidation on top of today's `main` on `claude/kind-cray-kmspv1`: `/business-it-support` (+ MSP checklist), `/managed-it-services`, `/blog/managed-it-services-cost-bc`, `/services/cybersecurity` (cherry-picked from `yz7ztx`), plus `llms.txt` from `tgdqb6`, updated to list the new pages. Resolved blog-index and sitemap conflicts with the vertical routine's 11-27/11-28 posts, keeping both.
+- New content: `/managed-it-services` gets an "Outsourcing your IT department" section (`#outsourced-it`) and a matching FAQ (visible + FAQPage JSON-LD), for the outsourced IT department / IT outsourcing BC keywords. Owner-confirmed pricing only.
+- Fix: broken anchor `/business-it-support#choosing-an-msp` → `#choosing`.
+- Sitemap lastmod bumped for every page touched.
+- Next steps (once merged): strengthen `/locations/chilliwack` (top Search Console query); `/services/microsoft-365`; `/services/co-managed-it`. Owner: open a PR for this branch (or let this routine open PRs), then delete the old `claude/kind-cray-*` branches; Clutch profile and Google Business Profile reviews for "best MSP" / "near me" queries.

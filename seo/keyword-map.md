@@ -78,7 +78,7 @@ Priority: A = build first, B = next, C = later. Status: `todo` / `done (URL)`.
 | IT support Chilliwack, managed IT services Chilliwack, managed service provider Chilliwack | `/locations/chilliwack` (strengthen) | A | todo |
 | IT services Vancouver, managed IT Vancouver | `/locations/vancouver` (strengthen) | B | todo |
 | IT support Burnaby / Richmond / Coquitlam / Delta | strengthen existing or add when content is unique | C | todo |
-| outsourced IT department, IT outsourcing BC | `/managed-it-services` section + blog | B | todo |
+| outsourced IT department, IT outsourcing BC | `/managed-it-services#outsourced-it` section + FAQ; blog later | B | partly done (section 2026-11-29) |
 
 ### 2. Service-specific (high commercial intent)
 | Keywords | Target page | Pri | Status |

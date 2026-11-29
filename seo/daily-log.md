@@ -221,6 +221,15 @@
 - Target keywords: counsellor home office security BC, therapist working from home privacy, secure telehealth home office, PIPA home office counselling.
 - Next steps: optometry blog post (backing up OCT/retinal image archives); physiotherapy-specific page or post; stale lastmods on `emr-backup-best-practices-bc-clinics` and `it-requirements-new-law-firm-bc`; owner to resolve TODOs.
 
+## 2026-11-13 (second run, PR #84)
+- Audit: 0 errors at start (39 warnings, mostly lastmod/long titles on pages owned by other routines); 0 errors at end (39 warnings).
+- New blog post `/blog/law-firm-remote-work-security-bc` (~1,900 words): "Remote work security for BC law firms: a practical checklist". Covers firm-issued vs personal devices, full-disk encryption and device management, MFA, VPN/remote desktop vs cloud access (never exposing RDP), home network baseline, printing/paper/confidential calls, keeping files out of personal accounts, backups outside the practice platform, lost-device and departing-staff steps, a one-page policy, checklist and FAQ. Owner-confirmed pricing/assessment facts only; no statistics. TODO owner comments: specific Law Society of BC remote-work/cloud resources to link, notification guidance, and whether encryption/device management/endpoint protection are included in the $95 plan.
+- Added to `blog/index.html` (list + JSON-LD) and `sitemap.xml`; linked from `/industries/law-firms` and the law-firm email-security post.
+- Fix: `/blog/law-firm-email-security-bc` linked to itself with "vetting cloud practice software" anchor text; now points to `/blog/clio-law-society-bc-security`.
+- Sitemap lastmod bumped for blog index, law-firms and the email-security post.
+- Target keywords: law firm remote work security BC, lawyers working from home confidentiality, law firm VPN/laptop encryption, Law Society BC remote work.
+- Next steps: link the remote-work post from Vancouver/Surrey location pages; optometry blog post (backing up OCT/retinal image archives); counselling home-office post; `five-clinic-security-gaps` stale lastmod/review; owner to resolve TODOs.
+
 ## 2026-11-15
 - Audit: 0 errors at start (40 warnings, mostly lastmod); 0 errors at end (39 warnings).
 - New blog post `/blog/optometry-image-backup-bc` (~2,200 words): "How to back up OCT and retinal images in an optometry clinic". Seven steps (map where each device stores originals vs what reaches the EMR, set loss/restore targets, 3-2-1 with an immutable/offline off-site copy, back up the vendor imaging database and image store together per vendor guidance, keep originals off capture computers and segment them, plan for archive growth vs retention, restore-test with a real scan), vendor question list, checklist, FAQ. Owner-confirmed pricing/assessment facts only; no statistics, storage sizes or vendors named. TODO owner comments: College of Optometrists of BC retention guidance, preferred backup platform/Canadian off-site target, whether backup storage is included in the per-user price.
@@ -261,6 +270,20 @@
 - Sitemap: bumped lastmod for law-firms, dental, allied-health and veterinary.
 - Target keywords: law firm trust accounting security, trust account fraud prevention BC lawyers, law firm document management BC, PCLaw backup, IT support for law firms BC.
 - Next steps: blog post on the Law Society of BC cloud-computing checklist; blog post on law-firm document management (SharePoint vs DMS for small BC firms); deepen `/industries/medical-clinics` with an EMR-specific section (OSCAR Pro, Accuro, PS Suite, Med Access hosting models); owner to resolve TODOs.
+
+## 2026-11-21
+- Audit: 0 errors at start (36 warnings, all on pages owned by other routines or older non-vertical pages); 0 errors at end (36 warnings, 84 pages).
+- Deepened `/industries/medical-clinics` (~1,200 → ~1,960 words of body content), following the 2026-11-19 next step:
+  - "Your EMR's hosting model decides what your IT has to cover" (`#emr-hosting`): vendor-hosted cloud EMR (what the clinic still owns: accounts/MFA, charting devices, internet redundancy, scanners/printers/e-fax/downloads, vendor backup and data-export questions), EMR on a local server (vendor-coordinated patching, vendor-supported database backups with restore tests, VPN/MFA instead of open RDP, UPS and physical security, planning a move to hosted), third-party hosting (contract questions), and provincial-system connections (PharmaNet/CareConnect, stated generically). OSCAR Pro, Accuro, PS Suite and Med Access are named only as examples; no claim is made about which hosting model each product uses. The EMR bullet now links to the section.
+  - "Physicians, locums and shared workstations" (`#locums`): locum checklist with end-dated access, private switching on shared computers, personal-device rule, quarterly access review.
+  - "What managed IT costs" (`#pricing`): owner-confirmed pricing and free-assessment facts only.
+  - Four new FAQs (visible + FAQPage JSON-LD): cloud EMR responsibilities, locum access, cost, on-site assessment.
+  - CTAs: in-body "Book a free IT assessment" + "Call (236) 258-3060"; the bottom CTA now leads with "Book a free IT assessment" (was call + contact).
+  - TODO owner comments: which EMR products/hosting models the team has supported; PharmaNet/CareConnect experience; how part-time physicians, locums and shared front-desk logins count as users.
+- Fix: the secondary "Call" button on `/industries/law-firms` (and the new one on medical-clinics) used the unstyled class `btn-ghost`; changed to the existing `btn-outline`.
+- Sitemap: bumped lastmod for medical-clinics and law-firms.
+- Target keywords: IT support for medical clinics BC, EMR hosting cloud vs server clinic, OSCAR Pro / Accuro IT support, locum EMR access, managed IT cost medical clinic.
+- Next steps: blog post on the Law Society of BC cloud-computing checklist; blog post on law-firm document management (SharePoint vs DMS for small BC firms); blog post "Moving your clinic's EMR from a local server to the cloud" (link from `#emr-hosting`); owner to resolve TODOs.
 
 ## 2026-11-23
 - Audit: 0 errors at start (36 warnings, all on pages owned by other routines or older non-vertical pages); 0 errors at end.

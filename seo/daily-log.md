@@ -316,3 +316,15 @@
 - Added to `blog/index.html` (list + JSON-LD) and `sitemap.xml`. Linked from `/industries/law-firms` (backup bullet), `/blog/clio-law-society-bc-security` (checklist), `/blog/law-firm-it-support-cost-bc` (provider questions) and `/blog/law-firm-cyber-incident-response-bc` (plan section); dateModified and lastmod bumped for all, plus the blog index.
 - Target keywords: law firm backup BC, how to back up client files lawyer, Clio backup, Microsoft 365 backup law firm, PCLaw backup, ransomware backup law firm, trust accounting data backup.
 - Next steps: once #99 merges, link the medical-clinic cost post from `/industries/medical-clinics` and location healthcare lists; once #84/#101/#109 merge, cross-link them with the new backup post (document management ↔ closed-file archiving); Richmond or Coquitlam location page only with genuinely local content; chiropractic X-ray backup post; owner to resolve TODOs and close duplicate older PRs.
+
+## 2026-11-30
+- Audit: 0 errors at start (36 warnings, all on pages owned by other routines or older non-vertical pages); 0 errors at end (36 warnings, 96 pages).
+- Checked open PRs first (#84, #99, #101, #109 still open); none touch location pages.
+- Deepened `/locations/burnaby` (the location pages were all the same template with almost no local content). Added:
+  - "IT in Burnaby's office towers, town centres and business parks": strata/high-rise offices around Metrotown, Brentwood and Lougheed (checking provider reach before signing a lease, building contractor rules and elevator bookings, running your own network instead of building Wi-Fi, cellular backup internet); street-front practices in the Heights and Edmonds; business parks and light industrial.
+  - "Burnaby clinics" and "Burnaby law offices" subsections under the healthcare/legal list, linking `/blog/multidisciplinary-clinic-shared-it-bc`, `/blog/law-firm-backup-bc` and (in the guides line) `/blog/medical-clinic-it-support-cost-bc`.
+  - Two new FAQs (visible + FAQPage JSON-LD): when to involve IT in a tower move; whether building-provided Wi-Fi is good enough for a clinic.
+  - Meta/OG description rewritten with local terms (136 chars). TODO owner comments: Burnaby clients that can be mentioned by type; confirm the law-firm practice areas listed.
+- Sitemap: bumped lastmod for `/locations/burnaby`.
+- Target keywords: IT support Burnaby, managed IT Burnaby clinic, Metrotown office IT, Brentwood law firm IT support, Burnaby dental office IT, office move IT Burnaby.
+- Next steps: give other location pages the same treatment with content that is really local to each city (Surrey: Surrey Memorial area and the City Centre/Newton/Cloverdale split; New Westminster: courthouse-adjacent law offices and the Royal Columbian area; Vancouver: Broadway corridor medical buildings near VGH); once #99 merges, link the medical-clinic cost post from `/industries/medical-clinics`; once #84/#101/#109 merge, cross-link law-firm posts; owner to resolve TODOs.

@@ -1,0 +1,47 @@
+# Clearpine Technologies
+
+> Managed IT support, cybersecurity, hardware deployment and IT project management
+> for small businesses, healthcare clinics, law firms and public sector organizations.
+> Based in Abbotsford, British Columbia, Canada. On-site service across the Fraser Valley
+> and Lower Mainland; remote support across Canada.
+
+Legal name: Clearpine Technologies Inc. Federally incorporated in Canada (CBCA) in 2026,
+corporation number 1818348-1, BC extraprovincial registration A0143401.
+
+## Services
+- Managed IT support: helpdesk by phone and email, endpoint management and patching, Microsoft 365 administration, backup verification with tested restores, proactive monitoring, asset and licence inventory. Written service agreement with defined response times.
+- Co-managed IT: backup for an existing in-house IT person or team (after-hours coverage, project capacity, vacation coverage).
+- Cybersecurity for small organizations.
+- Hardware deployment and infrastructure: servers, workstations, networks, firewalls.
+- IT project management.
+- Free IT assessment: no obligation, on site anywhere within 300 km of Abbotsford for any size of business, or remote.
+- Remote tech support for home users in Canada and the USA (separate service, flat fee).
+
+## Pricing
+- Managed IT support: $95 CAD per user per month, minimum 5 users, 1-year agreement. Custom billing for fewer than 5 users.
+- Included: the managed IT services above, delivered remotely during business hours.
+- Billed separately: Microsoft 365 licences, after-hours support, on-site visits. On-site visits are free if the problem can't be fixed remotely.
+
+## Industries
+Medical clinics, dental offices, optometry, allied health (physiotherapy, chiropractic, massage, counselling), veterinary clinics, law firms, small and mid-sized businesses, public sector (direct supplier or subcontractor).
+
+## Service area
+Abbotsford, Chilliwack, Mission, Langley, Surrey, Maple Ridge, Burnaby, New Westminster, Vancouver, North Vancouver and Whistler, British Columbia. Remote support Canada-wide.
+
+## Contact
+- Phone: (236) 258-3060
+- Email: info@clearpinetech.ca
+- Location: Abbotsford, BC, Canada
+- Google Maps: https://maps.app.goo.gl/QUKnd2QTRrVnYjWF9
+
+## Key pages
+- Home: https://clearpinetech.ca/
+- Services and pricing: https://clearpinetech.ca/services
+- Small business IT support: https://clearpinetech.ca/business-it-support
+- Free IT assessment: https://clearpinetech.ca/free-it-assessment
+- Industries: https://clearpinetech.ca/industries
+- Locations: https://clearpinetech.ca/locations/abbotsford
+- Home user support: https://clearpinetech.ca/home-support/
+- Guides and articles: https://clearpinetech.ca/blog/
+- About: https://clearpinetech.ca/about
+- Contact: https://clearpinetech.ca/contact

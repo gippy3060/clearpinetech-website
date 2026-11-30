@@ -336,3 +336,9 @@
 - Internal links: "Small business IT support" footer link on home, services and all 11 location pages; in-body link in the services intro. Sitemap: added the page; bumped lastmod for those pages.
 - Target keywords: business IT support Lower Mainland, small business IT support BC, IT support for small business Abbotsford/Surrey/Langley, best MSP Lower Mainland, how to choose an MSP, small business IT support cost.
 - Next steps: `/managed-it-services` pillar (MSP Lower Mainland, managed service provider BC, outsourced IT department), with distinct content from this page; "Managed IT pricing in BC" blog post; strengthen `/locations/chilliwack` and `/locations/surrey` (Search Console queries); re-check competitors weekly and refresh the keyword map (last full refresh 2026-10-09).
+
+## 2026-11-30 (AI visibility)
+- Added `/llms.txt`: plain-language summary of services, pricing, industries, service area, contact and key pages, using only facts already published on the site.
+- Checked: robots.txt already allows all crawlers (Googlebot, Google-Extended and AI crawlers are not blocked); pages are static HTML, so content is readable without JavaScript; homepage already has Organization/ProfessionalService JSON-LD.
+- Search test (2026-11-30): a web search for "Clearpine Technologies Abbotsford IT" did not return the company; results were Clutch.co directory pages, Design2Web, Kerkhoff and Plurilock. Clearpine is not listed on Clutch or Three Best Rated.
+- Owner actions: complete Google Business Profile (hours, services, service areas, photos, reviews); add business hours to the site once confirmed; create Clutch, LinkedIn company, Abbotsford Chamber and BBB listings with identical name/phone; then add those profile URLs to `sameAs` in index.html.

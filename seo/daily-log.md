@@ -328,3 +328,15 @@
 - Sitemap: bumped lastmod for `/locations/burnaby`.
 - Target keywords: IT support Burnaby, managed IT Burnaby clinic, Metrotown office IT, Brentwood law firm IT support, Burnaby dental office IT, office move IT Burnaby.
 - Next steps: give other location pages the same treatment with content that is really local to each city (Surrey: Surrey Memorial area and the City Centre/Newton/Cloverdale split; New Westminster: courthouse-adjacent law offices and the Royal Columbian area; Vancouver: Broadway corridor medical buildings near VGH); once #99 merges, link the medical-clinic cost post from `/industries/medical-clinics`; once #84/#101/#109 merge, cross-link law-firm posts; owner to resolve TODOs.
+
+## 2026-12-01
+- Audit: 0 errors at start (35 warnings, all on pages owned by other routines or older non-vertical pages); 0 errors at end (35 warnings, 97 pages).
+- Checked open PRs first (#84, #99, #101, #109 and the home-support PRs); none touch `locations/new-westminster.html`. Followed the 2026-11-30 next step.
+- Deepened `/locations/new-westminster` (it was the same template as the other location pages, with almost no local content). Added:
+  - "IT for New Westminster's courthouse, hospital and heritage districts", with subsections on downtown/courthouse-area law offices (working securely from court: encrypted firm laptops, phone hotspot rather than public Wi-Fi, offline documents, remote wipe; shared suites with separate logins and storage per firm), heritage/older buildings along Columbia Street (cabling constraints and landlord rules, planned before quoting), Sapperton/Royal Columbian (referral and results fax flow, linking `/blog/secure-efax-bc-clinics`), and Uptown/Queensborough.
+  - "New Westminster law offices" and "New Westminster clinics" subsections under the healthcare/legal list, linking `/blog/law-firm-backup-bc`, `/blog/law-firm-cyber-incident-response-bc` and `/blog/multidisciplinary-clinic-shared-it-bc`; added `/blog/medical-clinic-it-support-cost-bc` to the guides line.
+  - Two new FAQs (visible + FAQPage JSON-LD): working securely from the courthouse; IT work in older downtown buildings.
+  - Meta/OG description rewritten with local terms (143 chars). TODO owner comment: New Westminster clients that can be mentioned by type.
+- Sitemap: bumped lastmod for `/locations/new-westminster`.
+- Target keywords: IT support New Westminster, managed IT New Westminster law firm, lawyer IT support New Westminster courthouse, Sapperton clinic IT, Royal Columbian area medical office IT, Columbia Street office network.
+- Next steps: same treatment for Surrey (Surrey Memorial area, City Centre/Newton/Cloverdale) and Vancouver (Broadway corridor medical buildings near VGH); once #99 merges, link the medical-clinic cost post from `/industries/medical-clinics`; once #84/#101/#109 merge, cross-link law-firm posts; owner to resolve TODOs.

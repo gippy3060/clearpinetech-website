@@ -340,3 +340,15 @@
 - Sitemap: bumped lastmod for `/locations/new-westminster`.
 - Target keywords: IT support New Westminster, managed IT New Westminster law firm, lawyer IT support New Westminster courthouse, Sapperton clinic IT, Royal Columbian area medical office IT, Columbia Street office network.
 - Next steps: same treatment for Surrey (Surrey Memorial area, City Centre/Newton/Cloverdale) and Vancouver (Broadway corridor medical buildings near VGH); once #99 merges, link the medical-clinic cost post from `/industries/medical-clinics`; once #84/#101/#109 merge, cross-link law-firm posts; owner to resolve TODOs.
+
+## 2026-12-02
+- Audit: 0 errors at start (36 warnings, all on pages owned by other routines or older non-vertical pages); 0 errors at end (36 warnings, 98 pages).
+- Checked open PRs first (#84, #99, #101, #109 and the home-support PRs); none touch `locations/surrey.html`, and the other routines' logs show no Surrey edits. Followed the 2026-12-01 next step.
+- Deepened `/locations/surrey` (it was the shared location template with almost no local content). Added:
+  - "IT across Surrey's town centres", with subsections on City Centre / Surrey Memorial and the Jim Pattison Outpatient Care and Surgery Centre (referral/results fax flow, linking `/blog/secure-efax-bc-clinics`; new medical buildings near SkyTrain: provider availability, landlord rules, own firewall/Wi-Fi, cellular backup); Newton and the Surrey Provincial Court (working from court, shared suites); real estate and conveyancing practices (payment-redirection/wire fraud defences, linking `/blog/law-firm-email-security-bc`); multilingual front desks (personal messaging apps, practice-controlled channels, phishing in other languages); Cloverdale/Fleetwood/Guildford/South Surrey street-front practices; Campbell Heights/Port Kells/industrial Newton.
+  - "Surrey clinics" and "Surrey law offices" subsections, linking `/blog/multidisciplinary-clinic-shared-it-bc`, `/blog/emr-backup-best-practices-bc-clinics`, `/blog/law-firm-backup-bc`, `/blog/law-firm-cyber-incident-response-bc` and `/blog/clio-law-society-bc-security`; guides line now includes the medical-clinic and law-firm cost posts.
+  - Two new FAQs (visible + FAQPage JSON-LD): stopping wire fraud on real estate closings; when to involve IT in a City Centre medical-building move.
+  - Meta/OG description rewritten with local terms (150 chars). TODO owner comment: Surrey clients that can be mentioned by type.
+- Sitemap: bumped lastmod for `/locations/surrey`.
+- Target keywords: IT support Surrey, managed IT Surrey clinic, Surrey Memorial area medical office IT, Newton law firm IT support, conveyancing wire fraud Surrey, Campbell Heights warehouse network, Cloverdale dental office IT.
+- Next steps: same treatment for Vancouver (Broadway corridor medical buildings near VGH, downtown law towers) and Langley (Langley Memorial area, Willowbrook, Walnut Grove); once #99 merges, link the medical-clinic cost post from `/industries/medical-clinics`; once #84/#101/#109 merge, cross-link law-firm posts; owner to resolve TODOs.

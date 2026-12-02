@@ -1,7 +1,7 @@
 # Competitive keyword map: Lower Mainland business IT
 
 Owned by the **Daily SEO, competitive keywords** routine. That routine re-checks
-competitors each week and updates this file. Last updated: 2026-10-09.
+competitors each week and updates this file. Last updated: 2026-12-02.
 
 ## Who we're competing with (Oct 2026 snapshot)
 
@@ -55,7 +55,7 @@ fastest wins, so they come first among the A rows. Re-check monthly and replace 
 | managed service provider chilliwack | 16 | 0 | `/locations/chilliwack` | Same page; use "managed service provider" wording |
 | managed it company near me | 15 | 0 | Google Business Profile | Same as above |
 | managed it services surrey | 15 | 0 | `/locations/surrey` | Strengthen second |
-| in-house it vs managed services | 13 | 0 | `/blog/managed-it-vs-inhouse-smb` | Improve title/description to earn the click; add pricing comparison and link to `/free-it-assessment` |
+| in-house it vs managed services | 13 | 0 | `/blog/managed-it-vs-inhouse-smb` | Done 2026-12-02: new title/description, $95/user example, CTA to `/free-it-assessment`. Re-check CTR in 30 days |
 | managed it services abbotsford | 13 | 0 | `/locations/abbotsford` | Strengthen third |
 | home computer support near me | 2 | 1 | `/home-support/` | Home-support routine's area |
 
@@ -69,7 +69,7 @@ Priority: A = build first, B = next, C = later. Status: `todo` / `done (URL)`.
 | Keywords | Target page | Pri | Status |
 |---|---|---|---|
 | managed IT services Lower Mainland, managed service provider BC, MSP Fraser Valley | `/managed-it-services` (new pillar) | A | todo |
-| business IT support Lower Mainland, small business IT support BC, IT support for small business | `/business-it-support` (new pillar) | A | todo |
+| business IT support Lower Mainland, small business IT support BC, IT support for small business, best MSP Lower Mainland | `/business-it-support` (new pillar) | A | done (/business-it-support, 2026-12-02) |
 | IT company Abbotsford, IT services Abbotsford, managed IT Abbotsford | `/locations/abbotsford` (strengthen) | A | todo |
 | IT support Surrey, managed IT Surrey | `/locations/surrey` (strengthen) | A | todo |
 | IT support Langley, managed IT Langley | `/locations/langley` (strengthen) | A | todo |
@@ -106,3 +106,15 @@ Priority: A = build first, B = next, C = later. Status: `todo` / `done (URL)`.
 - Never mass-produce city-swapped pages. A city page needs local specifics (business districts, travel/onsite times from Abbotsford, local industries).
 - Healthcare and law-firm vertical keywords belong to the *Lower Mainland MSP (doctors & lawyers)* routine. Home-user keywords belong to the *home remote support* routine. Link to their pages; don't duplicate them.
 - Don't claim pricing, response times, certifications or partnerships until the owner confirms them. Mark these `<!-- TODO owner: ... -->`.
+
+## Competitive keyword log
+
+### 2026-12-02
+- Competitor check ("best MSP Lower Mainland", "small business IT support Fraser Valley/Surrey/Langley"): results dominated by Clutch city rankings (Vancouver, Burnaby, Surrey, Abbotsford, BC), GAM Tech (20–200 users, 5-minute response claim), Fusion ($180/user/mo), Nucleus Networks, Dyrand, ActiveCo, TeckPath (Burnaby "how to choose managed IT" buyer's guide), Integrity Tech ($80/user/mo, no long-term contract), Smartt (Langley/Surrey pages, no lock-in), Raxxos, Katcom. New pattern: buyer's-guide pages ("how to choose an MSP in Vancouver") and directory listings (Clutch, BBB, Langley Chamber).
+- New pillar `/business-it-support` (Service with UnitPriceSpecification + FAQPage + BreadcrumbList JSON-LD): what's included, published pricing with 5/10/20-user examples, who we support (links all industry pages), an honest "how to choose the best MSP in the Lower Mainland" checklist (no superlative claims), getting started, 6 FAQs, links to all location pages. TODO owner comments: response-time targets, how part-time staff count as users, typical onboarding time.
+- Linked from home page (managed IT card), `/services` intro, `/free-it-assessment`, `/blog/managed-it-vs-inhouse-smb`, `/blog/independent-contractor-vs-msp`. Added to sitemap.
+- `/blog/managed-it-vs-inhouse-smb`: title 113 → 57 chars, description rewritten for "in-house IT vs managed services", Clearpine price example, CTA to free assessment.
+- `/services` meta description 204 → 152 chars; `/blog/onsite-it-support-cost-fraser-valley` title 89 → 57 chars.
+- Audit: 36 → 27 warnings, 0 errors.
+- Owner actions (off-site, highest impact for "best MSP" searches): create/claim a Clutch profile and a Langley/Abbotsford Chamber listing; keep asking clients for Google reviews.
+- Next: `/managed-it-services` pillar (managed service provider BC, MSP Fraser Valley, outsourced IT department), or `/services/microsoft-365` and `/services/cybersecurity` standalone pages; "Managed IT pricing in BC" blog post.

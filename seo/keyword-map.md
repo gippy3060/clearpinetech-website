@@ -1,7 +1,7 @@
 # Competitive keyword map: Lower Mainland business IT
 
 Owned by the **Daily SEO, competitive keywords** routine. That routine re-checks
-competitors each week and updates this file. Last updated: 2026-10-09.
+competitors each week and updates this file. Last updated: 2026-12-03.
 
 ## Who we're competing with (Oct 2026 snapshot)
 
@@ -19,6 +19,13 @@ competitors each week and updates this file. Last updated: 2026-10-09.
 | Glimpse Networks | Vancouver | Outsourced IT department **or** co-managed, M365 backup |
 | Resolved IT, Superion, IX Solutions | Surrey | Managed IT, Microsoft 365, cybersecurity |
 | Raxxos | Cloverdale | Langley/Surrey managed IT |
+
+**Dec 2026 refresh (search for "best managed IT provider Lower Mainland"):** results are dominated by
+Clutch directory rankings (Vancouver, Burnaby, Abbotsford, Port Coquitlam lists) and YP listings, plus
+GAM Tech, Com Pro Managed Business Solutions, Nucleus Networks, Coleman Technologies (Langley),
+Hexafusion (now publishing city pages incl. Langley and a "managed IT cost Vancouver" guide, small-business
+plans ~$599 for 5–7 endpoints) and BayTech (flat $88/hr). Action for owner: claim/complete a Clutch profile
+for Clearpine and collect a few reviews there, since "best MSP" searches are answered by directories.
 
 **Patterns worth copying, done honestly:**
 1. One landing page per **service × city** pair, but only where the content is really different.
@@ -69,7 +76,7 @@ Priority: A = build first, B = next, C = later. Status: `todo` / `done (URL)`.
 | Keywords | Target page | Pri | Status |
 |---|---|---|---|
 | managed IT services Lower Mainland, managed service provider BC, MSP Fraser Valley | `/managed-it-services` (new pillar) | A | todo |
-| business IT support Lower Mainland, small business IT support BC, IT support for small business | `/business-it-support` (new pillar) | A | todo |
+| business IT support Lower Mainland, small business IT support BC, IT support for small business, best MSP Lower Mainland, how to choose an MSP | `/business-it-support` (new pillar) | A | done (/business-it-support) |
 | IT company Abbotsford, IT services Abbotsford, managed IT Abbotsford | `/locations/abbotsford` (strengthen) | A | todo |
 | IT support Surrey, managed IT Surrey | `/locations/surrey` (strengthen) | A | todo |
 | IT support Langley, managed IT Langley | `/locations/langley` (strengthen) | A | todo |
@@ -97,7 +104,7 @@ Priority: A = build first, B = next, C = later. Status: `todo` / `done (URL)`.
 | managed IT services cost BC, how much does an MSP cost Canada | blog: "Managed IT pricing in BC" (use the benchmarks above, cite sources) | A | todo |
 | free IT assessment, IT audit small business, network assessment Abbotsford | `/free-it-assessment` | A | done (/free-it-assessment) |
 | break-fix vs managed IT | blog | B | todo |
-| how to choose an MSP, questions to ask an IT provider | blog | B | todo |
+| how to choose an MSP, questions to ask an IT provider | section on `/business-it-support`; standalone blog later | B | partly done |
 | switching IT providers, MSP onboarding | blog | C | todo |
 | managed IT vs in-house | `/blog/managed-it-vs-inhouse-smb` | — | done |
 | independent contractor vs MSP | `/blog/independent-contractor-vs-msp` | — | done |

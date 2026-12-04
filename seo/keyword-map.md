@@ -1,7 +1,7 @@
 # Competitive keyword map: Lower Mainland business IT
 
 Owned by the **Daily SEO, competitive keywords** routine. That routine re-checks
-competitors each week and updates this file. Last updated: 2026-10-09.
+competitors each week and updates this file. Last updated: 2026-12-04.
 
 ## Who we're competing with (Oct 2026 snapshot)
 
@@ -68,7 +68,7 @@ Priority: A = build first, B = next, C = later. Status: `todo` / `done (URL)`.
 ### 1. Core MSP / business IT support (head terms)
 | Keywords | Target page | Pri | Status |
 |---|---|---|---|
-| managed IT services Lower Mainland, managed service provider BC, MSP Fraser Valley | `/managed-it-services` (new pillar) | A | todo |
+| managed IT services Lower Mainland, managed service provider BC, MSP Fraser Valley, best MSP Lower Mainland | `/managed-it-services` (new pillar) | A | done (/managed-it-services) |
 | business IT support Lower Mainland, small business IT support BC, IT support for small business | `/business-it-support` (new pillar) | A | todo |
 | IT company Abbotsford, IT services Abbotsford, managed IT Abbotsford | `/locations/abbotsford` (strengthen) | A | todo |
 | IT support Surrey, managed IT Surrey | `/locations/surrey` (strengthen) | A | todo |
@@ -76,7 +76,7 @@ Priority: A = build first, B = next, C = later. Status: `todo` / `done (URL)`.
 | IT support Chilliwack, managed IT services Chilliwack, managed service provider Chilliwack | `/locations/chilliwack` (strengthen) | A | todo |
 | IT services Vancouver, managed IT Vancouver | `/locations/vancouver` (strengthen) | B | todo |
 | IT support Burnaby / Richmond / Coquitlam / Delta | strengthen existing or add when content is unique | C | todo |
-| outsourced IT department, IT outsourcing BC | `/managed-it-services` section + blog | B | todo |
+| outsourced IT department, IT outsourcing BC | `/managed-it-services` section + blog | B | partial (/managed-it-services intro); blog todo |
 
 ### 2. Service-specific (high commercial intent)
 | Keywords | Target page | Pri | Status |
@@ -97,7 +97,7 @@ Priority: A = build first, B = next, C = later. Status: `todo` / `done (URL)`.
 | managed IT services cost BC, how much does an MSP cost Canada | blog: "Managed IT pricing in BC" (use the benchmarks above, cite sources) | A | todo |
 | free IT assessment, IT audit small business, network assessment Abbotsford | `/free-it-assessment` | A | done (/free-it-assessment) |
 | break-fix vs managed IT | blog | B | todo |
-| how to choose an MSP, questions to ask an IT provider | blog | B | todo |
+| how to choose an MSP, questions to ask an IT provider | `/managed-it-services#choosing-an-msp` (section); standalone blog later | B | partial |
 | switching IT providers, MSP onboarding | blog | C | todo |
 | managed IT vs in-house | `/blog/managed-it-vs-inhouse-smb` | — | done |
 | independent contractor vs MSP | `/blog/independent-contractor-vs-msp` | — | done |
@@ -106,3 +106,13 @@ Priority: A = build first, B = next, C = later. Status: `todo` / `done (URL)`.
 - Never mass-produce city-swapped pages. A city page needs local specifics (business districts, travel/onsite times from Abbotsford, local industries).
 - Healthcare and law-firm vertical keywords belong to the *Lower Mainland MSP (doctors & lawyers)* routine. Home-user keywords belong to the *home remote support* routine. Link to their pages; don't duplicate them.
 - Don't claim pricing, response times, certifications or partnerships until the owner confirms them. Mark these `<!-- TODO owner: ... -->`.
+
+## Run log (competitive keywords routine)
+
+### 2026-12-04
+- Audit: 0 errors at start (36 warnings); 0 errors at end (33 warnings, 101 pages).
+- Checked open PRs (#84, #99, #101, #109, #125, #126 and older home-support PRs); none touch the files changed here except `sitemap.xml` (different lines).
+- New pillar page `/managed-it-services`: "Managed IT services for Lower Mainland and Fraser Valley businesses". Covers what an MSP includes, owner-confirmed pricing ($95/user/month, 5-user minimum, 1-year term, extras), the published Lower Mainland price range (~$70–$200/user/month, from the competitor table above, no competitors named), questions for comparing quotes, "How to find the best MSP in the Lower Mainland" (seven honest selection questions; no "best" claim about Clearpine), who it's for (links all 8 industry pages + co-managed), service area (all 11 location pages), the 4-step switching process and a 6-question FAQ. JSON-LD: BreadcrumbList + Service (with $95 CAD UnitPriceSpecification and areaServed cities) + FAQPage. TODO owner comments: whether backup storage/endpoint licences are inside the $95, the 5–50 staff range, onboarding length/fee.
+- Linked from the home page managed-IT card, `/services#managed-it` and `/free-it-assessment`. Sitemap: added the page; bumped lastmod for home, services and free-it-assessment.
+- Target keywords: managed IT services Lower Mainland, MSP Lower Mainland, best MSP Lower Mainland, managed service provider Fraser Valley, managed IT Abbotsford, managed IT pricing BC, break-fix vs managed IT.
+- Next: build `/business-it-support` pillar (business IT support / small business IT support Lower Mainland), distinct from this page by focusing on small offices (1–20 staff), common day-to-day problems, remote vs on-site and what to expect in the first month; then the "Managed IT pricing in BC" blog post; then `/services/cybersecurity` and `/services/microsoft-365`. Once the vertical routine finishes the location pages, ask it to link `/managed-it-services` from each city page's pricing section.

@@ -221,6 +221,15 @@
 - Target keywords: counsellor home office security BC, therapist working from home privacy, secure telehealth home office, PIPA home office counselling.
 - Next steps: optometry blog post (backing up OCT/retinal image archives); physiotherapy-specific page or post; stale lastmods on `emr-backup-best-practices-bc-clinics` and `it-requirements-new-law-firm-bc`; owner to resolve TODOs.
 
+## 2026-11-13 (second run, PR #84)
+- Audit: 0 errors at start (39 warnings, mostly lastmod/long titles on pages owned by other routines); 0 errors at end (39 warnings).
+- New blog post `/blog/law-firm-remote-work-security-bc` (~1,900 words): "Remote work security for BC law firms: a practical checklist". Covers firm-issued vs personal devices, full-disk encryption and device management, MFA, VPN/remote desktop vs cloud access (never exposing RDP), home network baseline, printing/paper/confidential calls, keeping files out of personal accounts, backups outside the practice platform, lost-device and departing-staff steps, a one-page policy, checklist and FAQ. Owner-confirmed pricing/assessment facts only; no statistics. TODO owner comments: specific Law Society of BC remote-work/cloud resources to link, notification guidance, and whether encryption/device management/endpoint protection are included in the $95 plan.
+- Added to `blog/index.html` (list + JSON-LD) and `sitemap.xml`; linked from `/industries/law-firms` and the law-firm email-security post.
+- Fix: `/blog/law-firm-email-security-bc` linked to itself with "vetting cloud practice software" anchor text; now points to `/blog/clio-law-society-bc-security`.
+- Sitemap lastmod bumped for blog index, law-firms and the email-security post.
+- Target keywords: law firm remote work security BC, lawyers working from home confidentiality, law firm VPN/laptop encryption, Law Society BC remote work.
+- Next steps: link the remote-work post from Vancouver/Surrey location pages; optometry blog post (backing up OCT/retinal image archives); counselling home-office post; `five-clinic-security-gaps` stale lastmod/review; owner to resolve TODOs.
+
 ## 2026-11-15
 - Audit: 0 errors at start (40 warnings, mostly lastmod); 0 errors at end (39 warnings).
 - New blog post `/blog/optometry-image-backup-bc` (~2,200 words): "How to back up OCT and retinal images in an optometry clinic". Seven steps (map where each device stores originals vs what reaches the EMR, set loss/restore targets, 3-2-1 with an immutable/offline off-site copy, back up the vendor imaging database and image store together per vendor guidance, keep originals off capture computers and segment them, plan for archive growth vs retention, restore-test with a real scan), vendor question list, checklist, FAQ. Owner-confirmed pricing/assessment facts only; no statistics, storage sizes or vendors named. TODO owner comments: College of Optometrists of BC retention guidance, preferred backup platform/Canadian off-site target, whether backup storage is included in the per-user price.

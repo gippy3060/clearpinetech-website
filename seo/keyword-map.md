@@ -1,7 +1,7 @@
 # Competitive keyword map: Lower Mainland business IT
 
 Owned by the **Daily SEO, competitive keywords** routine. That routine re-checks
-competitors each week and updates this file. Last updated: 2026-10-09.
+competitors each week and updates this file. Last updated: 2026-12-06.
 
 ## Who we're competing with (Oct 2026 snapshot)
 
@@ -69,7 +69,8 @@ Priority: A = build first, B = next, C = later. Status: `todo` / `done (URL)`.
 | Keywords | Target page | Pri | Status |
 |---|---|---|---|
 | managed IT services Lower Mainland, managed service provider BC, MSP Fraser Valley | `/managed-it-services` (new pillar) | A | todo |
-| business IT support Lower Mainland, small business IT support BC, IT support for small business | `/business-it-support` (new pillar) | A | todo |
+| business IT support Lower Mainland, small business IT support BC, IT support for small business | `/business-it-support` (new pillar) | A | done (/business-it-support) |
+| best MSP Lower Mainland, best IT company Vancouver/Fraser Valley, how to choose an MSP | `/business-it-support` "How to pick the best MSP" section + FAQ (honest buyer checklist, no "we're the best" claims) | A | done (/business-it-support) |
 | IT company Abbotsford, IT services Abbotsford, managed IT Abbotsford | `/locations/abbotsford` (strengthen) | A | todo |
 | IT support Surrey, managed IT Surrey | `/locations/surrey` (strengthen) | A | todo |
 | IT support Langley, managed IT Langley | `/locations/langley` (strengthen) | A | todo |
@@ -106,3 +107,13 @@ Priority: A = build first, B = next, C = later. Status: `todo` / `done (URL)`.
 - Never mass-produce city-swapped pages. A city page needs local specifics (business districts, travel/onsite times from Abbotsford, local industries).
 - Healthcare and law-firm vertical keywords belong to the *Lower Mainland MSP (doctors & lawyers)* routine. Home-user keywords belong to the *home remote support* routine. Link to their pages; don't duplicate them.
 - Don't claim pricing, response times, certifications or partnerships until the owner confirms them. Mark these `<!-- TODO owner: ... -->`.
+
+## Run log (competitive keywords routine)
+
+### 2026-12-06
+- Checked open PRs (#84, #99, #101, #109, #125, #126, #129, #130 and older home-support PRs): none add a business-IT pillar page.
+- New pillar `/business-it-support` (Service + FAQPage + Breadcrumb JSON-LD): owner-confirmed $95/user/month pricing and exclusions, what's included, "How to pick the best MSP in the Lower Mainland" checklist (published market range ~$70–$200/user/mo from the pricing table above), who it's for, links to all 11 location pages and the industry pages, 6 FAQs.
+- Linked from `services.html` (#managed-it) and from the new page's footer; added to sitemap; bumped `/services` lastmod (clears one audit warning).
+- Audit: 0 errors, 35 warnings (was 36). Mobile check: no horizontal scroll at 375px.
+- TODO owner comments on the page: typical client size range (5–50 staff); exit/handover wording.
+- Next: `/managed-it-services` pillar (managed IT services Lower Mainland, MSP Fraser Valley, outsourced IT department); then blog "Managed IT pricing in BC"; add `/business-it-support` to the site-wide footer and home page once the open PR backlog clears (avoids conflicts).

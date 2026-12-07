@@ -1,7 +1,7 @@
 # Competitive keyword map: Lower Mainland business IT
 
 Owned by the **Daily SEO, competitive keywords** routine. That routine re-checks
-competitors each week and updates this file. Last updated: 2026-10-09.
+competitors each week and updates this file. Last updated: 2026-12-07.
 
 ## Who we're competing with (Oct 2026 snapshot)
 
@@ -69,12 +69,12 @@ Priority: A = build first, B = next, C = later. Status: `todo` / `done (URL)`.
 | Keywords | Target page | Pri | Status |
 |---|---|---|---|
 | managed IT services Lower Mainland, managed service provider BC, MSP Fraser Valley | `/managed-it-services` (new pillar) | A | todo |
-| business IT support Lower Mainland, small business IT support BC, IT support for small business | `/business-it-support` (new pillar) | A | todo |
+| business IT support Lower Mainland, small business IT support BC, IT support for small business, best MSP Lower Mainland | `/business-it-support` (new pillar) | A | done (/business-it-support, 2026-12-07) |
 | IT company Abbotsford, IT services Abbotsford, managed IT Abbotsford | `/locations/abbotsford` (strengthen) | A | todo |
-| IT support Surrey, managed IT Surrey | `/locations/surrey` (strengthen) | A | todo |
+| IT support Surrey, managed IT Surrey | `/locations/surrey` (strengthen) | A | done (local content, Dec 2026) |
 | IT support Langley, managed IT Langley | `/locations/langley` (strengthen) | A | todo |
 | IT support Chilliwack, managed IT services Chilliwack, managed service provider Chilliwack | `/locations/chilliwack` (strengthen) | A | todo |
-| IT services Vancouver, managed IT Vancouver | `/locations/vancouver` (strengthen) | B | todo |
+| IT services Vancouver, managed IT Vancouver | `/locations/vancouver` (strengthen) | B | done (local content, Dec 2026) |
 | IT support Burnaby / Richmond / Coquitlam / Delta | strengthen existing or add when content is unique | C | todo |
 | outsourced IT department, IT outsourcing BC | `/managed-it-services` section + blog | B | todo |
 
@@ -106,3 +106,13 @@ Priority: A = build first, B = next, C = later. Status: `todo` / `done (URL)`.
 - Never mass-produce city-swapped pages. A city page needs local specifics (business districts, travel/onsite times from Abbotsford, local industries).
 - Healthcare and law-firm vertical keywords belong to the *Lower Mainland MSP (doctors & lawyers)* routine. Home-user keywords belong to the *home remote support* routine. Link to their pages; don't duplicate them.
 - Don't claim pricing, response times, certifications or partnerships until the owner confirms them. Mark these `<!-- TODO owner: ... -->`.
+
+## Run log (competitive keywords routine)
+
+### 2026-12-07
+- Head-term pillars had never been built (status was still `todo` since Oct). Built `/business-it-support`: small business IT support pillar for the Lower Mainland/Fraser Valley with owner-confirmed pricing ($95/user/mo, min 5, 1-year), what's included, an honest "how to choose the best MSP in the Lower Mainland" checklist (no "best" claim made about Clearpine), market price range ($80–$200+/user/mo from the competitor table above), service-area links to all 11 location pages, and 6 FAQs (visible + FAQPage JSON-LD), plus Service + Breadcrumb JSON-LD.
+- Linked from the home page managed IT card and `/services#managed-it`; added to `sitemap.xml` (lastmod bumped for home and services).
+- SERP snapshot ("best MSP Lower Mainland small business IT support"): directory/listicle results dominate (Clutch Vancouver/BC/Abbotsford/Surrey MSP lists, provider-written "top providers" guides from Miles IT, Resolute, TeckPath), plus GAM Tech city page. Fraser Valley query surfaces Integrity Tech, WildFrog, Kerkhoff/improvingIT, Modality, WHY IT, Hexafusion's Langley page, and Langley/Abbotsford chamber directories. Clearpine not seen in either. Off-site gap: a Clutch profile and chamber of commerce directory listings (Abbotsford, Langley) are where these searches are being answered.
+- Audit: 0 errors, 34 warnings, 102 pages.
+- TODO owner: small-business client examples by type; whether to publish helpdesk response targets.
+- Next: `/managed-it-services` pillar (managed IT services Lower Mainland, MSP Fraser Valley, outsourced IT department); then blog "Managed IT pricing in BC" and "break-fix vs managed IT".

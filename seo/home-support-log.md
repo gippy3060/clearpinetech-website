@@ -699,3 +699,17 @@ Separate from the business/MSP SEO work. Scope: `/home-support/` URLs only.
 2. Owner to confirm remote tools (including phones and TVs), payment methods, two-session wording, French support and Chromebook support, then reconcile all pages.
 3. Printer brand list is now complete (HP, Brother, Canon, Epson, Lexmark, Xerox). Next: blog posts: "Why does my printer go offline overnight?" (links Lexmark/Xerox/Brother), "Why is my TV talking to me?", "Do I have to pay to activate my Roku?", "Is my old router still safe?".
 4. Housekeeping: bump stale home-support sitemap lastmod values (audit warnings); add Acer to HP and Lenovo related links; add ASUS to TP-Link and Netgear related links; consider an Arlo link on the Netgear page.
+
+## 2026-12-09 (remote tools and no fix, no charge)
+- Owner confirmed the remote tools: **AnyDesk** (Mac, phones, tablets, and as an option on Windows) and **Quick Assist** (built into Windows). LogMeIn and TeamViewer are no longer used and were removed from every page and from the two blog posts that named them.
+- "How we connect" lines now read: AnyDesk, or Quick Assist on a Windows computer (phone and tablet pages add "by voice on the phone" and note that what we can see depends on the device). Applied to the hub, computer, phone, printer, Wi-Fi/router, extender, smart home, email, seniors and virus pages, plus the brand pages that already had a remote-tool note (HP, Xfinity, Mac, Brother/Xerox/Epson/Lexmark/Canon).
+- AnyDesk added to the "not affiliated" statement on every page that names it, with the same position at the top and bottom of the page. Pages that don't mention a remote tool are unchanged.
+- Main home-support page: "Pay only if it is fixed" step (matches the wording the owner approved), "No fix, no charge" in the offer description, and two new FAQs with matching FAQPage JSON-LD: "What remote tools do you use?" and "What if you cannot fix my problem?".
+- Resolved owner TODOs removed: remote tool (all pages), iPhone/Samsung/Pixel session method (covered by the AnyDesk wording on the phone pages), and the printer/router "which remote tool" notes. Remaining owner TODOs: accepted payment methods and whether a follow-up session is included (still unconfirmed).
+- Did not touch the TV pages' voice-only wording: the owner has not confirmed a remote tool for TVs. The Telus, Rogers, Bell and Videotron pages still have their payment/follow-up TODO but no remote-tool text.
+- Target keywords (CA + US): remote tech support AnyDesk, Quick Assist help, online computer help Mac AnyDesk, remote tech support for seniors (no fix no charge).
+
+### Next steps
+1. Owner to confirm accepted payment methods and whether a follow-up session for the same problem is included; then reconcile the "up to two sessions" wording in the phone and TV hubs.
+2. Owner to confirm whether AnyDesk is used for TV sessions, or keep TVs voice-only.
+3. Blog ideas: "What is AnyDesk and is it safe to let someone connect?" (scam-aware framing), "Do I have to pay to fix my computer remotely? No fix, no charge".

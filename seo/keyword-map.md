@@ -1,7 +1,7 @@
 # Competitive keyword map: Lower Mainland business IT
 
 Owned by the **Daily SEO, competitive keywords** routine. That routine re-checks
-competitors each week and updates this file. Last updated: 2026-10-09.
+competitors each week and updates this file. Last updated: 2026-12-09.
 
 ## Who we're competing with (Oct 2026 snapshot)
 
@@ -39,6 +39,13 @@ competitors each week and updates this file. Last updated: 2026-10-09.
 | SFS Technologies (Abbotsford) | not published | complimentary discovery call + environment audit |
 | Empyrion (Abbotsford/Chilliwack) | not published | free 15-min assessment |
 
+**Dec 2026 re-check** (search "best MSP Lower Mainland" / "small business IT support"): results are dominated by
+directories (Clutch, GoodFirms, YP) rather than provider pages, so a clear on-site "how to choose an MSP" section is our
+angle. New or changed: Hexafusion now sells flat small-business plans (Essentials $599/mo for 5–7 endpoints, priced per
+"unit" = max of users/computers/mailboxes) and cites a $75–$180/user/mo Vancouver market range; BayTech advertises a flat
+$88/hr, no contract; GAM Tech pushes a 5-minute response guarantee (20–200 users); Coleman Technologies (Langley),
+Nucleus Networks (Vancouver), Com Pro (Vancouver) and Smartt (Burnaby) rank in directory lists.
+
 Market guides put Vancouver managed IT at roughly $100–$200/user/mo, with $160–$310 for regulated
 (healthcare/finance) work. Clearpine offer: **free, no-obligation IT assessment** at `/free-it-assessment`.
 Clearpine pricing (owner-confirmed 2026-10-09): **managed IT $95/user/month, min 5 users, 1-year term**; M365 licences, after-hours and on-site visits extra (on-site free if it can't be fixed remotely); free assessment **on site anywhere within 300 km of Abbotsford, any business size**.
@@ -69,7 +76,7 @@ Priority: A = build first, B = next, C = later. Status: `todo` / `done (URL)`.
 | Keywords | Target page | Pri | Status |
 |---|---|---|---|
 | managed IT services Lower Mainland, managed service provider BC, MSP Fraser Valley | `/managed-it-services` (new pillar) | A | todo |
-| business IT support Lower Mainland, small business IT support BC, IT support for small business | `/business-it-support` (new pillar) | A | todo |
+| business IT support Lower Mainland, small business IT support BC, IT support for small business, best MSP Lower Mainland | `/business-it-support` (new pillar) | A | done (/business-it-support, 2026-12-09) |
 | IT company Abbotsford, IT services Abbotsford, managed IT Abbotsford | `/locations/abbotsford` (strengthen) | A | todo |
 | IT support Surrey, managed IT Surrey | `/locations/surrey` (strengthen) | A | todo |
 | IT support Langley, managed IT Langley | `/locations/langley` (strengthen) | A | todo |

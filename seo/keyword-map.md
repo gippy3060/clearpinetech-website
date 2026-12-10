@@ -1,7 +1,7 @@
 # Competitive keyword map: Lower Mainland business IT
 
 Owned by the **Daily SEO, competitive keywords** routine. That routine re-checks
-competitors each week and updates this file. Last updated: 2026-10-09.
+competitors each week and updates this file. Last updated: 2026-12-10 (daily SERP check added).
 
 ## Who we're competing with (Oct 2026 snapshot)
 
@@ -42,6 +42,26 @@ competitors each week and updates this file. Last updated: 2026-10-09.
 Market guides put Vancouver managed IT at roughly $100–$200/user/mo, with $160–$310 for regulated
 (healthcare/finance) work. Clearpine offer: **free, no-obligation IT assessment** at `/free-it-assessment`.
 Clearpine pricing (owner-confirmed 2026-10-09): **managed IT $95/user/month, min 5 users, 1-year term**; M365 licences, after-hours and on-site visits extra (on-site free if it can't be fixed remotely); free assessment **on site anywhere within 300 km of Abbotsford, any business size**.
+
+## Daily SERP check, 2026-12-10 (competitor-keyword snapshot)
+
+Method: five standard web searches on the head terms below. Results are directory listings (Clutch, BBB,
+Yellow Pages) and provider self-description, so **rankings here are not verified positions**. Re-check
+with a rank tool or Search Console before acting on a position. Recorded in `seo/daily-log.md`.
+
+| Head term | Who appears (self-described) | Our gap |
+|---|---|---|
+| best MSP Lower Mainland | Clutch's Vancouver list (Nucleus Networks at top), Clutch Surrey and BC lists | No "best" claim is allowed for us (no verified reviews). Target "managed service provider Lower Mainland" instead, and earn reviews. |
+| business IT support Lower Mainland | GAM Tech (20–200 users, 5-min response claim), TeckPath (Burnaby), Coleman Technologies (Langley), Microserve (Burnaby), Com Pro, PrimeTime Computers (Maple Ridge) | `/business-it-support` pillar does not exist yet (status: todo) |
+| small business IT support Vancouver BC | Resolute, Purplo Consulting, SuperCloud, Adaptive (Burnaby), Fusion Computing, Dyrand Systems, Clutch Vancouver list | Same pillar gap. Vancouver page is B priority with no small-business angle. |
+| managed IT services Fraser Valley / Abbotsford / Chilliwack | Modality Technology Partners (Abbotsford), WildFrog Systems (Chilliwack/Abbotsford/Langley, since 2012), WHY IT Solutions (Chilliwack), Infedo Network Solutions (Chilliwack, since 2006), Plurilock, Technikel (BBB), Superion, Adastra, F12.net (Clutch Abbotsford) | Chilliwack and Abbotsford location pages now have local content (PRs pending). Still no "managed service provider" wording on the Abbotsford page. |
+| best managed service provider Surrey / Langley | Raxxos (Cloverdale), Rent-A-Nerd (Burnaby, Surrey page, no fixed-term contracts), Smartt (Langley, claims 24 years), Gennix IT (Langley), happier IT (Surrey), Clutch Surrey and Langley lists | Surrey and Langley pages exist but the keyword map still lists them as strengthen-only. |
+
+**New competitors to add to the table above** (seen in today's results, not yet profiled): Modality Technology Partners, WildFrog Systems, WHY IT Solutions, Infedo, Nucleus Networks, TeckPath, Coleman Technologies, Smartt, Rent-A-Nerd, Gennix IT, happier IT, PrimeTime Computers, Resolute, Purplo, SuperCloud, Adaptive, Dyrand.
+
+**Excluded:** a Craigslist ad advertising "$88/hr, no contracts" (BayTech). It is unverified and the source is not a provider site, so it is not used as a pricing benchmark.
+
+**Ambiguity to note:** "MSP" also means BC's Medical Services Plan. Some searches for "MSP in BC" return health-plan pages. Keep the head term as "managed service provider" or "managed IT" in page copy so it matches intent.
 
 ## Search Console signals (owner screenshot, 2026-10-13, last 3 months)
 

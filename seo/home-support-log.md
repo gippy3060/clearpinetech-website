@@ -699,3 +699,16 @@ Separate from the business/MSP SEO work. Scope: `/home-support/` URLs only.
 2. Owner to confirm remote tools (including phones and TVs), payment methods, two-session wording, French support and Chromebook support, then reconcile all pages.
 3. Printer brand list is now complete (HP, Brother, Canon, Epson, Lexmark, Xerox). Next: blog posts: "Why does my printer go offline overnight?" (links Lexmark/Xerox/Brother), "Why is my TV talking to me?", "Do I have to pay to activate my Roku?", "Is my old router still safe?".
 4. Housekeeping: bump stale home-support sitemap lastmod values (audit warnings); add Acer to HP and Lenovo related links; add ASUS to TP-Link and Netgear related links; consider an Arlo link on the Netgear page.
+
+## 2026-12-10
+- Added blog guide `/blog/is-my-old-router-still-safe` ("Is My Old Router Still Safe? Simple Checks"). Plain-language steps for a non-technical reader: find the model and its support date, check for a firmware update, change the admin password (kept separate from the Wi-Fi password), check the Wi-Fi security type (WPA3/WPA2, retire WEP), turn off remote management, WPS and unused UPnP, check the connected-devices list, signs the router needs help, a scam warning about "hacked router" calls (CAFC and FTC links), when to replace a router, and a factory-reset caution. Same layout as the printer guide: large call buttons with hours, the never-call-first statement, the CAD price note, the BC phone note, and a seniors/family line.
+- The guide names no brands. Disclaimer text is kept at top and bottom anyway, in neutral wording (router makers and internet companies).
+- Linked from the Wi-Fi & router hub (new sentence after the upstairs guide link), added to the blog index (top card plus JSON-LD) and to `sitemap.xml`. Bumped the sitemap lastmod for the Wi-Fi & router hub, which clears a stale-lastmod warning.
+- Owner TODOs on the page: remote tool, payment methods, follow-up sessions.
+- Target keywords (CA + US): old router security updates, is my router still safe, router end of support, how to update router firmware, change router admin password, WPA3 vs WPA2 setting, turn off WPS, router hacked scam call.
+
+### Next steps
+1. Pending items from earlier entries now exist on main (eero, Google Nest Wifi, ASUS router, Videotron, Microsoft 365, Samsung TV, Sony TV, D-Link). Still to do: cross-link Samsung TV with LG and Sony, and cross-link the new router guide from the eero, Google Nest Wifi and TP-Link pages.
+2. Owner to confirm remote tools (including phones and TVs), payment methods, two-session wording, French support and Chromebook support, then reconcile all pages.
+3. Blog ideas still open: "Why does my printer go offline overnight?" (links Lexmark, Xerox and Brother), "Why is my TV talking to me?", "Do I have to pay to activate my Roku?".
+4. Housekeeping: the audit still reports stale-lastmod warnings on several home-support pages. Add Acer to the HP and Lenovo related links, and add ASUS to the TP-Link and Netgear related links.

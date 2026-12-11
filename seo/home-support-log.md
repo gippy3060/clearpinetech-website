@@ -699,3 +699,16 @@ Separate from the business/MSP SEO work. Scope: `/home-support/` URLs only.
 2. Owner to confirm remote tools (including phones and TVs), payment methods, two-session wording, French support and Chromebook support, then reconcile all pages.
 3. Printer brand list is now complete (HP, Brother, Canon, Epson, Lexmark, Xerox). Next: blog posts: "Why does my printer go offline overnight?" (links Lexmark/Xerox/Brother), "Why is my TV talking to me?", "Do I have to pay to activate my Roku?", "Is my old router still safe?".
 4. Housekeeping: bump stale home-support sitemap lastmod values (audit warnings); add Acer to HP and Lenovo related links; add ASUS to TP-Link and Netgear related links; consider an Arlo link on the Netgear page.
+
+## 2026-12-11
+- Added home-user blog post `/blog/is-my-old-router-still-safe` ("Is My Old Router Still Safe? What to Check at Home", about 1,200 words, BlogPosting + Breadcrumb JSON-LD): how to find a router's age, check for end-of-support, six changes to make today (firmware, admin password, strong Wi-Fi password, WPS off, remote management off, guest network), signs it is time to replace, safe recycling and reset, a warning about "your router was hacked" scam calls, and when to ask for help. Brand names are deliberately left out, so no brand disclaimer was needed. Scam, never-call-first, CAD price, US note and hours statements included.
+- Linked from a new "Is my router out of date?" card on `/home-support/wifi-router-help/`. Added to the blog index (list and JSON-LD) and `sitemap.xml`. Bumped lastmod for the blog index, the router hub and the Epson page.
+- Housekeeping: Epson printer page meta description cut from 164 to under 160 characters.
+- `scripts/seo_audit.py`: 0 errors (30 warnings, all pre-existing length or lastmod notes on other pages).
+- Target keywords (CA + US): old router safe, router out of date, router firmware update, change router admin password, router end of life, replace old wifi router.
+- Owner TODOs: none new on this page; the printer and router pages keep their existing TODOs (remote tool, payment methods, follow-up sessions).
+
+### Next steps
+1. Blog: "Why does my printer go offline overnight?" (link Lexmark, Xerox and Brother pages; avoid repeating the general offline checklist in the existing printer post), "Do I have to pay to activate my Roku?", "Why is my TV talking to me?".
+2. Brand pages still open in the printer and router lists: Shaw (ISP-supplied, Canada) and a Ring/Arlo/Nest cross-link on the Netgear page.
+3. Housekeeping: add Acer to HP and Lenovo related links; add ASUS to TP-Link and Netgear related links; resolve remaining stale lastmod warnings on home-support pages when those pages next change.

@@ -475,3 +475,11 @@
 - Sitemap: bumped lastmod for `/locations/abbotsford`. This line is directly above the Chilliwack line changed in #129, so merging both may produce a trivial conflict; keep both new dates.
 - Target keywords: IT support Abbotsford, managed IT Abbotsford clinic, Abbotsford Regional Hospital area medical office IT, Abbotsford law firm IT support, Clearbrook dental office IT, Sumas Prairie veterinary IT, flood business continuity Abbotsford.
 - Next steps: all location pages except Whistler now have local content (pending merges). Next, switch back to vertical work: deepen `/industries/law-firms` or `/industries/dental` once the backlog of law-firm PRs (#84/#101/#109) merges, or write a new in-depth post (e.g. "Naturopath clinic IT and practice software security in BC" or "PCLaw/LEAP vs Clio: moving a BC firm's practice management to the cloud safely"); consider a Richmond or Coquitlam page only with genuinely local content; owner to resolve TODOs and review the open daily PRs.
+
+## 2026-12-11
+- Competitor keyword check (standard web search, 4 core queries plus one brand check). Results are directory listings and vendor self-descriptions, not verified; the search index is not Google, so no positions are implied.
+- Added a dated competitor snapshot to `seo/keyword-map.md`: about 20 competitors, what each shows up for, and self-reported claims marked as such. Integrity Tech and Hexafusion were already in the Oct table; the rest are new.
+- Finding: ClearPine Tech did not appear in results for its own name plus "Abbotsford" or for the core terms. Treat as a direction signal only; Search Console remains the better measure.
+- Target keywords checked: best MSP Lower Mainland, business IT support Lower Mainland, small business IT support Lower Mainland, MSP Fraser Valley, IT support Chilliwack / Langley / Abbotsford.
+- Not changed: no page content, schema or pricing. Competitor claims are not copied onto our site.
+- Next steps: owner to confirm Google Business Profile and directory listings (Clutch, BBB, chamber) and any response-time commitment; then build the A-priority `/business-it-support` and `/managed-it-services` pillar pages, leading with the Abbotsford base and the published $95/user/month pricing.

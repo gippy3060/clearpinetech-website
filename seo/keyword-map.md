@@ -1,7 +1,7 @@
 # Competitive keyword map: Lower Mainland business IT
 
 Owned by the **Daily SEO, competitive keywords** routine. That routine re-checks
-competitors each week and updates this file. Last updated: 2026-10-09.
+competitors each week and updates this file. Last updated: 2026-12-11 (competitor snapshot added below; Oct table not re-verified).
 
 ## Who we're competing with (Oct 2026 snapshot)
 
@@ -60,6 +60,54 @@ fastest wins, so they come first among the A rows. Re-check monthly and replace 
 | home computer support near me | 2 | 1 | `/home-support/` | Home-support routine's area |
 
 Impressions rose from near zero to roughly 40–110 a day from 30 Sep 2026.
+
+## Competitor snapshot, 2026-12-11 (search-index check, unverified)
+
+Source: standard web search for the core terms (best MSP Lower Mainland, business IT support Lower Mainland,
+small business IT support Lower Mainland, MSP Fraser Valley/Chilliwack/Langley). Directory listings (Clutch,
+BBB, YP, chamber sites) and vendor self-descriptions only. Nothing here is verified; claims marked "self-reported"
+are the vendor's own. Re-check each one before relying on it.
+
+**Our visibility in this check:** ClearPine Tech did not appear in results for its own name plus "Abbotsford", or
+in results for the core terms. This search index is not Google and does not give rankings, so treat it as a
+direction signal, not a position. The Search Console data above (impressions, zero clicks) is the better signal.
+
+| Competitor | Base | Shows up for | Notes (self-reported unless stated) |
+|---|---|---|---|
+| Nucleus Networks | Vancouver (80+ staff, also Victoria, Calgary, Toronto) | "best MSP Vancouver" | Top of Clutch's Vancouver list (Jul 2026); MSP Select Canada 2026 honoree (vendor page) |
+| GAM Tech | Vancouver, serves Burnaby/Surrey/Langley | "best MSP Lower Mainland" | 5-minute response guarantee; "Canada's 50 Best Managed IT" 2021–2025 (self-published, verify) |
+| Coleman Technologies | Langley | "Langley / Lower Mainland managed IT" | Managed IT, cybersecurity and "AI" |
+| Com Pro Managed Business Solutions | Vancouver and Surrey | "business IT support Lower Mainland" | Mostly small-business clients (Clutch reviews) |
+| Happier IT | Surrey | "business IT support Lower Mainland" | "25+ years" serving Canadian businesses |
+| ITConnect | Vancouver / Victoria | "IT services Vancouver" | Peerlist profile |
+| Hexafusion | Downtown Vancouver | "business IT support Lower Mainland" | 15-minute first response, business hours (already listed above) |
+| Resolved IT | Greater Vancouver | "small business IT support" | 24/7/365 helpdesk, backup and DR |
+| CyberITEX | Remote-first, Vancouver | "small business IT support" | Publishes a rate benchmark ($130–185/hr, $1,800–3,500/mo retainers); vendor estimate |
+| Microserve | Burnaby | "IT support Lower Mainland" | |
+| Design2Web IT | Abbotsford | "IT services Abbotsford" | Claims top-3 Abbotsford IT provider 2016–2026 (self-reported) |
+| Modality Technology Partners | Abbotsford | "managed IT Abbotsford" | M365, cybersecurity, DR, help desk |
+| CGTechnologies | Burnaby area / Abbotsford | "managed IT Abbotsford" | Clutch reviews praise onboarding and proactive support |
+| Superion | Surrey / Abbotsford area | "managed IT Surrey" | 100% positive feedback, small sample (Clutch) |
+| F12.net | Port Coquitlam | "managed IT Lower Mainland" | Clutch summary, 100% client praise |
+| Infedo Network Solutions | Chilliwack | "IT support Chilliwack" | Claims 10-minute response (self-reported) |
+| WildFrog Systems | Chilliwack/Abbotsford/Langley | "IT support Fraser Valley" | Serving since 2012 (self-reported) |
+| MicroAge Chilliwack | Chilliwack | "IT support Chilliwack" | Franchise of MicroAge network, since 2013 |
+| Katcom Technologies | Langley | "IT support Langley" | Since 1995 |
+| Hillcrest Computer Services, Hutch Systems | Abbotsford area | BBB category pages | Not reviewed |
+| Integrity Tech Consulting | Langley | "managed IT Langley" | Published $80/user/mo; already in table above |
+
+Also surfaced and worth a later look: Technikel Solutions (Vancouver), Altanora, Adaptive Technical, Fully Managed.
+Low-quality results (Craigslist, ameblo.jp blog posts) were not used.
+
+**Keyword observations (this snapshot):**
+1. Directory sites (Clutch, BBB, YP, chamber listings) dominate the "best MSP" and "business IT support" results. Getting ClearPine into those listings with the owner's real reviews and facts is a visibility lever that is honest and does not depend on our site alone.
+2. Competitors' "response time" and "guarantee" language is common. Clearpine should only state response times the owner confirms.
+3. "Small business IT support" results are mostly generic. The local angle (Abbotsford base, 300 km on-site radius, published $95/user/mo) is the differentiator and should lead on the `/business-it-support` page once it exists.
+4. The `/business-it-support` and `/managed-it-services` pillar pages (A-priority in section 1) are still `todo`. They are the gap the directory results expose.
+
+**Owner-facing questions (needed before any claim changes):**
+- Is ClearPine listed on Google Business Profile, Clutch, BBB, or the Abbotsford/Fraser Valley chamber directories? Which of those listings exist with correct name, phone and hours?
+- Confirm the response-time commitment (if any) before it is published anywhere.
 
 ## Keyword clusters → target page
 

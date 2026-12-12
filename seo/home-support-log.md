@@ -712,3 +712,15 @@ Separate from the business/MSP SEO work. Scope: `/home-support/` URLs only.
 1. Blog: "Why does my printer go offline overnight?" (link Lexmark, Xerox and Brother pages; avoid repeating the general offline checklist in the existing printer post), "Do I have to pay to activate my Roku?", "Why is my TV talking to me?".
 2. Brand pages still open in the printer and router lists: Shaw (ISP-supplied, Canada) and a Ring/Arlo/Nest cross-link on the Netgear page.
 3. Housekeeping: add Acer to HP and Lenovo related links; add ASUS to TP-Link and Netgear related links; resolve remaining stale lastmod warnings on home-support pages when those pages next change.
+
+## 2026-12-12
+- Added `/home-support/wifi-router-help/shaw/` ("Independent Help with Your Shaw Wi-Fi, $100 CAD Flat"), the Shaw page from the brand list. It is written for homes that still have a Shaw gateway or have moved to Rogers equipment, with a focus on Western Canada (BC, Alberta, Saskatchewan, Manitoba). Large call buttons with hours, six problem cards (old gateway, new box with old Wi-Fi name, password, devices that stopped after the change, slow Wi-Fi, own router), a "try it yourself first" checklist, Shaw-specific notes, what remote support cannot do, FAQ, price/CAD note, US phone note, brand disclaimer top and bottom, Service + Offer + FAQPage + Breadcrumb JSON-LD.
+- Linked from the router hub ISP card and the Rogers page ("Still have a Shaw box?"); added to `sitemap.xml`; bumped lastmod for the router hub and Rogers page.
+- `scripts/seo_audit.py`: 0 errors (31 pre-existing lastmod/length warnings on other pages).
+- Target keywords (CA, mainly Western Canada): Shaw Wi-Fi help, Shaw gateway help, Shaw to Rogers Wi-Fi help, Shaw router password. US searches are not a target for this page.
+- Owner TODO: the Shaw-specific steps (sticker location, app or account screens after the Rogers move) are from general knowledge, not a hands-on check. Confirm against a current Shaw-era gateway before promoting the page.
+
+### Next steps
+1. Blog: "Why does my printer go offline overnight?" (link Lexmark, Xerox and Brother pages; do not repeat the general offline checklist in the existing printer post), "Do I have to pay to activate my Roku?", "Why is my TV talking to me?".
+2. `ring` / `arlo` / `google-nest` cross-link on the Netgear page (Smart home and cameras).
+3. Housekeeping: add Acer to HP and Lenovo related links; add ASUS to TP-Link and Netgear related links; clear remaining stale lastmod warnings when those pages next change.

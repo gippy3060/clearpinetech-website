@@ -484,3 +484,9 @@
 - Owner-confirmed facts used exactly: $95 per user per month, minimum 5 users, 1-year agreement; M365, after-hours and on-site billed separately; on-site free if not fixable remotely; free assessment within 300 km of Abbotsford or remote.
 - Target keywords: trust accounting security BC law firm, trust account fraud BC lawyer, law firm trust ledger backup, Law Society trust records IT, trust account audit trail.
 - Next steps: deepen `/industries/dental` (still the thinnest vertical page with no dedicated FAQ on imaging and privacy), then a naturopath/massage/psychologist angle on `/industries/allied-health`; once #84/#101/#109 merge, cross-link the law-firm posts; owner to confirm the trust-record retention period and the Law Society guidance link flagged by TODO in this post, and to resolve the other TODOs on the location pages.
+
+## 2026-12-12
+- Competitor keyword check for the three head terms: "best MSP Lower Mainland", "business IT support Vancouver BC small business", "small business IT support Lower Mainland". Results are in a new "Live SERP check, 2026-12-12" section at the top of `seo/keyword-map.md`. Positions were not measured (no Search Console data here).
+- New competitors found and listed for tracking: Miles IT, TeckPath, Softlanding, Expera IT, Nucleus Networks, Resolute, Purplo, ITBCPRO, Com Pro, CyberITEX, Microserve, SuperCloud. Vendor claims (response times, hourly rates, retainer ranges) are recorded as unverified market references only.
+- No site pages changed. The A-priority pillars `/managed-it-services` and `/business-it-support` still don't exist; they are the main gap for these queries and are the next build. Building them needs owner-confirmed response-time and pricing wording, and Clutch/Google reviews for the "best MSP" query.
+- Owner to-dos: collect Google and Clutch reviews from Lower Mainland clients; confirm the response-time figure to publish; confirm whether the awards claim (none held) should stay out.

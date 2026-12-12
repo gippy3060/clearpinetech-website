@@ -1,7 +1,29 @@
 # Competitive keyword map: Lower Mainland business IT
 
 Owned by the **Daily SEO, competitive keywords** routine. That routine re-checks
-competitors each week and updates this file. Last updated: 2026-10-09.
+competitors each week and updates this file. Last updated: 2026-12-12 (competitor SERP check added below).
+
+## Live SERP check, 2026-12-12 (head terms)
+
+Searched: "best MSP Lower Mainland / Vancouver", "business IT support Vancouver BC small business", "small business IT support Lower Mainland". Results are mostly directory listings (Clutch), vendor pages and Yellow Pages. No independent ranking exists, so treat this as a picture of who is bidding, not a verified position list. Positions were not measured. Rank data needs Search Console.
+
+| Query | Who shows up | What they lead with |
+|---|---|---|
+| best MSP Lower Mainland | Clutch directory (172 Vancouver MSPs), GAM Tech, Miles IT, TeckPath (Burnaby), Softlanding, Expera IT, Nucleus Networks (Clutch) | "Canada's 50 Best Managed IT Companies" (GAM Tech, 2021–25 per their site); vendor buying guides that tell buyers to ask about Canadian ownership, PIPA and onsite dispatch |
+| business IT support Vancouver / small business | GAM Tech (20–200 users), Resolute, Purplo Consulting, Fusion Computing, ITBCPRO, Com Pro Managed Business Solutions, SuperCloud | Helpdesk access, remote and onsite, patching, backup; "built for small, mid-sized and larger" tiers |
+| small business IT support Lower Mainland | GAM Tech (5-minute response guarantee, 24/7), Hexafusion (15-min first response in business hours), Resolved IT, Com Pro (about 80% small-business clients per Clutch), CyberITEX (remote-first), Microserve (Burnaby office) | Response-time promises; Microsoft 365 management; onsite across Metro Vancouver |
+
+**New competitors to add to the table above (not yet tracked):** Miles IT, TeckPath (Burnaby), Softlanding Solutions, Expera IT, Nucleus Networks, Resolute, Purplo Consulting, ITBCPRO, Com Pro Managed Business Solutions, CyberITEX, Microserve (Burnaby), SuperCloud. GAM Tech and Hexafusion were already tracked; they are the strongest Vancouver rivals for "best MSP" and "small business IT support" queries.
+
+**Pricing and promise claims seen (vendor-stated, unverified):**
+- CyberITEX says Lower Mainland MSP hourly rates run CAD $130–$185, with onsite trip charges, and small-office retainers from about CAD $1,800–$3,500 a month before security tooling. Use as a market reference only, not as a Clearpine claim.
+- GAM Tech: 5-minute response guarantee. Hexafusion: 15-minute first response in business hours. A Craigslist ad from BayTech charges $88/hour (informal).
+- Several Yellow Pages and Craigslist entries list a location that differs from the provider's real service area. Don't cite them.
+
+**Implications for Clearpine:**
+1. "Best MSP" queries are dominated by directories and award claims. Clearpine can't match Clutch reviews yet. Owner action: collect Google and Clutch reviews from Lower Mainland clients. Don't claim awards we don't hold.
+2. The two A-priority pillars (`/managed-it-services` and `/business-it-support`) still don't exist in the repo. They are the main gap for "best MSP Lower Mainland" and "small business IT support Lower Mainland". Build them next, using only owner-confirmed facts ($95/user/mo, 5-user minimum, 1-year term, free assessment within 300 km or remote).
+3. Response-time promises are the common differentiator. Only publish a response-time figure once the owner confirms the real number (`<!-- TODO owner: response time -->`).
 
 ## Who we're competing with (Oct 2026 snapshot)
 

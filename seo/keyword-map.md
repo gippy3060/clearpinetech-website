@@ -106,3 +106,24 @@ Priority: A = build first, B = next, C = later. Status: `todo` / `done (URL)`.
 - Never mass-produce city-swapped pages. A city page needs local specifics (business districts, travel/onsite times from Abbotsford, local industries).
 - Healthcare and law-firm vertical keywords belong to the *Lower Mainland MSP (doctors & lawyers)* routine. Home-user keywords belong to the *home remote support* routine. Link to their pages; don't duplicate them.
 - Don't claim pricing, response times, certifications or partnerships until the owner confirms them. Mark these `<!-- TODO owner: ... -->`.
+
+## Competitor SERP check, 2026-12-13 (daily run)
+
+Method: web search only (standard mode), on the head terms below. Directory and self-described listings were read for who shows up, not for rankings. **No position or visibility data was collected**, so nothing here is a ranking. Treat it as a snapshot of who is publishing for these terms.
+
+| Query | Who appeared (listings and self-descriptions) | Notes |
+|---|---|---|
+| best MSP Lower Mainland | Nucleus Networks (Clutch #1 Vancouver list, page updated Jul 2026), CompuBC (BBB) | "MSP" is ambiguous in BC: the Medical Services Plan also appears. Avoid bare "MSP" on pages; always pair it with "managed IT" or "managed service provider". |
+| business IT support Lower Mainland BC | GAM Tech (20–200 users, 5-min response claim), Hexafusion, Microserve (Burnaby), Com Pro Managed Business Solutions, Happier IT (Surrey, "25+ years"), BayTech (hourly, no contract) | Response-time claims and hourly/no-contract offers are the common hooks. |
+| small business IT support Abbotsford / Surrey / Langley | Kerkhoff / improvingIT, WildFrog Systems (Chilliwack/Abbotsford/Langley, since 2012), Modality Technology Partners (Fraser Valley, M365/VoIP), Raxxos (Cloverdale), Design2Web, Snazcom (Surrey) | Abbotsford results are thin in directories. Local presence is the main claim. |
+| managed IT services Fraser Valley | WildFrog, Integrity Tech ($80/user/mo flat from), improvingIT, WHY IT Solutions, Nucleus, Modality, Hexafusion (Langley page), MicroAge Chilliwack | Two ameblo.jp pages are spam-style SEO copy; discount them. |
+| IT support Langley BC | Smartt (Langley page, "no long-term contracts", HQ Burnaby), Raxxos, Coleman Technologies (managed IT + cybersecurity + AI, Langley BBB address), GR Business Solutions | Smartt is a new name for the map. |
+| IT support Surrey BC | Raxxos, F12.net (Surrey address, Google 4.7 from 35 reviews), Happier IT, Transparent Solutions (flat-rate, "no surprise charges"), Cantatus (since 1999), 7Technologies (est. 2021) | F12.net and Transparent are new names for the map. |
+| managed IT Vancouver pricing | Hexafusion's own ranges ($75–$180 and $70–$200 per user/mo, vendor-sourced), F12.net cost guide, Always Beyond cost breakdown | Price bands are vendor marketing. Do not quote them as market fact without a cited source. |
+
+**New names for the competitor table:** F12.net (Surrey), Transparent Solutions (Surrey), Smartt (Langley page, Burnaby HQ), Coleman Technologies (Langley), Nucleus Networks (Vancouver/Fraser Valley), WildFrog Systems (Chilliwack/Abbotsford/Langley), MicroAge Chilliwack, Cantatus (Surrey), 7Technologies (Surrey), Snazcom (Surrey), CompuBC (BBB Lower Mainland).
+
+**Gaps the SERP check points to (for the owner, not for stuffing):**
+1. `/managed-it-services` and `/business-it-support` are still marked `todo` above and **do not exist** in the repo yet. The two head-term pillars are the biggest gap against the competitors that show up for "business IT support Lower Mainland" and "managed IT services Fraser Valley".
+2. Competitors that win on a stated response time or a stated no-contract offer use those as headline claims. Clearpine can say what it does, but response-time and contract terms must come from the owner first (`<!-- TODO owner -->`).
+3. Pricing: Clearpine's confirmed $95/user/mo, min 5 users, 1-year term is already on the site. It sits in the middle of the cited ranges. Keep it stated plainly; do not add "from" or "best value" language.

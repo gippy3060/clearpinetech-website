@@ -484,3 +484,11 @@
 - Owner-confirmed facts used exactly: $95 per user per month, minimum 5 users, 1-year agreement; M365, after-hours and on-site billed separately; on-site free if not fixable remotely; free assessment within 300 km of Abbotsford or remote.
 - Target keywords: trust accounting security BC law firm, trust account fraud BC lawyer, law firm trust ledger backup, Law Society trust records IT, trust account audit trail.
 - Next steps: deepen `/industries/dental` (still the thinnest vertical page with no dedicated FAQ on imaging and privacy), then a naturopath/massage/psychologist angle on `/industries/allied-health`; once #84/#101/#109 merge, cross-link the law-firm posts; owner to confirm the trust-record retention period and the Law Society guidance link flagged by TODO in this post, and to resolve the other TODOs on the location pages.
+
+## 2026-12-13
+- Competitor keyword check (scheduled run). Web search only, standard mode, five head-term queries: best MSP Lower Mainland, business IT support Lower Mainland BC, small business IT support Abbotsford/Surrey/Langley, managed IT services Fraser Valley, IT support Langley and Surrey, managed IT Vancouver pricing. Six queries in total, all run in parallel.
+- Results written to `seo/keyword-map.md` under "Competitor SERP check, 2026-12-13": who appeared per query, new competitor names (F12.net, Transparent Solutions, Smartt, Coleman Technologies, Nucleus Networks, WildFrog, MicroAge Chilliwack, Cantatus, 7Technologies, Snazcom, CompuBC), and the pricing benchmarks, which are vendor-sourced.
+- No position or visibility data was collected. Nothing in the map is a ranking.
+- Flagged: `/managed-it-services` and `/business-it-support` are still missing from the site (A priority in the keyword map). No site pages were changed today.
+- Note for future runs: "MSP" alone is ambiguous in BC (Medical Services Plan). Keep it paired with "managed IT" or "managed service provider" in page copy.
+- Next steps: owner to confirm response-time and contract-term claims before the pillar pages are written; build `/business-it-support` first since it targets the broadest local query; re-run the SERP check in one week to see whether the new names repeat.

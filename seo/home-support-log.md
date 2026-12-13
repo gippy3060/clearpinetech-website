@@ -712,3 +712,16 @@ Separate from the business/MSP SEO work. Scope: `/home-support/` URLs only.
 1. Blog: "Why does my printer go offline overnight?" (link Lexmark, Xerox and Brother pages; avoid repeating the general offline checklist in the existing printer post), "Do I have to pay to activate my Roku?", "Why is my TV talking to me?".
 2. Brand pages still open in the printer and router lists: Shaw (ISP-supplied, Canada) and a Ring/Arlo/Nest cross-link on the Netgear page.
 3. Housekeeping: add Acer to HP and Lenovo related links; add ASUS to TP-Link and Netgear related links; resolve remaining stale lastmod warnings on home-support pages when those pages next change.
+
+## 2026-12-13
+- Added home-user blog post `/blog/why-does-my-printer-go-offline-overnight` ("Why Does My Printer Go Offline Overnight?", about 1,100 words, BlogPosting + Breadcrumb JSON-LD). It covers the overnight pattern: printer power-saving or Hibernate/Energy Saver modes, changing network addresses (reserved address / DHCP reservation, flagged as a remote-session job), overnight router restarts or power cuts, sleeping computers, weak signal, a three-night timer test and a morning checklist. It links to the general offline post and to the Lexmark, Xerox and Brother pages; it deliberately avoids model-specific menu paths.
+- Brand disclaimer (Lexmark, Xerox, Brother, Microsoft, Apple) at top and bottom; never-call-first statement, CAD price note, US phone note and hours included.
+- Wired in: blog index (list and JSON-LD), `sitemap.xml`, and a new "if it goes offline only overnight" link on the printer hub.
+- `scripts/seo_audit.py`: 0 errors (31 warnings, all pre-existing).
+- Target keywords (CA + US): printer offline overnight, printer goes offline at night, printer offline every morning, printer sleep mode offline, printer address changed after restart, printer reserved IP help.
+
+### Next steps
+1. Merge the open branches (#126 Samsung TV, #130 Sony TV, #132 D-Link) when the owner reviews them; keep all log entries on merge.
+2. Blog: "Do I have to pay to activate my Roku?", "Why is my TV talking to me?" (Samsung/LG/Sony/Roku audio guides; link the TV brand pages).
+3. Housekeeping: add Acer to HP and Lenovo related links; add ASUS to TP-Link and Netgear related links; consider an Arlo link on the Netgear page; Shaw brand page is still missing (hub only).
+4. Owner TODOs still open site-wide: remote tool names for phones and TVs, French support and Chromebook support, two-session wording.

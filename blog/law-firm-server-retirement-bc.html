@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Retiring an Old Law Firm Server Safely in BC | Clearpine</title>
+<meta name="description" content="How BC law firms retire an old office server after moving to cloud software: inventory, retention, verified archive, trust reconciliation and disposal.">
+<link rel="canonical" href="https://clearpinetech.ca/blog/law-firm-server-retirement-bc">
+
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="theme-color" content="#123b2f">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Clearpine Technologies">
+<meta property="og:locale" content="en_CA">
+<meta property="og:url" content="https://clearpinetech.ca/blog/law-firm-server-retirement-bc">
+<meta property="og:title" content="Retiring an Old Law Firm Server Safely in BC">
+<meta property="og:description" content="How BC law firms retire an old office server after moving to cloud software: inventory, retention, verified archive, trust reconciliation and disposal.">
+<meta property="og:image" content="https://clearpinetech.ca/img/og-clearpine.png">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/css/styles.css" as="style">
+<link rel="stylesheet" href="/css/styles.css">
+<script defer src="/js/main.js"></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://clearpinetech.ca/" },
+        { "@type": "ListItem", "position": 2, "name": "Insights", "item": "https://clearpinetech.ca/blog/" },
+        { "@type": "ListItem", "position": 3, "name": "Retiring an old law firm server safely in BC", "item": "https://clearpinetech.ca/blog/law-firm-server-retirement-bc" }
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://clearpinetech.ca/blog/law-firm-server-retirement-bc#article",
+      "headline": "Retiring an old law firm server safely in BC",
+      "description": "How BC law firms retire an old office server after moving to cloud software: inventory, retention, verified archive, trust reconciliation and disposal.",
+      "url": "https://clearpinetech.ca/blog/law-firm-server-retirement-bc",
+      "mainEntityOfPage": { "@type": "WebPage", "@id": "https://clearpinetech.ca/blog/law-firm-server-retirement-bc" },
+      "datePublished": "2026-12-13",
+      "dateModified": "2026-12-13",
+      "inLanguage": "en-CA",
+      "image": "https://clearpinetech.ca/img/og-clearpine.png",
+      "author": { "@id": "https://clearpinetech.ca/#organization" },
+      "publisher": { "@id": "https://clearpinetech.ca/#organization" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can we just switch the old server off once the new software is running?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not safely. Before a server is switched off, its data needs to be inventoried, exported or archived, checked, and kept for as long as your retention obligations require. Switching it off also tends to leave backup jobs failing quietly and old accounts still active."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the cloud vendor keep a copy of our old data for us?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not usually in a form you can rely on. A vendor's copy of your data is not an archive you control. Confirm what the vendor imports, what it leaves behind, and whether you can export a complete copy yourself."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do we have to keep the old software running?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not always, but you need a way to read old records for as long as you must keep them. That might be an exported format you can open, a read-only archive, or an older program running on a virtual machine. The choice depends on your licence terms and your retention obligations, so confirm it with your vendor and your own counsel."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should happen to the hard drives when the server is retired?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "They should be securely wiped to a recognised standard or physically destroyed, and you should keep a written record of which drives were handled, when, and by whom. Drives should never be sold, donated or thrown out with client data still on them."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/">
+      <svg class="brand-mark" viewBox="0 0 40 40" role="img" aria-label="Clearpine Technologies logo" xmlns="http://www.w3.org/2000/svg">
+        <rect width="40" height="40" rx="9" fill="#123b2f"/>
+        <path d="M20 8l6.5 11h-3.6L27 26.5h-4.4L20 32l-2.6-5.5H13L17.1 19h-3.6L20 8z" fill="#2d8a6b"/>
+        <rect x="18.7" y="27" width="2.6" height="6" rx="1.1" fill="#c9a227"/>
+      </svg>
+      <span class="brand-text">
+        <span class="brand-name">Clearpine</span>
+        <span class="brand-tag">Technologies</span>
+      </span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu">☰</button>
+    <nav class="site-nav" id="site-nav" aria-label="Primary">
+      <ul>
+        <li><a href="/services">Services</a></li>
+        <li><a href="/industries">Industries</a></li>
+        <li><a href="/projects">Case studies</a></li>
+        <li><a href="/capabilities">Capabilities</a></li>
+        <li><a href="/about">About</a></li>
+        <li class="nav-phone"><a href="tel:+12362583060">(236) 258-3060</a></li>
+        <li><a class="btn btn-primary" href="/contact">Contact us</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-header">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="/">Home</a></li>
+          <li><a href="/blog/">Insights</a></li>
+          <li>Retiring an old law firm server safely in BC</li>
+        </ol>
+      </nav>
+      <h1>Retiring an old law firm server safely in BC</h1>
+      <p class="post-meta">Law firms &middot; <time datetime="2026-12-13">13 December 2026</time></p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <article class="post-content">
+
+        <p>Many BC law firms moved to cloud practice software years ago and still have the old office server in a closet. It might run a locally installed practice or accounting program, hold a decade of document folders, or quietly collect email archives and trust records. Once the new system is live, nobody wants to touch the old box, so it stays on, unpatched, with a shared administrator password that only one former staff member remembers. Retiring it is a project, not a switch-off, and it is one of the places where client confidentiality and trust records are most likely to be lost or exposed.</p>
+
+        <p>This article is general information, not legal advice. Retention periods, the right form of archive and your obligations to clients should be confirmed with the Law Society of BC, your professional liability insurer and your own counsel. We cover the technical steps that make those decisions possible.</p>
+
+        <h2>Why the old server is a risk</h2>
+        <p>An old server that is no longer in daily use still causes trouble in four ways:</p>
+        <ul>
+          <li><strong>It still holds confidential data.</strong> Client files, correspondence, scanned documents and trust ledgers do not stop being confidential because the software has been replaced.</li>
+          <li><strong>It is no longer maintained.</strong> Operating systems and older applications stop receiving security updates. A server that is still reachable from the network becomes an easy target.</li>
+          <li><strong>Its backups quietly stop being useful.</strong> A backup job pointed at a server that has been unplugged or half-decommissioned can report success for months while protecting nothing. Or it fails every night and the alerts go to an inbox nobody reads.</li>
+          <li><strong>Its accounts outlive the people who used them.</strong> Former staff, students and outside bookkeepers may still have working logins, remote access or a route in through a router rule that was set up for a VPN years ago.</li>
+        </ul>
+        <p>The fix is not to keep the server running indefinitely. It is to move what you need to keep into a controlled place, prove it is complete and readable, and then retire the hardware on purpose.</p>
+
+        <h2>Step 1: Inventory what is actually on the server</h2>
+        <p>Most firms could not list everything on their server if asked. Start with a plain inventory before you export anything. Look for:</p>
+        <ul>
+          <li>The practice-management and accounting databases, and where their data files live.</li>
+          <li>Document folders, including scanned files, faxes and older templates that people still open.</li>
+          <li>Email archives, such as local PST files or exports stored on the server rather than in the mailbox.</li>
+          <li>Trust accounting data, including ledgers, bank reconciliation files and any accounting export. Trust records need particular care; see our guide to <a href="/blog/trust-accounting-security-bc-law-firms">trust accounting security for BC law firms</a>.</li>
+          <li>Backup sets, scheduled tasks and any backup software licences.</li>
+          <li>User accounts, administrator accounts, service accounts and any shared logins.</li>
+          <li>Remote access routes: VPN settings, port forwarding on the firewall, remote desktop tools and third-party remote support software.</li>
+          <li>Licence keys and vendor portal logins, which you will need if you ever have to read the old system again.</li>
+        </ul>
+        <p>Write the list down and keep it. It becomes the core of your retirement record.</p>
+
+        <h2>Step 2: Decide what must be kept, and for how long</h2>
+        <p>Not everything on an old server needs to be kept forever, and not everything can be deleted at will. Decide, category by category, what you must keep, who owns that decision, and how long it must be kept. Client files, trust records and accounting records each have their own considerations, and some may be subject to rules that apply to your firm as a whole. <!-- TODO owner: confirm the Law Society of BC retention guidance for client files and trust records to reference here, and whether Clearpine should ask firms to record the retention decision in writing before any deletion. --></p>
+        <p>Do not delete anything at this stage. Deletion comes last, and only after the archive has been tested.</p>
+
+        <h2>Step 3: Export, then check the export</h2>
+        <p>An export is only useful if it works. For each system on the server:</p>
+        <ul>
+          <li>Use the vendor's supported export or backup function, and record the version of the software and the date of the export.</li>
+          <li>Copy the result to storage that is separate from the old server. Do not leave the only copy on the machine being retired.</li>
+          <li>Open a sample of records from the export on a different computer. Check that matter files, attachments, dates and names come through intact.</li>
+          <li>For trust and accounting data, reconcile the balances in the export against the last reconciled statements. A conversion that looks complete but is off by a few dollars in a trust ledger is a serious problem, not a rounding error.</li>
+        </ul>
+        <p>If you are moving to a new platform, a vendor's conversion tool may do most of the work. Test it on a copy before the real cutover, and do not assume a tool that imported "successfully" has moved everything. Document-management and migration pitfalls are covered in our <a href="/blog/law-firm-document-management-bc">guide to document management for small BC law firms</a>.</p>
+
+        <h2>Step 4: Build a read-only archive you control</h2>
+        <p>Your archive is the copy you keep for the period you must keep records. It should:</p>
+        <ul>
+          <li>Live in storage you control, with encryption at rest and access limited to named people.</li>
+          <li>Be stored in more than one place, with at least one copy off site and not connected to the office network, so that ransomware cannot reach it.</li>
+          <li>Include a short readme: what is in the archive, which software and version produced it, where the licence keys are kept, and who can authorise access.</li>
+          <li>Be readable in practice. If you keep only the database files and nothing that can open them, you have kept a box of unreadable data. <!-- TODO owner: confirm whether Clearpine offers archive design and a virtual machine for reading legacy practice software, and how this is quoted. --></li>
+        </ul>
+        <p>For more on the backup side of this, see <a href="/blog/law-firm-backup-bc">how a small BC law firm should back up client files</a>.</p>
+
+        <h2>Step 5: Run in parallel, then freeze the old system</h2>
+        <p>Plan a short period when both systems are running, so staff can check that the new system has what they need. Be clear about which system is authoritative for each matter and each trust account, and when that changes. Then freeze the old system before the final export:</p>
+        <ul>
+          <li>Announce a cutover time and tell staff that the old system is now read-only.</li>
+          <li>Remove write permissions on the database and document folders, or take the application offline for the final export.</li>
+          <li>Take the final export after the freeze, then repeat the checks in Step 3 against that final export.</li>
+        </ul>
+        <p>Cutovers are often best done after hours or on a weekend, when nobody is trying to open a file during the change. After-hours work is billed separately under our managed IT agreement, which is worth knowing when you plan the timing.</p>
+
+        <h2>Step 6: Remove access before you remove power</h2>
+        <p>This is the step most often skipped. Before the server is unplugged, work through a short access checklist:</p>
+        <ul>
+          <li>Disable every user account that is no longer needed, including former staff, students and bookkeepers. Keep the record of who had access, in case you need it later.</li>
+          <li>Change the administrator and service-account passwords, and store the new ones in your password manager, not in a spreadsheet or on a sticky note.</li>
+          <li>Remove port forwarding, VPN rules and remote desktop access from the firewall and the server. Check that the old server is no longer reachable from the internet.</li>
+          <li>Remove any third-party remote support tools installed on the server, and revoke their access in the vendor portal.</li>
+          <li>Check that the scheduled backup jobs on the old server are disabled or pointed at the new environment, so that alerts stop arriving for a server that no longer exists.</li>
+        </ul>
+        <p>For a broader view of remote access in a law firm, see <a href="/blog/law-firm-remote-work-security-bc">remote work security for BC law firms</a>.</p>
+
+        <h2>Step 7: Keep the last good backup until the archive is proven</h2>
+        <p>Do not delete the last good backup of the old server until the archive has been opened, checked and signed off. Once the archive is verified, you can decide how long to keep the final backup set, following the retention decision from Step 2. Note the date of the last good backup in your retirement record.</p>
+
+        <h2>Step 8: Dispose of the hardware properly</h2>
+        <p>Drives from a law firm server should never leave the firm with client data still on them. There are two acceptable routes:</p>
+        <ul>
+          <li><strong>Secure wipe</strong> to a recognised standard, carried out by someone who can show you the result, or</li>
+          <li><strong>Physical destruction</strong> of the drives, with a certificate or written confirmation from whoever did it.</li>
+        </ul>
+        <p>Do not sell the server to a neighbour, give it to a student club or leave it with a recycler that does not provide a destruction record. If a lease or a supplier takes the hardware back, check whether the drives are included and what happens to them.</p>
+
+        <h2>Step 9: Write it down</h2>
+        <p>A short retirement record protects the firm if anyone later asks what happened to a client's file or a trust ledger. Keep it with your other IT records and include:</p>
+        <ul>
+          <li>The inventory from Step 1 and the retention decisions from Step 2.</li>
+          <li>The export dates, software versions and the results of the checks in Step 3, including the trust reconciliation.</li>
+          <li>Where the archive is stored and who can access it.</li>
+          <li>The date access was removed, and the date and method of disposal for each drive.</li>
+          <li>Who signed off each step.</li>
+        </ul>
+        <p>Your insurer may also ask about how the firm handled legacy systems. A clear record makes that conversation short.</p>
+
+        <h2>Common mistakes we see</h2>
+        <ul>
+          <li><strong>Switching the server off and forgetting it.</strong> The backup alerts go nowhere, and the one copy of an old document folder goes with it.</li>
+          <li><strong>Keeping the server online "just in case" for years.</strong> An unpatched machine with old accounts is a risk every day it stays connected.</li>
+          <li><strong>Trusting an import without reconciling it.</strong> Trust balances and billing history are the first things to check, not the last.</li>
+          <li><strong>Keeping the data and losing the way to read it.</strong> Licence keys, install media and the people who knew the system all matter later.</li>
+          <li><strong>Assuming the cloud vendor has everything.</strong> Ask what was imported, what was left behind and how you can export it yourself.</li>
+        </ul>
+
+        <h2>Where to start</h2>
+        <p>If your firm still has an office server from a previous practice-management or accounting system, the first step is a short review: what is on it, what is still connected and what would be lost if it failed tomorrow. That review does not need to be the whole retirement project, and it often shows quick wins, such as a backup job that has been failing for months or an account that should have been removed when someone left.</p>
+        <p>Clearpine Technologies is an Abbotsford-based managed IT provider serving law firms across the Lower Mainland, the Fraser Valley and Canada-wide by remote support. Read our <a href="/industries/law-firms">IT support for law firms</a> page, or our <a href="/blog/it-requirements-new-law-firm-bc">IT setup checklist for a new BC law firm</a> if you are also planning a new system.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Questions</span>
+        <h2>Common questions about retiring a law firm server</h2>
+      </div>
+      <div class="post-content">
+        <h3>Can we just switch the old server off once the new software is running?</h3>
+        <p>Not safely. Before a server is switched off, its data needs to be inventoried, exported or archived, checked, and kept for as long as your retention obligations require. Switching it off also tends to leave backup jobs failing quietly and old accounts still active.</p>
+        <h3>Does the cloud vendor keep a copy of our old data for us?</h3>
+        <p>Not usually in a form you can rely on. A vendor's copy of your data is not an archive you control. Confirm what the vendor imports, what it leaves behind, and whether you can export a complete copy yourself.</p>
+        <h3>Do we have to keep the old software running?</h3>
+        <p>Not always, but you need a way to read old records for as long as you must keep them. That might be an exported format you can open, a read-only archive, or an older program running on a virtual machine. The choice depends on your licence terms and your retention obligations, so confirm it with your vendor and your own counsel.</p>
+        <h3>What should happen to the hard drives when the server is retired?</h3>
+        <p>They should be securely wiped to a recognised standard or physically destroyed, and you should keep a written record of which drives were handled, when, and by whom. Drives should never be sold, donated or thrown out with client data still on them.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="cta">
+        <h2>Planning to retire an old server?</h2>
+        <p>Book a free IT assessment and we will tell you honestly what is still on it, what is still connected and what to do first.</p>
+        <div class="cta-actions">
+          <a class="btn btn-light" href="/free-it-assessment">Book a free IT assessment</a>
+          <a class="btn btn-light" href="tel:+12362583060">Call (236) 258-3060</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4>Clearpine Technologies</h4>
+        <p>Managed IT, cybersecurity and infrastructure deployment for Canadian clinics and public sector. Abbotsford, British Columbia.</p>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="/services#managed-it">Managed IT support</a></li>
+          <li><a href="/free-it-assessment">Free IT assessment</a></li>
+          <li><a href="/services#cybersecurity">Cybersecurity</a></li>
+          <li><a href="/services#deployment">Hardware deployment</a></li>
+          <li><a href="/services#project-management">Project management</a></li>
+          <li><a href="/services#additional">Additional services</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="/industries">Industries</a></li>
+          <li><a href="/projects">Case studies</a></li>
+          <li><a href="/capabilities">Capabilities statement</a></li>
+          <li><a href="/about">About us</a></li>
+          <li><a href="/blog/">Insights</a></li>
+          <li><a href="/contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+12362583060">(236) 258-3060</a></li>
+          <li><a href="mailto:info@clearpinetech.ca">info@clearpinetech.ca</a></li>
+          <li>Abbotsford, BC, Canada &middot; <a href="https://maps.app.goo.gl/QUKnd2QTRrVnYjWF9" rel="noopener">Google Maps</a></li>
+          <li><a href="https://g.page/r/CSSKcdn393goEBM/review" rel="noopener">Leave us a Google review</a></li>
+          <li>Serving the Fraser Valley,<br>Lower Mainland &amp; Canada-wide</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span data-year>2026</span> Clearpine Technologies Inc. All rights reserved.</span>
+      <span>Corporation number 1818348-1 &middot; BC registration A0143401</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

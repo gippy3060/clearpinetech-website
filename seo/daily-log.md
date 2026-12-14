@@ -484,3 +484,14 @@
 - Owner-confirmed facts used exactly: $95 per user per month, minimum 5 users, 1-year agreement; M365, after-hours and on-site billed separately; on-site free if not fixable remotely; free assessment within 300 km of Abbotsford or remote.
 - Target keywords: trust accounting security BC law firm, trust account fraud BC lawyer, law firm trust ledger backup, Law Society trust records IT, trust account audit trail.
 - Next steps: deepen `/industries/dental` (still the thinnest vertical page with no dedicated FAQ on imaging and privacy), then a naturopath/massage/psychologist angle on `/industries/allied-health`; once #84/#101/#109 merge, cross-link the law-firm posts; owner to confirm the trust-record retention period and the Law Society guidance link flagged by TODO in this post, and to resolve the other TODOs on the location pages.
+
+## 2026-12-14
+- Audit: 0 errors at start (31 warnings, lastmod-vs-commit and home-support/other-routine pages); 0 errors at end (31 warnings, 119 pages).
+- Checked the log first: last run (12-11) suggested deepening `/industries/dental`. That page already had a service block, imaging section, cost line and seven FAQs, so this run added the missing "what to ask an IT provider" guidance rather than repeating the basics.
+- Changes to `/industries/dental`:
+  - New section "Questions to ask any IT provider about your dental office" (`#ask-provider`): vendor experience, where X-rays/pans/CBCT are stored and backed up, per-person logins and offboarding, what the monthly price includes (owner-confirmed: M365, after-hours and on-site billed separately; on-site free if not fixable remotely), behaviour during an internet outage, and restore tests. Links the free IT assessment.
+  - Tightened the assessment FAQ wording, which repeated "free" in both the visible answer and the FAQPage JSON-LD (the two texts still match).
+- Sitemap: bumped lastmod for `/industries/dental`.
+- Target keywords: IT provider dental office questions, dental office IT provider BC, Dentrix/Eaglesoft IT support, CBCT backup dental, dental practice IT support Abbotsford.
+- Not changed: no new claims, prices or case studies were added. The dental page's privacy answer still refers to PIPA and the College of Dental Surgeons of BC, and the owner TODOs remain.
+- Next steps: deepen `/industries/allied-health` with naturopath, massage and psychology angles (or a short section on each practice type), using only facts already on the site; then the still-pending `/industries/physiotherapy` or `/industries/veterinary` depth check; once the open law-firm PRs merge, cross-link the trust-accounting post from the new law-firm location text; owner to confirm the TODOs on the dental page (software experience, part-time staff pricing, storage planning).

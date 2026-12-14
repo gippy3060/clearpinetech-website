@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Firewalls and Microsoft updates for BC offices | Clearpine</title>
+<meta name="description" content="Why firewalls and timely Microsoft security updates matter for BC clinics and law firms, and a practical monthly checklist.">
+<link rel="canonical" href="https://clearpinetech.ca/blog/firewall-microsoft-security-updates-bc">
+
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="theme-color" content="#123b2f">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Clearpine Technologies">
+<meta property="og:locale" content="en_CA">
+<meta property="og:url" content="https://clearpinetech.ca/blog/firewall-microsoft-security-updates-bc">
+<meta property="og:title" content="Firewalls and Microsoft security updates for BC offices">
+<meta property="og:description" content="Why firewalls and timely Microsoft security updates matter for BC clinics and law firms, and a practical monthly checklist.">
+<meta property="og:image" content="https://clearpinetech.ca/img/og-clearpine.png">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/css/styles.css" as="style">
+<link rel="stylesheet" href="/css/styles.css">
+<script defer src="/js/main.js"></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://clearpinetech.ca/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Insights",
+          "item": "https://clearpinetech.ca/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Firewalls and Microsoft security updates: what BC clinics and law firms should check",
+          "item": "https://clearpinetech.ca/blog/firewall-microsoft-security-updates-bc"
+        }
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://clearpinetech.ca/blog/firewall-microsoft-security-updates-bc#article",
+      "headline": "Firewalls and Microsoft security updates: what BC clinics and law firms should check",
+      "description": "Why firewalls and timely Microsoft security updates matter for BC clinics and law firms, and a practical monthly checklist.",
+      "url": "https://clearpinetech.ca/blog/firewall-microsoft-security-updates-bc",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://clearpinetech.ca/blog/firewall-microsoft-security-updates-bc"
+      },
+      "datePublished": "2026-12-14",
+      "dateModified": "2026-12-14",
+      "inLanguage": "en-CA",
+      "image": "https://clearpinetech.ca/img/og-clearpine.png",
+      "author": {
+        "@id": "https://clearpinetech.ca/#organization"
+      },
+      "publisher": {
+        "@id": "https://clearpinetech.ca/#organization"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is the router my internet provider gave me enough?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is often enough for a very small, low-risk office with no patient or client data on site. Once you have a server, imaging equipment, a card terminal or staff working remotely, a business-grade firewall with logging, segmented networks and managed updates is usually the better choice. We can tell you which applies to your office during an assessment."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need to patch Microsoft 365 as well as Windows?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Microsoft 365 apps are updated largely by the service, but the Windows desktop apps, the devices that connect to them and any on-premises servers still need regular updates. Ask your provider which parts are handled automatically and which need checking."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should I do if I hear about a serious Microsoft flaw?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Do not wait for a newsletter. Call your IT provider, confirm whether the affected product is in use, and ask when the update will be applied. If your office holds client or patient information and you think it may have been accessed, read our guide to responding to a cyber incident in a BC clinic or in a law firm."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a firewall stop ransomware?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It can reduce the paths ransomware uses to reach your network, but it cannot stop a user from running a malicious file they were tricked into opening. Combine it with endpoint protection, patching, multi-factor authentication and an offline or immutable backup. Our article on five security gaps we see in clinics covers the most common ones."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/">
+      <svg class="brand-mark" viewBox="0 0 40 40" role="img" aria-label="Clearpine Technologies logo" xmlns="http://www.w3.org/2000/svg">
+        <rect width="40" height="40" rx="9" fill="#123b2f"/>
+        <path d="M20 8l6.5 11h-3.6L27 26.5h-4.4L20 32l-2.6-5.5H13L17.1 19h-3.6L20 8z" fill="#2d8a6b"/>
+        <rect x="18.7" y="27" width="2.6" height="6" rx="1.1" fill="#c9a227"/>
+      </svg>
+      <span class="brand-text">
+        <span class="brand-name">Clearpine</span>
+        <span class="brand-tag">Technologies</span>
+      </span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu">☰</button>
+    <nav class="site-nav" id="site-nav" aria-label="Primary">
+      <ul>
+        <li><a href="/services">Services</a></li>
+        <li><a href="/industries">Industries</a></li>
+        <li><a href="/projects">Case studies</a></li>
+        <li><a href="/capabilities">Capabilities</a></li>
+        <li><a href="/about">About</a></li>
+        <li class="nav-phone"><a href="tel:+12362583060">(236) 258-3060</a></li>
+        <li><a class="btn btn-primary" href="/contact">Contact us</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-header">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="/">Home</a></li>
+          <li><a href="/blog/">Insights</a></li>
+          <li>Firewalls and Microsoft security updates: what BC clinics and law firms should check</li>
+        </ol>
+      </nav>
+      <h1>Firewalls and Microsoft security updates: what BC clinics and law firms should check</h1>
+      <p class="post-meta">Clinics and law firms &middot; <time datetime="2026-12-14">14 December 2026</time></p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <article class="post-content">
+
+<p>Most small clinics and law firms are protected by two things they rarely think about: the firewall at the edge of the office network, and the security updates that Microsoft ships for Windows, Microsoft 365 and the server software behind them. When either one is missing, an attacker does not need anything clever. They look for an exposed device, an unpatched flaw, or a remote-access door someone forgot to close. This guide explains what a firewall actually does, where small offices usually go wrong with firewalls and patching, and how we track new Microsoft vulnerabilities so we can say what they mean for your practice. It is general information about IT security, not legal advice. Your professional obligations under PIPA, PIPEDA or the Law Society of BC rules are a matter for your own regulator and counsel.</p>
+
+<h2>What a firewall does, and what it does not</h2>
+<p>A firewall sits between networks and decides what traffic may pass. In a clinic or law office, the most important job is between the internet and the rest of the office: it stops unsolicited connections from coming in and controls which devices may reach out. Most routers and modems include a basic firewall. A business-grade firewall adds things a home router does not: logging, intrusion prevention, controlled VPN access for staff who work remotely, separate networks for patients, guests and devices like card terminals, and alerts when something unusual happens.</p>
+<p>A firewall is not a complete defence. It cannot stop a staff member from entering their password into a phishing page, and it does not protect a laptop once the laptop has left the office. It works best as one layer alongside multi-factor authentication, endpoint protection, current patches and backups that are tested.</p>
+
+<h2>Where small offices usually get firewalls wrong</h2>
+<ul>
+  <li><strong>Remote access left open.</strong> Remote Desktop, older VPN appliances or remote-support tools exposed directly to the internet are one of the most common routes into small networks. Access should go through a VPN or a managed remote-access service with multi-factor authentication, not a port forwarded from the router.</li>
+  <li><strong>The device is never updated.</strong> Firewalls, VPN gateways and routers run their own firmware. Vendors release fixes for them, and attackers often scan for devices that have not received them. Someone has to be responsible for checking this, usually on the same monthly rhythm as Windows.</li>
+  <li><strong>Default settings and old accounts.</strong> The admin password from the installer, a guest network that can reach the server, or a vendor account nobody remembers can each undo the value of the firewall.</li>
+  <li><strong>No one reads the logs.</strong> A firewall that blocks thousands of attempts a day is doing its job. Without alerts or a periodic review, nobody notices when one attempt gets through.</li>
+  <li><strong>Windows Firewall switched off to fix something.</strong> Disabling the host firewall is a common quick fix for an application that will not connect, and it is easy to forget to switch back on. Host firewalls should be configured with rules for that application, not turned off.</li>
+</ul>
+
+<h2>Why Microsoft vulnerabilities matter to a small office</h2>
+<p>Microsoft publishes security updates for Windows, Microsoft 365 apps, Exchange and server products on a regular schedule, usually on the second Tuesday of each month, which the industry calls Patch Tuesday. Microsoft also issues out-of-band updates when a serious flaw is being actively exploited and waiting for the next scheduled release would be too long. Each release lists the vulnerabilities it fixes, and the most serious ones are described as critical or as known to be exploited.</p>
+<p>For a clinic or law firm, the question is not whether a given flaw sounds dramatic. It is whether the affected product is in your environment, whether it can be reached from the internet or by someone who has already phished a user, and whether the patch can be applied without breaking your practice-management, imaging or document software. A flaw in a server that only your IT provider can reach is different from one in a Windows client that opens email attachments on the front desk.</p>
+<p>Windows lifecycle dates matter as well. Once a version of Windows or a server product reaches end of support, it stops receiving security updates, and any new flaws found in it stay unfixed. Windows 10 reached end of support in October 2025, so any office still running it on a business device should have a replacement plan. <!-- TODO owner: confirm the current Clearpine position on Windows 10 extended security updates before advising clients on them. --></p>
+
+<h2>A practical patching routine for BC clinics and law firms</h2>
+<ol>
+  <li><strong>Inventory first.</strong> Know which computers, servers, firewalls, VPN devices, printers and imaging stations you have, and who is responsible for each one. Anything you cannot list cannot be patched.</li>
+  <li><strong>Patch on a schedule.</strong> Apply Windows and Microsoft 365 updates monthly, with a short window after Patch Tuesday for testing on a few machines, and an out-of-band response when Microsoft flags an actively exploited flaw.</li>
+  <li><strong>Check the edge devices too.</strong> Confirm the firmware on your firewall, router and VPN gateway each month, and subscribe to the vendor's security notices.</li>
+  <li><strong>Test before you roll out to imaging and practice software.</strong> Some clinical and legal applications depend on specific Windows builds. Check the vendor's supported versions before a broad update, and keep a rollback plan.</li>
+  <li><strong>Record what you did.</strong> A dated note of what was patched, what was deferred and why is useful evidence of reasonable safeguards, and it makes the next review faster.</li>
+</ol>
+
+<h2>Firewall settings worth reviewing this month</h2>
+<ul>
+  <li>Admin credentials for the firewall and router are unique, long, and stored in your password manager, not the installer's default.</li>
+  <li>No inbound port is open to the internet unless someone can name the service behind it and why it is needed.</li>
+  <li>Patient Wi-Fi, guest devices and card terminals sit on separate networks from the server, imaging stations and staff workstations.</li>
+  <li>Remote access requires multi-factor authentication and is removed for anyone who has left.</li>
+  <li>Logs and alerts go somewhere someone reads, at least weekly.</li>
+  <li>The firmware version is current, and the vendor support date is known.</li>
+</ul>
+
+<h2>How we track Microsoft and firewall vulnerabilities for our clients</h2>
+<p>Microsoft and firewall vendors publish security notices all the time, and most do not touch a typical clinic or law office. <!-- TODO owner: confirm whether Clearpine will publish plain-language notes for significant Microsoft and firewall vulnerabilities, how often, and who reviews them before they go up. --> Where an issue is significant and affects products common in our clinic and law-firm clients' offices, we intend to explain what it is, who is affected and what to do, and we will not describe a vulnerability as affecting your office unless we have checked. If you want to know whether a specific issue affects your practice, book a <a href="/free-it-assessment">free IT assessment</a> or call <a href="tel:+12362583060">(236) 258-3060</a>.</p>
+
+<h2>Frequently asked questions</h2>
+<h3>Is the router my internet provider gave me enough?</h3>
+<p>It is often enough for a very small, low-risk office with no patient or client data on site. Once you have a server, imaging equipment, a card terminal or staff working remotely, a business-grade firewall with logging, segmented networks and managed updates is usually the better choice. We can tell you which applies to your office during an assessment.</p>
+<h3>Do I need to patch Microsoft 365 as well as Windows?</h3>
+<p>Microsoft 365 apps are updated largely by the service, but the Windows desktop apps, the devices that connect to them and any on-premises servers still need regular updates. Ask your provider which parts are handled automatically and which need checking.</p>
+<h3>What should I do if I hear about a serious Microsoft flaw?</h3>
+<p>Do not wait for a newsletter. Call your IT provider, confirm whether the affected product is in use, and ask when the update will be applied. If your office holds client or patient information and you think it may have been accessed, read our guide to <a href="/blog/clinic-cyber-incident-response-bc">responding to a cyber incident in a BC clinic</a> or <a href="/blog/law-firm-cyber-incident-response-bc">in a law firm</a>.</p>
+<h3>Can a firewall stop ransomware?</h3>
+<p>It can reduce the paths ransomware uses to reach your network, but it cannot stop a user from running a malicious file they were tricked into opening. Combine it with endpoint protection, patching, multi-factor authentication and an offline or immutable backup. Our article on <a href="/blog/five-clinic-security-gaps">five security gaps we see in clinics</a> covers the most common ones.</p>
+
+<h2>Next steps</h2>
+<p>Pick one thing this week: check the firmware on your firewall, confirm that no remote-access port is open to the internet, or ask your provider for last month's patch report. If you are not sure what you have, that is the first thing to find out. Our <a href="/industries/medical-clinics">medical clinic IT support</a> and <a href="/industries/law-firms">law firm IT support</a> pages describe how we handle this for practices like yours.</p>
+
+      </article>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="cta">
+        <h2>Want your firewall and patching checked?</h2>
+        <p>Book a free IT assessment and we'll review your firewall, remote access and patch status.</p>
+        <div class="cta-actions">
+          <a class="btn btn-light" href="/free-it-assessment">Book a free IT assessment</a>
+          <a class="btn btn-light" href="tel:+12362583060">Call (236) 258-3060</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4>Clearpine Technologies</h4>
+        <p>Managed IT, cybersecurity and infrastructure deployment for Canadian clinics and public sector. Abbotsford, British Columbia.</p>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="/services#managed-it">Managed IT support</a></li>
+          <li><a href="/free-it-assessment">Free IT assessment</a></li>
+          <li><a href="/services#cybersecurity">Cybersecurity</a></li>
+          <li><a href="/services#deployment">Hardware deployment</a></li>
+          <li><a href="/services#project-management">Project management</a></li>
+          <li><a href="/services#additional">Additional services</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="/industries">Industries</a></li>
+          <li><a href="/projects">Case studies</a></li>
+          <li><a href="/capabilities">Capabilities statement</a></li>
+          <li><a href="/about">About us</a></li>
+          <li><a href="/blog/">Insights</a></li>
+          <li><a href="/contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+12362583060">(236) 258-3060</a></li>
+          <li><a href="mailto:info@clearpinetech.ca">info@clearpinetech.ca</a></li>
+          <li>Abbotsford, BC, Canada &middot; <a href="https://maps.app.goo.gl/QUKnd2QTRrVnYjWF9" rel="noopener">Google Maps</a></li>
+          <li><a href="https://g.page/r/CSSKcdn393goEBM/review" rel="noopener">Leave us a Google review</a></li>
+          <li>Serving the Fraser Valley,<br>Lower Mainland &amp; Canada-wide</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span data-year>2026</span> Clearpine Technologies Inc. All rights reserved.</span>
+      <span>Corporation number 1818348-1 &middot; BC registration A0143401</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

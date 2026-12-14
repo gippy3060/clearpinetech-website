@@ -495,3 +495,19 @@
 - Target keywords: IT provider dental office questions, dental office IT provider BC, Dentrix/Eaglesoft IT support, CBCT backup dental, dental practice IT support Abbotsford.
 - Not changed: no new claims, prices or case studies were added. The dental page's privacy answer still refers to PIPA and the College of Dental Surgeons of BC, and the owner TODOs remain.
 - Next steps: deepen `/industries/allied-health` with naturopath, massage and psychology angles (or a short section on each practice type), using only facts already on the site; then the still-pending `/industries/physiotherapy` or `/industries/veterinary` depth check; once the open law-firm PRs merge, cross-link the trust-accounting post from the new law-firm location text; owner to confirm the TODOs on the dental page (software experience, part-time staff pricing, storage planning).
+
+## 2026-12-14 — competitor keyword check (Competitive keywords routine)
+- Queries run: "best MSP Lower Mainland managed IT services Vancouver", "business IT support Vancouver BC small business IT support Surrey Burnaby", "best MSP in Lower Mainland BC 2026", "small business IT support Fraser Valley Abbotsford Langley managed IT 2026", "Hexafusion OR Glimpse Networks OR Integrity Tech Consulting managed IT pricing 2026".
+- Keyword findings:
+  - "best MSP Lower Mainland" returns directories (Clutch, BBB) rather than a credible ranking. Clutch notes sponsored placements, so its order is not evidence of quality.
+  - "MSP BC" is polluted by the Medical Services Plan (health insurance). Use "managed IT" or "managed service provider" alongside the acronym. Logged in the keyword-map rules.
+  - "Business IT support" and "small business IT support" are served mostly by Surrey, Burnaby and Abbotsford/Langley firms, and by vendor pages with per-hour pricing. No single winner.
+- New competitors added to the keyword map: Modality Technology Partners (Abbotsford), Coleman Technologies (Langley), Network Shape (Langley), F12.net (Surrey), Microserve (Burnaby), ITBCPRO / CompuBC / ActiveCo (Burnaby, Delta, Port Coquitlam), CyberITEX (Vancouver).
+- Pricing signals (third-party or competitor-published, not verified):
+  - Hexafusion example: 6-user cloud-only retail business on its Essentials plan at $599/month (about $100/user). It prices per unit, where a unit is a user, computer or email address, whichever is highest.
+  - Clutch Abbotsford page: hourly rates about $100–$199.
+  - A Surrey vendor page cites $130–$185/hour for on-site work. Single-source, treat as a rough estimate.
+  - Market guides: $75–$250 per user per month, depending on scope.
+- No Clearpine site changes this run. Keyword priorities in the map are unchanged. Nothing here changes Clearpine's owner-confirmed price ($95/user/month, minimum 5 users, 1-year term).
+- Gaps: no pricing pages found for Glimpse Networks or Integrity Tech Consulting. Next step is a direct site check on each.
+- Suggested next step for the owner: decide whether the "managed service provider" phrasing should go into the `/locations/abbotsford` and `/locations/langley` titles, since Coleman and Modality are now the closest Abbotsford/Langley rivals.

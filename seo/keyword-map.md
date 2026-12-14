@@ -1,7 +1,7 @@
 # Competitive keyword map: Lower Mainland business IT
 
 Owned by the **Daily SEO, competitive keywords** routine. That routine re-checks
-competitors each week and updates this file. Last updated: 2026-10-09.
+competitors and updates this file. Last full update: 2026-10-09. Last competitor check: 2026-12-14 (see daily log).
 
 ## Who we're competing with (Oct 2026 snapshot)
 
@@ -19,6 +19,15 @@ competitors each week and updates this file. Last updated: 2026-10-09.
 | Glimpse Networks | Vancouver | Outsourced IT department **or** co-managed, M365 backup |
 | Resolved IT, Superion, IX Solutions | Surrey | Managed IT, Microsoft 365, cybersecurity |
 | Raxxos | Cloverdale | Langley/Surrey managed IT |
+| Modality Technology Partners | Abbotsford | Microsoft 365, cybersecurity, helpdesk, backup/DR; "local and responsive"; founded 2008 (new, Dec 2026) |
+| Coleman Technologies | Langley | Managed IT, cybersecurity and "AI" firm; helpdesk and long-term IT planning (new, Dec 2026) |
+| Network Shape | Langley | Managed IT and network infrastructure for SMBs; Clutch review from Apr 2026 (new, Dec 2026) |
+| F12.net | Surrey | Surrey office; says it also serves Burnaby, Coquitlam, Richmond, Langley, Abbotsford (new, Dec 2026) |
+| Microserve | Burnaby | Serves Vancouver, Burnaby, Surrey, Coquitlam, New Westminster, Richmond (new, Dec 2026) |
+| ITBCPRO / CompuBC / ActiveCo | Burnaby / Delta / Port Coquitlam | Lower Mainland SMB managed IT and cybersecurity; listed in BBB and directories (new, Dec 2026) |
+| CyberITEX | Vancouver | "Remote-first" IT support across Vancouver and the Lower Mainland (new, Dec 2026) |
+
+**Directory caveat:** Clutch.co is the main "best MSP Vancouver" result, but its order is sponsored or featured in places. Do not cite Clutch rank as proof of quality. Its Abbotsford page shows hourly rates of about $100–$199 (Dec 2026).
 
 **Patterns worth copying, done honestly:**
 1. One landing page per **service × city** pair, but only where the content is really different.
@@ -105,4 +114,5 @@ Priority: A = build first, B = next, C = later. Status: `todo` / `done (URL)`.
 ## Rules for this map
 - Never mass-produce city-swapped pages. A city page needs local specifics (business districts, travel/onsite times from Abbotsford, local industries).
 - Healthcare and law-firm vertical keywords belong to the *Lower Mainland MSP (doctors & lawyers)* routine. Home-user keywords belong to the *home remote support* routine. Link to their pages; don't duplicate them.
+- "MSP" alone is ambiguous in search: BC's Medical Services Plan (health insurance) dominates results for "MSP BC". Pair the acronym with "managed IT" or "managed service provider" in titles and body copy, and never target bare "MSP BC".
 - Don't claim pricing, response times, certifications or partnerships until the owner confirms them. Mark these `<!-- TODO owner: ... -->`.

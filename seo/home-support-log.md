@@ -712,3 +712,19 @@ Separate from the business/MSP SEO work. Scope: `/home-support/` URLs only.
 1. Blog: "Why does my printer go offline overnight?" (link Lexmark, Xerox and Brother pages; avoid repeating the general offline checklist in the existing printer post), "Do I have to pay to activate my Roku?", "Why is my TV talking to me?".
 2. Brand pages still open in the printer and router lists: Shaw (ISP-supplied, Canada) and a Ring/Arlo/Nest cross-link on the Netgear page.
 3. Housekeeping: add Acer to HP and Lenovo related links; add ASUS to TP-Link and Netgear related links; resolve remaining stale lastmod warnings on home-support pages when those pages next change.
+
+## 2026-12-14
+- Added home-user blog post `/blog/why-is-my-tv-talking-to-me` ("Why Is My TV Talking to Me? How to Turn It Off", about 1,000 words, BlogPosting + Breadcrumb JSON-LD). It explains the two spoken features that cause the problem and how they differ: the menu voice (screen reader: Samsung Voice Guide, LG Audio Guidance, Sony TalkBack or Screen reader, Roku's spoken-menu setting) and audio description (a separate setting, also inside some apps). It gives six plain steps to turn them off, says a cable or satellite box has its own talking setting, explains that a talking menu is not a virus, and warns about "your TV is hacked" scam calls with CAFC and FTC links. Brand names are named in a disclaimer at top and bottom, with the never-call-first statement, CAD price note, US phone note and hours.
+- Linked from the smart TV hub (new "Is your TV reading the menus out loud?" line above "By brand"), and the post links to the Samsung, LG, Sony and Roku pages. Added to the blog index (list and JSON-LD) and `sitemap.xml`. Bumped lastmod for the blog index and the smart TV hub (clears a stale-lastmod warning on the hub).
+- Deliberately left out: model names and years, exact menu paths beyond "names differ by model", the Roku setting's exact name, remote button timings, and any claim about which models have the mute-hold shortcut.
+- `scripts/seo_audit.py`: 0 errors (30 warnings, all pre-existing title-length or lastmod notes on other pages).
+- Target keywords (CA + US): TV talking to me, TV reading menu out loud, turn off TV voice guide, Samsung Voice Guide off, LG audio guidance off, Sony TalkBack off, Roku screen reader off, TV talking help for seniors, audio description on TV.
+- Owner TODOs on the page: remote tool, payment methods, follow-up sessions (same as the other TV pages).
+- Note: the 12-12 (Shaw) and 12-13 (printer overnight) entries live on unmerged branches, so this section may need a trivial merge when they land (keep all entries).
+
+### Next steps
+1. Blog: "Do I have to pay to activate my Roku?" (check the Roku page's free-setup wording first so the two agree).
+2. Cross-link the Samsung, LG and Sony TV pages to the new TV-talking post (one line each in the "More" area).
+3. Netgear page: add a Ring/Arlo/Google Nest cross-link (smart home and cameras).
+4. Housekeeping: add Acer to the HP and Lenovo related links; add ASUS to the TP-Link and Netgear related links; clear remaining stale lastmod warnings on home-support pages when those pages next change.
+5. Owner TODOs still open site-wide: remote tool names for phones and TVs, French support and Chromebook support, two-session wording.

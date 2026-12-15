@@ -1,7 +1,7 @@
 # Competitive keyword map: Lower Mainland business IT
 
 Owned by the **Daily SEO, competitive keywords** routine. That routine re-checks
-competitors each week and updates this file. Last updated: 2026-10-09.
+competitors and updates this file. Last updated: 2026-12-15 (target phrase check added; see `seo/competitor-log.md`).
 
 ## Who we're competing with (Oct 2026 snapshot)
 
@@ -42,6 +42,26 @@ competitors each week and updates this file. Last updated: 2026-10-09.
 Market guides put Vancouver managed IT at roughly $100–$200/user/mo, with $160–$310 for regulated
 (healthcare/finance) work. Clearpine offer: **free, no-obligation IT assessment** at `/free-it-assessment`.
 Clearpine pricing (owner-confirmed 2026-10-09): **managed IT $95/user/month, min 5 users, 1-year term**; M365 licences, after-hours and on-site visits extra (on-site free if it can't be fixed remotely); free assessment **on site anywhere within 300 km of Abbotsford, any business size**.
+
+## Target phrase check (2026-12-15)
+
+Phrases checked: *best MSP Lower Mainland*, *business IT support Vancouver / Lower Mainland*, *small business IT support Surrey / Burnaby / BC*, *managed IT Langley / Surrey*. Method: standard web search only, so these are sampled directory and vendor results, not rank tracking. There is no position data for these phrases yet.
+
+**What the results show**
+- **Directories own the "best" and "top" queries.** Clutch's city and province MSP lists (Vancouver, Burnaby, Surrey, Langley, Richmond, Port Coquitlam, BC) are the first hit for most of these phrases. DesignRush (Vancouver, updated May 2026) and GoodFirms also rank. Clearpine did not appear in the directory results checked.
+- **New names on Clutch's Lower Mainland lists** (not yet in the map above): Nucleus Networks (top of Clutch's Vancouver list, updated July 2026), Net at Work, F12.net, Superion (Burnaby / Port Coquitlam), Com Pro Managed Business Solutions (Vancouver; 4.9/5 and mostly small-business clients on Clutch), ITS (Greater Vancouver), Coleman Technologies (Langley; "managed IT, cybersecurity and AI"), Smartt (Langley, Burnaby office, 24/7 helpdesk), Alpha Geek Computers and Gennix IT Consulting (Langley), Teckpath (Burnaby, publishes a buyer's guide).
+- **GAM Tech** claims "#1 in Western Canada" on the 2026 MSP 501. That claim is self-reported. Its service areas are Burnaby, Richmond, Surrey and Langley.
+- **Fusion Computing** is quoted at $180/user/mo in a Resolute comparison article (second-hand; not checked on Fusion's own site). That matches the price table above.
+- **Small-business messaging** is common. Clutch lists Com Pro with about 80% small-business clients; Integrity Tech's chamber listing targets small businesses, non-profits and churches in Langley, Cloverdale and Surrey. Several firms say "small business" in their hero copy, so this phrase is contested but not owned.
+- **Buyer guides** from Teckpath and Resolute tell readers to check contract term, exit process, Canadian vs offshore support, SLA and privacy. These are the criteria we should answer on our own pages.
+
+**Gaps for Clearpine (from this check)**
+1. **No `/managed-it-services` or `/business-it-support` page exists yet.** Both are priority A in the map (cluster 1) and are the closest match to "business IT support" and "small business IT support". They are the largest gap for the phrases in the request.
+2. **No "best MSP" or "top IT company" content.** Directories own these queries. A comparison-style page ("how to choose a managed IT provider in the Lower Mainland", which the map already lists as a blog target) can answer the buyer's question honestly without ranking claims. Do not publish a "best" claim about ourselves unless the owner can back it up.
+3. **Surrey and Langley** have strong competition (Coleman, Smartt, Raxxos, Integrity). `/locations/surrey` and `/locations/langley` are still A-priority and need local content, the same as the other location pages.
+4. **Published pricing** is now a common differentiator ($80 Integrity, $89 North Star, $99 to $150 Vancouver MSP, $180 Fusion). Clearpine's $95 with a 5-user minimum is inside that range. Keep the price on the site and in comparison content, as the owner has confirmed.
+
+**Owner to confirm before anything is published:** whether Clearpine is listed on Clutch, Google Business Profile or DesignRush (review requests are the fastest way into those lists); the case-study or reference clients we can name; the response-time commitment, which the map says must not be claimed until confirmed.
 
 ## Search Console signals (owner screenshot, 2026-10-13, last 3 months)
 

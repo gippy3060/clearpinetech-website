@@ -23,3 +23,13 @@ Daily run for the **Competitor Keywords SEO Clearpine** routine. Each entry reco
 3. Named reference clients and response-time commitment, which must be confirmed before they appear on any page.
 
 **Limits:** sampled search results only, with no rank position data. Competitor ratings and pricing are self-reported or from directories and are unverified.
+
+## 2026-12-15 (keyword review)
+
+Review of `seo/keyword-map.md`, applied on the same day:
+- Added a "best MSP / top IT company Lower Mainland" row as an owner decision. No "best" claim about Clearpine.
+- Gave each keyword cluster one primary page. Region-wide and business terms go to `/managed-it-services` and `/business-it-support`; Vancouver and Burnaby terms go to their location pages.
+- Raised `/locations/vancouver` from B to A. Added `/locations/burnaby` as A (page exists). Added New Westminster and North Vancouver as B (pages exist). Richmond, Coquitlam and Delta stay C with no page yet.
+- Replaced the `/services/...` paths with anchored sections on `services.html`, since the site has no `/services/` folder.
+- Flagged the Search Console table as stale (data from 2026-10-13). The owner needs a fresh export.
+- No site pages, prices or response-time claims were changed.

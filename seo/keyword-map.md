@@ -65,6 +65,8 @@ Phrases checked: *best MSP Lower Mainland*, *business IT support Vancouver / Low
 
 ## Search Console signals (owner screenshot, 2026-10-13, last 3 months)
 
+**STALE as of 2026-12-15:** this data is about two months old. The owner needs to export a fresh 3-month Search Console view before these rows drive any priority decision.
+
 Google is already showing the site for these searches; no position data yet. These are the
 fastest wins, so they come first among the A rows. Re-check monthly and replace this table.
 
@@ -88,27 +90,32 @@ Priority: A = build first, B = next, C = later. Status: `todo` / `done (URL)`.
 ### 1. Core MSP / business IT support (head terms)
 | Keywords | Target page | Pri | Status |
 |---|---|---|---|
-| managed IT services Lower Mainland, managed service provider BC, MSP Fraser Valley | `/managed-it-services` (new pillar) | A | todo |
-| business IT support Lower Mainland, small business IT support BC, IT support for small business | `/business-it-support` (new pillar) | A | todo |
-| IT company Abbotsford, IT services Abbotsford, managed IT Abbotsford | `/locations/abbotsford` (strengthen) | A | todo |
+| managed IT services Lower Mainland, managed service provider BC, MSP Fraser Valley | `/managed-it-services` (new pillar) **— primary for region-wide MSP terms** | A | todo |
+| business IT support Lower Mainland, business IT support Vancouver, small business IT support BC, IT support for small business | `/business-it-support` (new pillar) **— primary for business / small-business terms** | A | todo |
+| best MSP Lower Mainland, top MSP Vancouver, best IT company Lower Mainland | **Owner decision, no page yet.** If built, only as a "how to choose a provider" section on `/managed-it-services`. No "best" claim about Clearpine. | A (decision) | TODO owner |
+| IT company Abbotsford, IT services Abbotsford, managed IT Abbotsford | `/locations/abbotsford` (strengthen; home base) | A | todo |
 | IT support Surrey, managed IT Surrey | `/locations/surrey` (strengthen) | A | todo |
 | IT support Langley, managed IT Langley | `/locations/langley` (strengthen) | A | todo |
 | IT support Chilliwack, managed IT services Chilliwack, managed service provider Chilliwack | `/locations/chilliwack` (strengthen) | A | todo |
-| IT services Vancouver, managed IT Vancouver | `/locations/vancouver` (strengthen) | B | todo |
-| IT support Burnaby / Richmond / Coquitlam / Delta | strengthen existing or add when content is unique | C | todo |
-| outsourced IT department, IT outsourcing BC | `/managed-it-services` section + blog | B | todo |
+| IT services Vancouver, managed IT Vancouver | `/locations/vancouver` (strengthen) **— primary for "Vancouver" terms**; the pillars link here | A (raised from B) | todo |
+| IT support Burnaby, managed IT Burnaby | `/locations/burnaby` (page exists; strengthen) | A | todo |
+| IT support New Westminster, IT support North Vancouver | `/locations/new-westminster`, `/locations/north-vancouver` (pages exist; strengthen) | B | todo |
+| IT support Richmond / Coquitlam / Delta | no page yet; add only with genuinely local content | C | todo |
+| outsourced IT department, IT outsourcing BC | `/managed-it-services` section + blog (supporting, not primary) | B | todo |
+
+**Primary-page rule:** each keyword has one primary page; other pages link to it rather than competing for the same terms. Vancouver and Burnaby terms go to the location pages; region-wide and business terms go to the two pillars. Whistler is outside the Lower Mainland push and is not in this table.
 
 ### 2. Service-specific (high commercial intent)
 | Keywords | Target page | Pri | Status |
 |---|---|---|---|
-| cybersecurity services small business BC, managed security Fraser Valley | `/services/cybersecurity` | A | todo |
-| Microsoft 365 support, Microsoft 365 migration, Office 365 admin BC | `/services/microsoft-365` | A | todo |
-| co-managed IT, co-managed IT services Vancouver | `/services/co-managed-it` | A | todo |
-| backup and disaster recovery small business, data backup Abbotsford | `/services/backup-disaster-recovery` | B | todo |
-| IT help desk outsourcing, help desk services Canada | `/services/help-desk` | B | todo |
-| network support, business Wi-Fi installation, firewall setup | `/services/network-support` | B | todo |
-| IT consulting Abbotsford, IT project management BC, office move IT | `/services/it-projects` | C | todo |
-| hardware deployment, laptop provisioning, IT asset management | `/services/hardware-deployment` | C | todo |
+| cybersecurity services small business BC, managed security Fraser Valley | `services.html#cybersecurity` (section now; own page later) | A | todo |
+| Microsoft 365 support, Microsoft 365 migration, Office 365 admin BC | `services.html#microsoft-365` (section now; own page later) | A | todo |
+| co-managed IT, co-managed IT services Vancouver | `services.html#co-managed-it` (section now; own page later) | A | todo |
+| backup and disaster recovery small business, data backup Abbotsford | `services.html#backup-disaster-recovery` (section now; own page later) | B | todo |
+| IT help desk outsourcing, help desk services Canada | `services.html#help-desk` (section now; own page later) | B | todo |
+| network support, business Wi-Fi installation, firewall setup | `services.html#network-support` (section now; own page later) | B | todo |
+| IT consulting Abbotsford, IT project management BC, office move IT | `services.html#it-projects` (section now; own page later) | C | todo |
+| hardware deployment, laptop provisioning, IT asset management | `services.html#hardware-deployment` (section now; own page later) | C | todo |
 | onsite IT support, IT technician dispatch Lower Mainland | existing blog + `/business-it-support` | C | todo |
 
 ### 3. Comparison & cost (buyers researching)
@@ -126,3 +133,5 @@ Priority: A = build first, B = next, C = later. Status: `todo` / `done (URL)`.
 - Never mass-produce city-swapped pages. A city page needs local specifics (business districts, travel/onsite times from Abbotsford, local industries).
 - Healthcare and law-firm vertical keywords belong to the *Lower Mainland MSP (doctors & lawyers)* routine. Home-user keywords belong to the *home remote support* routine. Link to their pages; don't duplicate them.
 - Don't claim pricing, response times, certifications or partnerships until the owner confirms them. Mark these `<!-- TODO owner: ... -->`.
+- Every keyword has one primary page (marked **primary** in the cluster tables). Supporting pages link to the primary rather than targeting the same terms.
+- Service paths: the site has no `/services/` folder yet, so services start as anchored sections on `services.html`. Give a service its own page only once it has its own content.

@@ -90,8 +90,8 @@ Priority: A = build first, B = next, C = later. Status: `todo` / `done (URL)`.
 ### 1. Core MSP / business IT support (head terms)
 | Keywords | Target page | Pri | Status |
 |---|---|---|---|
-| managed IT services Lower Mainland, managed service provider BC, MSP Fraser Valley | `/managed-it-services` (new pillar) **— primary for region-wide MSP terms** | A | todo |
-| business IT support Lower Mainland, business IT support Vancouver, small business IT support BC, IT support for small business | `/business-it-support` (new pillar) **— primary for business / small-business terms** | A | todo |
+| managed IT services Lower Mainland, managed service provider BC, MSP Fraser Valley | `/managed-it-services` (new pillar) **— primary for region-wide MSP terms** | A | done (`/managed-it-services`; draft, owner to confirm TBC items) |
+| business IT support Lower Mainland, business IT support Vancouver, small business IT support BC, IT support for small business | `/business-it-support` (new pillar) **— primary for business / small-business terms** | A | done (`/business-it-support`; draft, owner to confirm TBC items) |
 | best MSP Lower Mainland, top MSP Vancouver, best IT company Lower Mainland | **Owner decision, no page yet.** If built, only as a "how to choose a provider" section on `/managed-it-services`. No "best" claim about Clearpine. | A (decision) | TODO owner |
 | IT company Abbotsford, IT services Abbotsford, managed IT Abbotsford | `/locations/abbotsford` (strengthen; home base) | A | todo |
 | IT support Surrey, managed IT Surrey | `/locations/surrey` (strengthen) | A | todo |
@@ -121,10 +121,10 @@ Priority: A = build first, B = next, C = later. Status: `todo` / `done (URL)`.
 ### 3. Comparison & cost (buyers researching)
 | Keywords | Target page | Pri | Status |
 |---|---|---|---|
-| managed IT services cost BC, how much does an MSP cost Canada | blog: "Managed IT pricing in BC" (use the benchmarks above, cite sources) | A | todo |
+| managed IT services cost BC, how much does an MSP cost Canada | done (`/blog/managed-it-pricing-bc`; market range still needs a cited source) | A | done |
 | free IT assessment, IT audit small business, network assessment Abbotsford | `/free-it-assessment` | A | done (/free-it-assessment) |
 | break-fix vs managed IT | blog | B | todo |
-| how to choose an MSP, questions to ask an IT provider | blog | B | todo |
+| how to choose an MSP, questions to ask an IT provider | done (`/blog/how-to-choose-managed-it-provider-bc`) | B | done |
 | switching IT providers, MSP onboarding | blog | C | todo |
 | managed IT vs in-house | `/blog/managed-it-vs-inhouse-smb` | — | done |
 | independent contractor vs MSP | `/blog/independent-contractor-vs-msp` | — | done |

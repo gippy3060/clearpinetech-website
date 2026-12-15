@@ -33,3 +33,15 @@ Review of `seo/keyword-map.md`, applied on the same day:
 - Replaced the `/services/...` paths with anchored sections on `services.html`, since the site has no `/services/` folder.
 - Flagged the Search Console table as stale (data from 2026-10-13). The owner needs a fresh export.
 - No site pages, prices or response-time claims were changed.
+
+## 2026-12-15 (new pages drafted)
+
+Drafted four pages from the keyword map, with a no-claims rule: only facts already on the site ($95 per user, 5-user minimum, 1-year term, billed-separately list, on-site free if not fixable remotely, 300 km assessment) were used.
+- `/managed-it-services`: pillar page (primary for region-wide MSP terms).
+- `/business-it-support`: pillar page (primary for business and small-business terms).
+- `/blog/how-to-choose-managed-it-provider-bc`: "best MSP" intent, as honest buyer criteria, with no ranking claims.
+- `/blog/managed-it-pricing-bc`: pricing guide with worked examples for 5, 12 and 25 users.
+
+Added to `blog/index.html` (listing and JSON-LD) and `sitemap.xml`. Keyword-map rows marked done.
+
+Open items for the owner, shown as visible "[To be confirmed by owner]" placeholders on the pages: contract response and resolution targets, support team location, exit terms, privacy and data statements, the market price range source, and what the free assessment delivers.

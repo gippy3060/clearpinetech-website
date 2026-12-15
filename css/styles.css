@@ -330,6 +330,9 @@ textarea { min-height: 140px; resize: vertical; }
   font-size: .84rem; color: rgba(255,255,255,.45);
 }
 
+/* Primary button in the header keeps white text (the nav link rules above would otherwise override it) */
+.site-nav a.btn-primary, .site-nav a.btn-primary:hover, .site-nav a.btn-primary:focus { color: #fff; border-bottom-color: transparent; }
+
 /* ---------- Services dropdown ---------- */
 .site-nav .has-dropdown { position: relative; }
 .site-nav .has-dropdown > a::after {

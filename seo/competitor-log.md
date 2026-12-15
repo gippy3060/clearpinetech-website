@@ -64,3 +64,7 @@ Still to verify before publishing: that the Microsoft 365 and backup providers' 
 ## 2026-12-15 (owner confirmations)
 
 Owner confirmed: data is stored in Canada; the response targets and the 5-business-day assessment are correct as written. Privacy statement on `/blog/how-to-choose-managed-it-provider-bc` now says "Your data is stored in Canada." Still to do before publishing: confirm the Microsoft 365 and backup provider storage locations in writing, and have privacy counsel review the wording (the owner's note is not a verification of each provider's setup).
+
+## 2026-12-15 (owner keyword requests)
+
+Added five owner-requested keyword groups to `seo/keyword-map.md` (section 4): Business IT support (done on `/business-it-support`), new clinic setup, new office setup, best MSP in Vancouver / Surrey / New Westminster (city pages, under the existing owner decision), and office network design (`services.html#network-support`). Two checklist posts were proposed for clinic and office setup; not written yet.

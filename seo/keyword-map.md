@@ -129,6 +129,19 @@ Priority: A = build first, B = next, C = later. Status: `todo` / `done (URL)`.
 | managed IT vs in-house | `/blog/managed-it-vs-inhouse-smb` | — | done |
 | independent contractor vs MSP | `/blog/independent-contractor-vs-msp` | — | done |
 
+### 4. Owner requests (added 2026-12-15)
+| Keywords | Target page | Pri | Status |
+|---|---|---|---|
+| Business IT support | `/business-it-support` **— primary** (exact phrase now in the page title and intro) | A | done (`/business-it-support`) |
+| New clinic setup, new clinic IT setup, opening a clinic IT | `/industries/medical-clinics` (existing industry page) **— primary**; plan a new post "New clinic IT setup checklist BC" that links to it. Dental and optometry set-up detail stays on their own pages. | A | todo |
+| New office setup, office move IT, new office IT setup | `services.html#it-projects` **— primary** (section now); plan a checklist post modelled on `/blog/it-requirements-new-law-firm-bc` | B | todo |
+| Best MSP in Vancouver, best MSP in Surrey, best MSP in New Westminster | City pages are primary: `/locations/vancouver`, `/locations/surrey`, `/locations/new-westminster`. Same rule as the "best MSP" decision row: no "best" claim; link to `/blog/how-to-choose-managed-it-provider-bc`. | A (owner decision applies) | TODO owner |
+| Office network design, office network setup, business network design | `services.html#network-support` **— primary** (section now). Candidate to raise to A once a network design section with real scope exists. | B | todo |
+
+**Notes for the owner:**
+- "Best MSP in [city]" is the same owner decision as the earlier "best MSP" row. Building city pages is fine; calling Clearpine the best is not.
+- New clinic and new office setup are good candidates for the next blog posts, because each needs its own checklist and no current page covers them end to end.
+
 ## Rules for this map
 - Never mass-produce city-swapped pages. A city page needs local specifics (business districts, travel/onsite times from Abbotsford, local industries).
 - Healthcare and law-firm vertical keywords belong to the *Lower Mainland MSP (doctors & lawyers)* routine. Home-user keywords belong to the *home remote support* routine. Link to their pages; don't duplicate them.

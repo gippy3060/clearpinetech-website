@@ -45,3 +45,7 @@ Drafted four pages from the keyword map, with a no-claims rule: only facts alrea
 Added to `blog/index.html` (listing and JSON-LD) and `sitemap.xml`. Keyword-map rows marked done.
 
 Open items for the owner, shown as visible "[To be confirmed by owner]" placeholders on the pages: contract response and resolution targets, support team location, exit terms, privacy and data statements, the market price range source, and what the free assessment delivers.
+
+## 2026-12-15 (support location confirmed)
+
+Owner confirmed the helpdesk team is based in Abbotsford, BC. Applied to `/managed-it-services` and the "How we answer these questions" list in `/blog/how-to-choose-managed-it-provider-bc`. Still open: response targets, exit terms, privacy and data-location statements, the market price range source, and the free assessment deliverable.

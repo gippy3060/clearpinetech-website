@@ -728,3 +728,18 @@ Separate from the business/MSP SEO work. Scope: `/home-support/` URLs only.
 3. Netgear page: add a Ring/Arlo/Google Nest cross-link (smart home and cameras).
 4. Housekeeping: add Acer to the HP and Lenovo related links; add ASUS to the TP-Link and Netgear related links; clear remaining stale lastmod warnings on home-support pages when those pages next change.
 5. Owner TODOs still open site-wide: remote tool names for phones and TVs, French support and Chromebook support, two-session wording.
+
+## 2026-12-15
+- Added home-user blog post `/blog/do-i-have-to-pay-to-activate-my-roku` ("Do I Have to Pay to Activate My Roku? What Is Real", about 1,000 words, BlogPosting + Breadcrumb JSON-LD). It states that Roku setup and the Roku account are free, explains that adding a payment method for later purchases is not an activation fee and that a PIN blocks accidental buying, gives the real setup order (roku.com/link typed by hand, never an ad), lists signs of fake activation-fee sites, and sets out what to do after paying or letting someone connect (bank, disconnect, passwords, CAFC / ReportFraud.ftc.gov). Brand names are named in a disclaimer at top and bottom, with the never-call-first statement, CAD price note, US phone note and hours.
+- Consistent with the Roku page's existing free-setup wording (the Roku page is unchanged except for one extra "Read more" link to the post).
+- Linked from the blog index (list and JSON-LD) and `sitemap.xml`.
+- `scripts/seo_audit.py`: 0 errors (30 warnings, all pre-existing title-length or lastmod notes on other pages).
+- Target keywords (CA + US): do I have to pay to activate Roku, Roku activation fee scam, roku.com/link scam, Roku setup free, Roku PIN purchases, Roku help for seniors.
+- Owner TODOs on the Roku page: remote tool, payment methods, follow-up sessions (unchanged).
+
+### Next steps
+1. Cross-link the Samsung, LG and Sony TV pages to the TV-talking post (one line each in the "More" area).
+2. Netgear page: add a Ring/Arlo/Google Nest cross-link (smart home and cameras).
+3. Blog ideas: "Why does my printer go offline overnight?" (link Lexmark, Xerox and Brother pages; avoid repeating the general offline checklist in the existing printer post); "Why is my Wi-Fi slow upstairs?" already exists, so consider a mesh-vs-extender explainer linking the extender page.
+4. Housekeeping: add Acer to the HP and Lenovo related links; add ASUS to the TP-Link and Netgear related links; clear remaining stale lastmod warnings on home-support pages when those pages next change.
+5. Owner TODOs still open site-wide: remote tool names for phones and TVs, French support and Chromebook support, two-session wording.

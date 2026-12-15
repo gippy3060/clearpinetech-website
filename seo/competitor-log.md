@@ -60,3 +60,7 @@ Owner approved the proposed defaults; applied as written:
 - Free assessment delivers a written top-priorities list with a recommended first step within 5 business days, on `/business-it-support`.
 
 Still to verify before publishing: that the Microsoft 365 and backup providers' data locations match the privacy statement, and that the response targets can be staffed.
+
+## 2026-12-15 (owner confirmations)
+
+Owner confirmed: data is stored in Canada; the response targets and the 5-business-day assessment are correct as written. Privacy statement on `/blog/how-to-choose-managed-it-provider-bc` now says "Your data is stored in Canada." Still to do before publishing: confirm the Microsoft 365 and backup provider storage locations in writing, and have privacy counsel review the wording (the owner's note is not a verification of each provider's setup).

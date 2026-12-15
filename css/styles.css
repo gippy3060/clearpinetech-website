@@ -330,6 +330,35 @@ textarea { min-height: 140px; resize: vertical; }
   font-size: .84rem; color: rgba(255,255,255,.45);
 }
 
+/* ---------- Services dropdown ---------- */
+.site-nav .has-dropdown { position: relative; }
+.site-nav .has-dropdown > a::after {
+  content: "\25BE"; margin-left: .35rem; font-size: .75em; opacity: .7;
+}
+.site-nav .submenu {
+  display: none; position: absolute; top: 100%; left: -.9rem; z-index: 60;
+  min-width: 15rem; flex-direction: column; gap: 0;
+  background: #fff; border: 1px solid var(--slate-200); border-radius: 10px;
+  box-shadow: var(--shadow-md); padding: .4rem 0; margin: .4rem 0 0;
+}
+.site-nav .submenu li { border-bottom: none; padding: 0; }
+.site-nav .submenu a {
+  display: block; white-space: normal; padding: .55rem 1rem; border-bottom: none;
+}
+.site-nav .submenu a:hover, .site-nav .submenu a:focus { background: var(--slate-100); }
+.site-nav .has-dropdown:hover > .submenu,
+.site-nav .has-dropdown:focus-within > .submenu { display: block; }
+@media (max-width: 860px) {
+  .site-nav .has-dropdown { position: static; }
+  .site-nav .has-dropdown > a::after { display: none; }
+  .site-nav .submenu {
+    display: flex; position: static; box-shadow: none; border: none; background: none;
+    min-width: 0; margin: 0; padding: 0 0 .5rem 1rem;
+  }
+  .site-nav .submenu a { padding: .6rem 0; color: var(--slate-600, var(--slate-700)); font-size: .88rem; }
+  .site-nav .submenu li:last-child { padding-top: 0; }
+}
+
 /* ---------- Responsive nav ---------- */
 @media (max-width: 860px) {
   .nav-toggle { display: block; }

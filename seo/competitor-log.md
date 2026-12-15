@@ -49,3 +49,14 @@ Open items for the owner, shown as visible "[To be confirmed by owner]" placehol
 ## 2026-12-15 (support location confirmed)
 
 Owner confirmed the helpdesk team is based in Abbotsford, BC. Applied to `/managed-it-services` and the "How we answer these questions" list in `/blog/how-to-choose-managed-it-provider-bc`. Still open: response targets, exit terms, privacy and data-location statements, the market price range source, and the free assessment deliverable.
+
+## 2026-12-15 (owner-approved defaults applied)
+
+Owner approved the proposed defaults; applied as written:
+- Response targets (Critical 1 business hour, High 4 business hours, Normal next business day; after-hours billed separately; reported monthly) on `/managed-it-services` and `/blog/how-to-choose-managed-it-provider-bc`.
+- Exit terms (30 days' written notice after the 1-year term; documentation, admin access and licence details within 10 business days at no charge; data in a standard format on request) on the how-to post.
+- Privacy statement (PIPA; written notice of data location and providers) on the how-to post.
+- Market price range restated as about $75 to $200 per user per month, with the two source pages linked, in `/blog/managed-it-pricing-bc`.
+- Free assessment delivers a written top-priorities list with a recommended first step within 5 business days, on `/business-it-support`.
+
+Still to verify before publishing: that the Microsoft 365 and backup providers' data locations match the privacy statement, and that the response targets can be staffed.

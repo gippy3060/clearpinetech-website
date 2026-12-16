@@ -68,3 +68,25 @@ Owner confirmed: data is stored in Canada; the response targets and the 5-busine
 ## 2026-12-15 (owner keyword requests)
 
 Added five owner-requested keyword groups to `seo/keyword-map.md` (section 4): Business IT support (done on `/business-it-support`), new clinic setup, new office setup, best MSP in Vancouver / Surrey / New Westminster (city pages, under the existing owner decision), and office network design (`services.html#network-support`). Two checklist posts were proposed for clinic and office setup; not written yet.
+
+## 2026-12-16 (daily check)
+
+**Phrases checked (standard web search, 3 queries):** best MSP Lower Mainland / Vancouver; business IT support Vancouver; small business IT support Surrey / Burnaby / Richmond.
+
+**Findings**
+- Results again led with directories: Clutch's Vancouver, Richmond, Burnaby, Surrey and BC MSP lists, plus BBB category pages. Clearpine did not appear in any result.
+- Clutch's Vancouver list names Nucleus Networks first on a 3-review rating. Its ordering mixes paid placements with ratings, so it is not a clean ranking.
+- New names from this run, not yet in the map: Rent-A-Nerd (Surrey, Burnaby office, claims no fixed-term contracts), Technikel Solutions (Burnaby, Richmond and Surrey, accredited BBB profile), Fully Managed Inc. (Vancouver, BBB A+ listing, not accredited), Purplo Consulting (Vancouver, small-business focus), SuperCloud (Metro Vancouver; a Google Sites page), Core IT (Burnaby) and Net at Work (Surrey), both on Clutch, Pacific Servers (North Vancouver, est. 2014) and Genieall (Clutch, thin review data), Adastra, Adaptive, WBM Technologies, Neish Networks, Noblexus Technologies and Insight (all on Clutch's Vancouver list).
+- Smartt again appears for Coquitlam, Surrey and Langley pages, with a 24/7 helpdesk and a backup and DR offer. It is already tracked as a Langley and Burnaby competitor.
+- GAM Tech's self-described service areas and 5-minute response guarantee are unchanged from the previous check. The guarantee is self-reported.
+- Resolute IT (resolutets.com) has several Vancouver service and "IT support companies" pages in the results. It is a content-heavy competitor for "business IT support" phrasing.
+- Repeated "small business" and "20 to 200 users" copy from GAM Tech and others confirms the earlier finding that the phrase is contested, not owned.
+
+**Changes in this run**
+- `seo/keyword-map.md`: added the new names above to the competitor table, and updated the "last updated" line.
+- `seo/competitor-log.md`: this entry.
+- No site pages, prices or response-time claims were changed.
+
+**Owner decisions needed:** none new. The three from 2026-12-15 still stand (pillar pages, directory listings, named references and response-time commitments).
+
+**Limits:** sampled search results only, with no rank position data. Competitor ratings, counts and service claims are self-reported or from directories and are unverified.

@@ -1,7 +1,7 @@
 # Competitive keyword map: Lower Mainland business IT
 
 Owned by the **Daily SEO, competitive keywords** routine. That routine re-checks
-competitors and updates this file. Last updated: 2026-12-15 (target phrase check added; see `seo/competitor-log.md`).
+competitors and updates this file. Last updated: 2026-12-16 (daily check: new competitor names added; see `seo/competitor-log.md`).
 
 ## Who we're competing with (Oct 2026 snapshot)
 
@@ -19,6 +19,11 @@ competitors and updates this file. Last updated: 2026-12-15 (target phrase check
 | Glimpse Networks | Vancouver | Outsourced IT department **or** co-managed, M365 backup |
 | Resolved IT, Superion, IX Solutions | Surrey | Managed IT, Microsoft 365, cybersecurity |
 | Raxxos | Cloverdale | Langley/Surrey managed IT |
+| Rent-A-Nerd | Surrey (Burnaby office) | Proactive monitoring and patching; claims no fixed-term contracts (unverified). Added 2026-12-16 |
+| Technikel Solutions | Burnaby | Serves Burnaby, Richmond, Surrey; accredited BBB profile. Added 2026-12-16 |
+| Fully Managed Inc. | Vancouver | BBB A+ listing, not accredited. Added 2026-12-16 |
+| Purplo Consulting | Vancouver | "IT support for small business" positioning. Added 2026-12-16 |
+| Core IT, Net at Work | Burnaby, Surrey | Managed-services listings on Clutch. Added 2026-12-16 |
 
 **Patterns worth copying, done honestly:**
 1. One landing page per **service × city** pair, but only where the content is really different.

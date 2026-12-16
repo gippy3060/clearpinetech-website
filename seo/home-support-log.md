@@ -743,3 +743,17 @@ Separate from the business/MSP SEO work. Scope: `/home-support/` URLs only.
 3. Blog ideas: "Why does my printer go offline overnight?" (link Lexmark, Xerox and Brother pages; avoid repeating the general offline checklist in the existing printer post); "Why is my Wi-Fi slow upstairs?" already exists, so consider a mesh-vs-extender explainer linking the extender page.
 4. Housekeeping: add Acer to the HP and Lenovo related links; add ASUS to the TP-Link and Netgear related links; clear remaining stale lastmod warnings on home-support pages when those pages next change.
 5. Owner TODOs still open site-wide: remote tool names for phones and TVs, French support and Chromebook support, two-session wording.
+
+## 2026-12-16
+- Added home-user blog post `/blog/extender-or-mesh-which-do-you-need` ("Wi-Fi Extender or Mesh? Which One Your Home Needs", about 1,100 words, BlogPosting + Breadcrumb JSON-LD). It explains in plain words what an extender does (repeats the signal, often cuts speed, belongs halfway, not in the weak room) versus a mesh system (one network name, units share the load, placement and wired links matter), gives a simple chooser, a three-spot speed test to run before buying, common money-wasting mistakes, and the honest limits (cannot fix the internet plan or provider faults). Brand-neutral: no brand names, so no brand disclaimer was needed; it carries the never-call-first statement, CAD price note, US phone note and hours.
+- Linked from the blog index (list and JSON-LD), the Wi-Fi extender setup page (one line under the "Try this first" checklist) and `sitemap.xml`. Bumped lastmod on the blog index and the extender page.
+- `scripts/seo_audit.py`: 0 errors.
+- Target keywords (CA + US): wifi extender or mesh, do I need a mesh wifi system, wifi extender vs mesh, weak wifi upstairs, wifi dead spot test.
+- Skipped this run: the Shaw brand page and the "Why does my printer go offline overnight?" post exist only on unmerged branches (`seo/home-2026-12-12`, `seo/home-2026-12-13`), so re-creating them here would conflict. Merge those first, then continue.
+
+### Next steps
+1. Once the Shaw (12-12) and printer-overnight (12-13) PRs land, cross-link the Shaw page from the router page's ISP list if it is not already there.
+2. Cross-link the Samsung, LG and Sony TV pages to the TV-talking post (one line each in the "More" area).
+3. Netgear page: add a Ring/Arlo/Google Nest cross-link (smart home and cameras).
+4. Housekeeping: add Acer to the HP and Lenovo related links; add ASUS to the TP-Link and Netgear related links.
+5. Owner TODOs still open site-wide: remote tool names for phones and TVs, French support and Chromebook support, two-session wording.

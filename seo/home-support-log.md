@@ -757,3 +757,19 @@ Separate from the business/MSP SEO work. Scope: `/home-support/` URLs only.
 3. Netgear page: add a Ring/Arlo/Google Nest cross-link (smart home and cameras).
 4. Housekeeping: add Acer to the HP and Lenovo related links; add ASUS to the TP-Link and Netgear related links.
 5. Owner TODOs still open site-wide: remote tool names for phones and TVs, French support and Chromebook support, two-session wording.
+
+## 2026-12-17
+- Added home-user blog post `/blog/how-to-move-everything-to-a-new-android-phone` ("How to Move Everything to a New Android Phone", about 970 words, BlogPosting + Breadcrumb JSON-LD). It covers three plain routes: Samsung Smart Switch (Galaxy, Android or iPhone sources), the copy-during-setup option on a Google Pixel, and a Google account backup restore (15 GB free shared across Gmail, Drive and Photos, so copy large photo libraries first). It adds a "what to check after the move" list (two-factor apps do not always move), common snags (iMessage off before leaving an iPhone, iCloud-only photos do not move), honest limits (we cannot reset Google accounts; damaged phones need a repair shop), and when to ask for help. Brand names (Samsung, Google) are named in a disclaimer at top and bottom, with the never-call-first statement, CAD price note, US phone note and hours.
+- Linked from the Samsung Galaxy and Google Pixel pages (one sentence each, after the iPhone guide link), from the blog index (list and JSON-LD) and `sitemap.xml`.
+- The Android post is the companion to the iPhone guide, so the Android-to-iPhone case is covered in both directions.
+- `scripts/seo_audit.py`: 0 errors. The new page gives no warnings.
+- Target keywords (CA + US): move to new Android phone, Samsung Smart Switch help, Google Pixel setup help, transfer photos to new Android phone, Google backup restore help.
+- Still on unmerged branches, so not re-created here: the Shaw (Canada) router page (`seo/home-2026-12-12`) and the "Why does my printer go offline overnight?" post (`seo/home-2026-12-13`). Merge those first, then cross-link.
+- Owner TODO on the new page: remote tool for Android phones and accepted payment methods (same as the other phone pages).
+
+### Next steps
+1. Once the Shaw (12-12) and printer-overnight (12-13) PRs land, cross-link the Shaw page from the router page's ISP list if it is not already there.
+2. Netgear page: add a Ring/Arlo/Google Nest cross-link (smart home and cameras).
+3. Cross-link the Samsung, LG and Sony TV pages to the TV-talking post (one line each in the "More" area), if not done yet.
+4. Housekeeping: add Acer to the HP and Lenovo related links; add ASUS to the TP-Link and Netgear related links.
+5. Owner TODOs still open site-wide: remote tool names for phones and TVs, French support and Chromebook support, two-session wording.

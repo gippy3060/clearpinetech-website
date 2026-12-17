@@ -1,7 +1,7 @@
 # Competitive keyword map: Lower Mainland business IT
 
 Owned by the **Daily SEO, competitive keywords** routine. That routine re-checks
-competitors and updates this file. Last updated: 2026-12-15 (target phrase check added; see `seo/competitor-log.md`).
+competitors and updates this file. Last updated: 2026-12-17 (competitor check added; see `seo/competitor-log.md`).
 
 ## Who we're competing with (Oct 2026 snapshot)
 
@@ -42,6 +42,15 @@ competitors and updates this file. Last updated: 2026-12-15 (target phrase check
 Market guides put Vancouver managed IT at roughly $100–$200/user/mo, with $160–$310 for regulated
 (healthcare/finance) work. Clearpine offer: **free, no-obligation IT assessment** at `/free-it-assessment`.
 Clearpine pricing (owner-confirmed 2026-10-09): **managed IT $95/user/month, min 5 users, 1-year term**; M365 licences, after-hours and on-site visits extra (on-site free if it can't be fixed remotely); free assessment **on site anywhere within 300 km of Abbotsford, any business size**.
+
+## Competitor check (2026-12-17)
+
+Standard web search only, plus Clutch and directory snippets. The hexafusion.com domain did not resolve from the session, so its claims below are snippet-based and unverified.
+
+- **Response and exit terms are becoming a standard.** Hexafusion's Surrey page (snippet) lists 15 min response on Managed Pro and Enterprise, 30 min on Managed, 1 hour on Protect, and 30 days of transition support on exit. Our published response targets (1 business hour critical, 4 high, next business day normal) and exit terms (30 days' notice, documents within 10 business days) are already on `/managed-it-services`. Compare before any change; do not change our numbers without owner sign-off.
+- **New names to track (not yet in the competitor table above):** Modality Technology Partners (Abbotsford, 2–10 staff), Dyrand Systems (Vancouver, since 2001), Happier IT (Surrey office, 25+ years claimed), Transparent Solutions (Surrey, flat-rate claim), Expera IT (Vancouver comparison mention).
+- **Abbotsford directory gap.** Clutch lists about 180 MSPs for Abbotsford, but most are Vancouver or Burnaby firms. Design2Web IT is the most established Abbotsford name in the results, and it publishes a small-and-mid-business managed services page. Clearpine's Clutch or Google listing is the clearest local gap.
+- **"Best" queries are still directory-owned.** Clutch Vancouver (ranking dated July 2026) lists Nucleus Networks first. No change to the "no best claim" rule.
 
 ## Target phrase check (2026-12-15)
 

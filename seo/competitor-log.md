@@ -68,3 +68,28 @@ Owner confirmed: data is stored in Canada; the response targets and the 5-busine
 ## 2026-12-15 (owner keyword requests)
 
 Added five owner-requested keyword groups to `seo/keyword-map.md` (section 4): Business IT support (done on `/business-it-support`), new clinic setup, new office setup, best MSP in Vancouver / Surrey / New Westminster (city pages, under the existing owner decision), and office network design (`services.html#network-support`). Two checklist posts were proposed for clinic and office setup; not written yet.
+
+## 2026-12-17
+
+**Phrases checked (standard web search):** best MSP Lower Mainland / best managed IT services provider Lower Mainland 2026; business IT support Vancouver BC; small business IT support Lower Mainland; managed IT services Abbotsford BC small business (home base); IT support Surrey BC small business; Clutch top managed IT companies Vancouver 2026.
+
+**Findings (search snippets only; no pages could be fetched, see Limits)**
+- "Best" and "top" queries are still held by directories. Clutch's Vancouver MSP list (ranking dated 23 Jul 2026, about 163 companies, some placements sponsored) puts Nucleus Networks first, then GAM Tech (4.8, 4 reviews). DesignRush (updated May 2026) lists ITS. Resolute's own 2026 Vancouver comparison ranks itself first, so treat it as promotional.
+- Abbotsford (our home base) is thin: Clutch lists about 177–183 MSPs serving Abbotsford, but most are Vancouver or Burnaby firms. Design2Web IT (Abbotsford) is the most established local name in the results. Its own site says it serves small and mid-sized businesses. Its profile says Lower Mainland since 2005 and a 2025 MSPs to Watch listing. Both claims are self-reported or directory-sourced.
+- New names for the map: **Modality Technology Partners** (Abbotsford per LinkedIn, 2–10 staff; Microsoft 365, cybersecurity, business continuity), **Dyrand Systems** (Vancouver, operating since 2001; named in Resolute's comparison), **Happier IT** (Surrey office on King George Blvd, claims 25+ years), **Transparent Solutions** (Surrey-based, advertises flat-rate pricing with no surprise charges), **Expera IT** (named in a Vancouver comparison on dev.to).
+- **Hexafusion** (search snippet from its Surrey page, not verified on its site): response targets of 15 min on Managed Pro and Enterprise, 30 min on Managed, 1 hour on Protect, and 30 days of transition support if the client leaves. This is the first competitor in the map to publish response targets and an exit offer, which is the same area as our new `/managed-it-services` response and exit terms. The response-time table in the keyword map should be compared against this when we decide what we publish.
+- **Raxxos** (Cloverdale) presents Surrey and Langley managed plans with cybersecurity, Microsoft 365 and VoIP.
+- **Smartt** markets Surrey managed IT with 24/7/365 helpdesk. Head office is Burnaby.
+- **F12.net** has a Surrey office on Google Business (4.7 from 35 reviews) but describes itself as a Vancouver firm.
+- **Nucleus Networks** shows a $5,000+ minimum project and a $100–$149 average hourly rate on Clutch (self-reported by the profile).
+
+**Changes in this run**
+- `seo/competitor-log.md`: this entry.
+- `seo/keyword-map.md`: new "Competitor check (2026-12-17)" section (new names, Hexafusion response and exit terms); "last updated" date.
+- No site pages, prices or response-time claims were changed.
+
+**Owner decisions needed**
+1. Whether Clearpine's published response targets (Critical 1 business hour, High 4, Normal next business day) stay as they are next to Hexafusion's 15/30/60-minute targets. The owner confirmed our targets on 2026-12-15; this is a comparison note, not a change request.
+2. Whether Clearpine should be listed on Clutch and Google Business Profile for Abbotsford (see the 2026-12-15 entry). Abbotsford has few directory entries, so this is a clear gap.
+
+**Limits:** sampled search results only, no rank position data. The hexafusion.com domain did not resolve from this session, so its claims are unverified. Clutch and directory ratings are small-sample and partly sponsored.

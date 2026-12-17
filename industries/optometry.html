@@ -96,7 +96,7 @@
           "name": "How much does managed IT support cost for an optometry clinic?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Our managed IT support is $95 per user per month, with a minimum of 5 users and a 1-year agreement. It is delivered remotely during business hours. Microsoft 365 licences, after-hours support and on-site visits are billed separately, although on-site visits are free if the problem cannot be fixed remotely. One-time costs for a new clinic build are covered in our optometry clinic setup cost guide."
+            "text": "Our managed IT support is $95 per user per month, with a minimum of 5 users and a 1-year agreement. It is delivered remotely during business hours. Microsoft 365 licences, after-hours support and on-site visits are billed separately, although on-site visits are free if the problem cannot be fixed remotely. Custom billing is available for fewer than 5 users. One-time costs for a new clinic build are covered in our optometry clinic setup cost guide."
           }
         },
         {
@@ -140,7 +140,15 @@
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu">☰</button>
     <nav class="site-nav" id="site-nav" aria-label="Primary">
       <ul>
-        <li><a href="/services">Services</a></li>
+        <li class="has-dropdown">
+          <a href="/services">Services</a>
+          <ul class="submenu">
+            <li><a href="/services">All services</a></li>
+            <li><a href="/managed-it-services">Managed IT services</a></li>
+            <li><a href="/business-it-support">Business IT support</a></li>
+            <li><a href="/blog/how-to-choose-managed-it-provider-bc">How to choose a provider</a></li>
+          </ul>
+        </li>
         <li><a href="/industries" aria-current="page">Industries</a></li>
         <li><a href="/projects">Case studies</a></li>
         <li><a href="/capabilities">Capabilities</a></li>
@@ -224,7 +232,7 @@
             Managed IT support is <strong>$95 per user per month</strong>, with a minimum of 5 users and
             a 1-year agreement, delivered remotely during business hours. Microsoft 365 licences,
             after-hours support and on-site visits are billed separately. On-site visits are free if
-            the problem cannot be fixed remotely. New-clinic builds and equipment projects are quoted
+            the problem cannot be fixed remotely. Custom billing is available for fewer than 5 users. New-clinic builds and equipment projects are quoted
             separately. <!-- TODO owner: confirm how shared pretest/dispensary logins and part-time optometrists are counted as "users". -->
           </p>
 
@@ -262,7 +270,7 @@
 <h3>Can you connect our OCT, fundus camera and other diagnostic equipment to our EMR?</h3>
 <p>Yes, that is a core part of clinic work for us. We handle the capture computers, network, storage and permissions that diagnostic devices depend on, and work with the equipment and software vendors on the export or integration method they support. Diagnostic equipment often has strict vendor requirements, so we review them before changing anything.</p>
 <h3>How much does managed IT support cost for an optometry clinic?</h3>
-<p>Our managed IT support is $95 per user per month, with a minimum of 5 users and a 1-year agreement. It is delivered remotely during business hours. Microsoft 365 licences, after-hours support and on-site visits are billed separately, although on-site visits are free if the problem cannot be fixed remotely. One-time costs for a new clinic build are covered in our optometry clinic setup cost guide.</p>
+<p>Our managed IT support is $95 per user per month, with a minimum of 5 users and a 1-year agreement. It is delivered remotely during business hours. Microsoft 365 licences, after-hours support and on-site visits are billed separately, although on-site visits are free if the problem cannot be fixed remotely. Custom billing is available for fewer than 5 users. One-time costs for a new clinic build are covered in our optometry clinic setup cost guide.</p>
 <h3>What privacy rules apply to an optometry clinic's IT in BC?</h3>
 <p>Private optometry practices in BC are generally subject to the Personal Information Protection Act (PIPA), and the College of Optometrists of BC sets professional expectations for patient records. Your college, professional association and counsel can confirm what applies to you. We help put technical safeguards in place and document them.</p>
 <h3>Can you assess our clinic on site?</h3>
@@ -315,6 +323,8 @@
         <h4>Services</h4>
         <ul>
           <li><a href="/services#managed-it">Managed IT support</a></li>
+          <li><a href="/managed-it-services">Managed IT services</a></li>
+          <li><a href="/business-it-support">Business IT support</a></li>
           <li><a href="/free-it-assessment">Free IT assessment</a></li>
           <li><a href="/services#cybersecurity">Cybersecurity</a></li>
           <li><a href="/services#deployment">Hardware deployment</a></li>

@@ -104,7 +104,7 @@
           "name": "How much does managed IT support cost for a counselling practice?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Our managed IT support is $95 per user per month, with a minimum of 5 users and a 1-year agreement. It is delivered remotely during business hours. Microsoft 365 licences, after-hours support and on-site visits are billed separately, although on-site visits are free if the problem cannot be fixed remotely. Our allied health cost guide shows example budgets."
+            "text": "Our managed IT support is $95 per user per month, with a minimum of 5 users and a 1-year agreement. It is delivered remotely during business hours. Microsoft 365 licences, after-hours support and on-site visits are billed separately, although on-site visits are free if the problem cannot be fixed remotely. Custom billing is available for fewer than 5 users. Our allied health cost guide shows example budgets."
           }
         },
         {
@@ -148,7 +148,15 @@
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu">☰</button>
     <nav class="site-nav" id="site-nav" aria-label="Primary">
       <ul>
-        <li><a href="/services">Services</a></li>
+        <li class="has-dropdown">
+          <a href="/services">Services</a>
+          <ul class="submenu">
+            <li><a href="/services">All services</a></li>
+            <li><a href="/managed-it-services">Managed IT services</a></li>
+            <li><a href="/business-it-support">Business IT support</a></li>
+            <li><a href="/blog/how-to-choose-managed-it-provider-bc">How to choose a provider</a></li>
+          </ul>
+        </li>
         <li><a href="/industries" aria-current="page">Industries</a></li>
         <li><a href="/projects">Case studies</a></li>
         <li><a href="/capabilities">Capabilities</a></li>
@@ -234,7 +242,7 @@
             Managed IT support is <strong>$95 per user per month</strong>, with a minimum of 5 users and
             a 1-year agreement, delivered remotely during business hours. Microsoft 365 licences,
             after-hours support and on-site visits are billed separately. On-site visits are free if
-            the problem cannot be fixed remotely. That suits group practices with five or more
+            the problem cannot be fixed remotely. Custom billing is available for fewer than 5 users. That suits group practices with five or more
             clinicians and staff. Our guide to <a href="/blog/allied-health-clinic-it-support-cost-bc">IT support costs for physio, chiro and counselling clinics</a>
             works through example budgets. <!-- TODO owner: confirm how part-time and contract clinicians count as "users", and whether there is any option for solo practitioners below the 5-user minimum. -->
           </p>
@@ -275,7 +283,7 @@
 <h3>Our clinicians are independent contractors. How should IT be set up?</h3>
 <p>Usually each clinician gets their own login with multi-factor authentication, access only to their own clients' records, an encrypted device that meets a written practice standard, and a clear process for removing access when they leave. Who owns and keeps the records is a matter for your contracts and advisors; we handle the technical side and document it.</p>
 <h3>How much does managed IT support cost for a counselling practice?</h3>
-<p>Our managed IT support is $95 per user per month, with a minimum of 5 users and a 1-year agreement. It is delivered remotely during business hours. Microsoft 365 licences, after-hours support and on-site visits are billed separately, although on-site visits are free if the problem cannot be fixed remotely. Our allied health cost guide shows example budgets.</p>
+<p>Our managed IT support is $95 per user per month, with a minimum of 5 users and a 1-year agreement. It is delivered remotely during business hours. Microsoft 365 licences, after-hours support and on-site visits are billed separately, although on-site visits are free if the problem cannot be fixed remotely. Custom billing is available for fewer than 5 users. Our allied health cost guide shows example budgets.</p>
 <h3>What privacy rules apply to a counselling practice's IT in BC?</h3>
 <p>Private practices in BC are generally subject to the Personal Information Protection Act (PIPA), and your regulatory college or professional association sets expectations for client records and virtual practice. Your college, association and counsel can confirm what applies to you. We help put technical safeguards in place and document them.</p>
 <h3>Can you assess our practice on site?</h3>
@@ -328,6 +336,8 @@
         <h4>Services</h4>
         <ul>
           <li><a href="/services#managed-it">Managed IT support</a></li>
+          <li><a href="/managed-it-services">Managed IT services</a></li>
+          <li><a href="/business-it-support">Business IT support</a></li>
           <li><a href="/free-it-assessment">Free IT assessment</a></li>
           <li><a href="/services#cybersecurity">Cybersecurity</a></li>
           <li><a href="/services#deployment">Hardware deployment</a></li>

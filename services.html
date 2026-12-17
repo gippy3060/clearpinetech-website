@@ -104,7 +104,15 @@
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu">☰</button>
     <nav class="site-nav" id="site-nav" aria-label="Primary">
       <ul>
-        <li><a href="/services" aria-current="page">Services</a></li>
+        <li class="has-dropdown">
+          <a href="/services" aria-current="page">Services</a>
+          <ul class="submenu">
+            <li><a href="/services">All services</a></li>
+            <li><a href="/managed-it-services">Managed IT services</a></li>
+            <li><a href="/business-it-support">Business IT support</a></li>
+            <li><a href="/blog/how-to-choose-managed-it-provider-bc">How to choose a provider</a></li>
+          </ul>
+        </li>
         <li><a href="/industries">Industries</a></li>
         <li><a href="/projects">Case studies</a></li>
         <li><a href="/capabilities">Capabilities</a></li>
@@ -379,6 +387,17 @@
     </div>
   </section>
 
+  <section class="section">
+    <div class="container">
+      <h2>Find out more</h2>
+      <ul class="checklist">
+        <li><a href="/managed-it-services">Managed IT services</a>: what is included, pricing, and how the service works</li>
+        <li><a href="/business-it-support">Business IT support</a>: day-to-day support for small offices, pay as you go or monthly</li>
+        <li><a href="/blog/how-to-choose-managed-it-provider-bc">How to choose a managed IT provider</a>: the questions to ask any provider</li>
+      </ul>
+    </div>
+  </section>
+
   <section class="section section-tint">
     <div class="container">
       <div class="section-head">
@@ -446,6 +465,8 @@
         <h4>Services</h4>
         <ul>
           <li><a href="/services#managed-it">Managed IT support</a></li>
+          <li><a href="/managed-it-services">Managed IT services</a></li>
+          <li><a href="/business-it-support">Business IT support</a></li>
           <li><a href="/free-it-assessment">Free IT assessment</a></li>
           <li><a href="/services#co-managed-it">Co-managed IT</a></li>
           <li><a href="/services#cybersecurity">Cybersecurity</a></li>

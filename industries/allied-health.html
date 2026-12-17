@@ -88,7 +88,7 @@
           "name": "How much does managed IT support cost for an allied health clinic?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Our managed IT support is $95 per user per month, with a minimum of 5 users and a 1-year agreement. It is delivered remotely during business hours. Microsoft 365 licences, after-hours support and on-site visits are billed separately, although on-site visits are free if the problem cannot be fixed remotely."
+            "text": "Our managed IT support is $95 per user per month, with a minimum of 5 users and a 1-year agreement. It is delivered remotely during business hours. Microsoft 365 licences, after-hours support and on-site visits are billed separately, although on-site visits are free if the problem cannot be fixed remotely. Custom billing is available for fewer than 5 users."
           }
         },
         {
@@ -113,6 +113,14 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Private practices in BC are generally subject to the Personal Information Protection Act (PIPA), and each profession's regulatory college sets expectations for client records. Your college, association and counsel can confirm what applies to you. We help put technical safeguards in place and document them."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "We are a naturopathic clinic that sells products. Does that change our IT?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It can. Card terminals and any online store need to follow your payment provider's set-up rules, and the network and accounts around them should be kept separate from clinical records. We help with those parts; your payment provider and your college set the rules for payments and client records."
           }
         },
         {
@@ -148,7 +156,15 @@
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu">☰</button>
     <nav class="site-nav" id="site-nav" aria-label="Primary">
       <ul>
-        <li><a href="/services">Services</a></li>
+        <li class="has-dropdown">
+          <a href="/services">Services</a>
+          <ul class="submenu">
+            <li><a href="/services">All services</a></li>
+            <li><a href="/managed-it-services">Managed IT services</a></li>
+            <li><a href="/business-it-support">Business IT support</a></li>
+            <li><a href="/blog/how-to-choose-managed-it-provider-bc">How to choose a provider</a></li>
+          </ul>
+        </li>
         <li><a href="/industries" aria-current="page">Industries</a></li>
         <li><a href="/projects">Case studies</a></li>
         <li><a href="/capabilities">Capabilities</a></li>
@@ -214,12 +230,20 @@
             <li><strong>Ransomware readiness.</strong> Patching, endpoint protection, email filtering and an offline or immutable backup copy. See <a href="/blog/five-clinic-security-gaps">five security gaps we see in clinics</a> and <a href="/blog/clinic-cyber-incident-response-bc">cyber incident response for BC clinics</a>.</li>
           </ul>
 
+          <h3>Notes by practice type</h3>
+          <ul class="checklist">
+            <li><strong>Physiotherapy.</strong> Booking calendars, shared treatment rooms and, often, patient handouts or home exercise programs sent by email or a patient app. Check who can send client files to whom, and that the account doing the sending has multi-factor authentication. For booking and charting set-up, see <a href="/blog/physio-clinic-booking-software-security-bc">how to secure booking and charting software in a physio clinic</a>, and our <a href="/industries/physiotherapy">physiotherapy clinic IT page</a>.</li>
+            <li><strong>Chiropractic and massage therapy.</strong> Front desks that handle packages and card payments, and registered massage therapists who rent rooms and bring their own laptops or phones. Separate logins and a written device standard matter most here. See our <a href="/industries/chiropractic">chiropractic and massage clinic IT page</a>.</li>
+            <li><strong>Naturopathy.</strong> Some naturopathic clinics also sell products or receive outside lab reports. Card terminals and any online store should be set up and kept updated in line with your payment provider's rules, and lab reports that arrive by fax or e-fax should go to a protected inbox rather than a shared printer. We help with the network, accounts and devices around them.<!-- TODO owner: confirm naturopathic clinics that sell products are a current client type, and whether card terminal set-up is in scope for this offer. --></li>
+            <li><strong>Counselling and psychology.</strong> Session notes, phone calls, video sessions and referral letters. Notes belong in the clinic's charting software, not on personal phones or in ordinary email. For a home-based practice, see <a href="/blog/counsellor-home-office-security-bc">securing a counsellor's home office</a>, and for referrals, <a href="/blog/secure-efax-bc-clinics">secure e-fax for BC clinics</a>.</li>
+          </ul>
+
           <h3>What managed IT costs</h3>
           <p>
             Managed IT support is <strong>$95 per user per month</strong>, with a minimum of 5 users and
             a 1-year agreement, delivered remotely during business hours. Microsoft 365 licences,
             after-hours support and on-site visits are billed separately. On-site visits are free if
-            the problem cannot be fixed remotely. See <a href="/blog/allied-health-clinic-it-support-cost-bc">example budgets for physio, chiropractic and counselling clinics</a>.
+            the problem cannot be fixed remotely. Custom billing is available for fewer than 5 users. See <a href="/blog/allied-health-clinic-it-support-cost-bc">example budgets for physio, chiropractic and counselling clinics</a>.
           </p>
 
           <h3>How we work with allied health clinics</h3>
@@ -253,13 +277,15 @@
 <h3>Do you support physiotherapy, chiropractic, massage and counselling clinics?</h3>
 <p>Yes. These practices share a similar shape: confidential client records, booking and charting software, shared front-desk equipment and often several practitioners under one roof. We scope support to the size of your clinic.</p>
 <h3>How much does managed IT support cost for an allied health clinic?</h3>
-<p>Our managed IT support is $95 per user per month, with a minimum of 5 users and a 1-year agreement. It is delivered remotely during business hours. Microsoft 365 licences, after-hours support and on-site visits are billed separately, although on-site visits are free if the problem cannot be fixed remotely.</p>
+<p>Our managed IT support is $95 per user per month, with a minimum of 5 users and a 1-year agreement. It is delivered remotely during business hours. Microsoft 365 licences, after-hours support and on-site visits are billed separately, although on-site visits are free if the problem cannot be fixed remotely. Custom billing is available for fewer than 5 users.</p>
 <h3>Can you support cloud booking and charting software?</h3>
 <p>Yes. We work with all the major booking and charting products. We support the devices, Wi-Fi, accounts, multi-factor authentication and backups around the software your clinic uses, and we help check settings such as user roles and access removal. For application-level issues, the software vendor remains the right contact.</p>
 <h3>Our practitioners are independent contractors who share space. How should IT be set up?</h3>
 <p>Usually each practitioner gets their own login, access limited to their own clients' records, and a shared network that separates staff and guest Wi-Fi from clinical devices. Who owns the records and who is responsible for them is a question for your agreements and advisors; we handle the technical side.</p>
 <h3>What privacy rules apply to an allied health clinic's IT in BC?</h3>
 <p>Private practices in BC are generally subject to the Personal Information Protection Act (PIPA), and each profession's regulatory college sets expectations for client records. Your college, association and counsel can confirm what applies to you. We help put technical safeguards in place and document them.</p>
+<h3>We are a naturopathic clinic that sells products. Does that change our IT?</h3>
+<p>It can. Card terminals and any online store need to follow your payment provider's set-up rules, and the network and accounts around them should be kept separate from clinical records. We help with those parts; your payment provider and your college set the rules for payments and client records.</p>
 <h3>Can you assess our clinic on site?</h3>
 <p>Yes. Our free IT assessment is free with no obligation, and can be done on site at any location within 300 km of Abbotsford, or remotely.</p>
 
@@ -281,6 +307,7 @@
         and remotely across Canada. Also see <a href="/industries/medical-clinics">IT support for medical clinics</a>,
         <a href="/industries/optometry">IT support for optometry clinics</a>,
         <a href="/industries/dental">IT support for dental offices</a>,
+        <a href="/industries/physiotherapy">IT support for physiotherapy clinics</a>,
         <a href="/industries/veterinary">IT support for veterinary clinics</a>,
         <a href="/industries/chiropractic">IT support for chiropractic and massage clinics</a>,
         <a href="/industries/counselling">IT support for counselling practices</a>,
@@ -311,6 +338,8 @@
         <h4>Services</h4>
         <ul>
           <li><a href="/services#managed-it">Managed IT support</a></li>
+          <li><a href="/managed-it-services">Managed IT services</a></li>
+          <li><a href="/business-it-support">Business IT support</a></li>
           <li><a href="/free-it-assessment">Free IT assessment</a></li>
           <li><a href="/services#cybersecurity">Cybersecurity</a></li>
           <li><a href="/services#deployment">Hardware deployment</a></li>

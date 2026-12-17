@@ -88,7 +88,7 @@
           "name": "How much does managed IT support cost for a dental office?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Our managed IT support is $95 per user per month, with a minimum of 5 users and a 1-year agreement. It is delivered remotely during business hours. Microsoft 365 licences, after-hours support and on-site visits are billed separately, although on-site visits are free if the problem cannot be fixed remotely. A free IT assessment will tell you what your office needs before you commit."
+            "text": "Our managed IT support is $95 per user per month, with a minimum of 5 users and a 1-year agreement. It is delivered remotely during business hours. Microsoft 365 licences, after-hours support and on-site visits are billed separately, although on-site visits are free if the problem cannot be fixed remotely. Custom billing is available for fewer than 5 users. A free IT assessment will tell you what your office needs before you commit."
           }
         },
         {
@@ -128,7 +128,7 @@
           "name": "Can you assess our office on site?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Our free IT assessment is free with no obligation, and can be done on site at any location within 300 km of Abbotsford, or remotely."
+            "text": "Yes. Our free IT assessment has no obligation and can be done on site at any location within 300 km of Abbotsford, or remotely."
           }
         }
       ]
@@ -156,7 +156,15 @@
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu">☰</button>
     <nav class="site-nav" id="site-nav" aria-label="Primary">
       <ul>
-        <li><a href="/services">Services</a></li>
+        <li class="has-dropdown">
+          <a href="/services">Services</a>
+          <ul class="submenu">
+            <li><a href="/services">All services</a></li>
+            <li><a href="/managed-it-services">Managed IT services</a></li>
+            <li><a href="/business-it-support">Business IT support</a></li>
+            <li><a href="/blog/how-to-choose-managed-it-provider-bc">How to choose a provider</a></li>
+          </ul>
+        </li>
         <li><a href="/industries" aria-current="page">Industries</a></li>
         <li><a href="/projects">Case studies</a></li>
         <li><a href="/capabilities">Capabilities</a></li>
@@ -267,8 +275,22 @@
             Managed IT support is <strong>$95 per user per month</strong>, with a minimum of 5 users and
             a 1-year agreement, delivered remotely during business hours. Microsoft 365 licences,
             after-hours support and on-site visits are billed separately. On-site visits are free if
-            the problem cannot be fixed remotely.
+            the problem cannot be fixed remotely. Custom billing is available for fewer than 5 users.
           </p>
+
+          <h3 id="ask-provider">Questions to ask any IT provider about your dental office</h3>
+          <p>
+            Whoever you choose, ask these before you sign. A good provider will answer them plainly.
+            Our <a href="/free-it-assessment">free IT assessment</a> covers the same ground for your office.
+          </p>
+          <ul class="checklist">
+            <li><strong>Have you worked with our practice software and imaging vendor?</strong> Ask how they check vendor requirements before they change a workstation, server or imaging computer.</li>
+            <li><strong>Where are our X-rays, pans and CBCT scans stored, and how are they backed up?</strong> A good answer names every location, not only the practice-management database.</li>
+            <li><strong>How is each person given their own login, and how is access removed when someone leaves?</strong> Ask what happens to a hygienist's or associate's access on their last day.</li>
+            <li><strong>What does the monthly price include?</strong> Under our managed IT agreement, Microsoft 365 licences, after-hours support and on-site visits are billed separately, and on-site visits are free if the problem cannot be fixed remotely. Custom billing is available for fewer than 5 users.</li>
+            <li><strong>What happens when the internet goes down?</strong> Ask which systems keep working, how card terminals are handled and who answers the phone line.</li>
+            <li><strong>How do you test a restore?</strong> Ask for a real restore of one chart or one image, not only confirmation that the backup job ran.</li>
+          </ul>
 
           <h3>How we work with dental offices</h3>
           <ul class="checklist">
@@ -301,7 +323,7 @@
 <h3>Can you support our dental practice software, such as Dentrix, Eaglesoft or Open Dental?</h3>
 <p>We support the server or workstations, network, backups, security and user accounts around your practice-management and imaging software, and we coordinate with the software vendor on application-level issues. We do not replace the vendor's own support, and we work within their system requirements.</p>
 <h3>How much does managed IT support cost for a dental office?</h3>
-<p>Our managed IT support is $95 per user per month, with a minimum of 5 users and a 1-year agreement. It is delivered remotely during business hours. Microsoft 365 licences, after-hours support and on-site visits are billed separately, although on-site visits are free if the problem cannot be fixed remotely. A free IT assessment will tell you what your office needs before you commit.</p>
+<p>Our managed IT support is $95 per user per month, with a minimum of 5 users and a 1-year agreement. It is delivered remotely during business hours. Microsoft 365 licences, after-hours support and on-site visits are billed separately, although on-site visits are free if the problem cannot be fixed remotely. Custom billing is available for fewer than 5 users. A free IT assessment will tell you what your office needs before you commit.</p>
 <h3>Do you support digital X-ray sensors, panoramic and CBCT imaging?</h3>
 <p>We support the computers, network, storage and permissions that imaging depends on, and we work with your imaging vendor so drivers, software versions and storage keep working together. Imaging equipment often has strict vendor requirements, so we review them before making changes.</p>
 <h3>What privacy rules apply to a dental office's IT in BC?</h3>
@@ -311,7 +333,7 @@
 <h3>Should hygienists and front-desk staff share a login?</h3>
 <p>No. Each person should have their own practice-software login with permissions matched to their role, so the office can tell who opened or changed a record. Operatory computers can stay signed in to Windows for imaging while the practice software locks after a short idle time.</p>
 <h3>Can you assess our office on site?</h3>
-<p>Yes. Our free IT assessment is free with no obligation, and can be done on site at any location within 300 km of Abbotsford, or remotely.</p>
+<p>Yes. Our free IT assessment has no obligation and can be done on site at any location within 300 km of Abbotsford, or remotely.</p>
 
     </div>
   </section>
@@ -361,6 +383,8 @@
         <h4>Services</h4>
         <ul>
           <li><a href="/services#managed-it">Managed IT support</a></li>
+          <li><a href="/managed-it-services">Managed IT services</a></li>
+          <li><a href="/business-it-support">Business IT support</a></li>
           <li><a href="/free-it-assessment">Free IT assessment</a></li>
           <li><a href="/services#cybersecurity">Cybersecurity</a></li>
           <li><a href="/services#deployment">Hardware deployment</a></li>

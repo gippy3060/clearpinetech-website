@@ -699,3 +699,61 @@ Separate from the business/MSP SEO work. Scope: `/home-support/` URLs only.
 2. Owner to confirm remote tools (including phones and TVs), payment methods, two-session wording, French support and Chromebook support, then reconcile all pages.
 3. Printer brand list is now complete (HP, Brother, Canon, Epson, Lexmark, Xerox). Next: blog posts: "Why does my printer go offline overnight?" (links Lexmark/Xerox/Brother), "Why is my TV talking to me?", "Do I have to pay to activate my Roku?", "Is my old router still safe?".
 4. Housekeeping: bump stale home-support sitemap lastmod values (audit warnings); add Acer to HP and Lenovo related links; add ASUS to TP-Link and Netgear related links; consider an Arlo link on the Netgear page.
+
+## 2026-12-11
+- Added home-user blog post `/blog/is-my-old-router-still-safe` ("Is My Old Router Still Safe? What to Check at Home", about 1,200 words, BlogPosting + Breadcrumb JSON-LD): how to find a router's age, check for end-of-support, six changes to make today (firmware, admin password, strong Wi-Fi password, WPS off, remote management off, guest network), signs it is time to replace, safe recycling and reset, a warning about "your router was hacked" scam calls, and when to ask for help. Brand names are deliberately left out, so no brand disclaimer was needed. Scam, never-call-first, CAD price, US note and hours statements included.
+- Linked from a new "Is my router out of date?" card on `/home-support/wifi-router-help/`. Added to the blog index (list and JSON-LD) and `sitemap.xml`. Bumped lastmod for the blog index, the router hub and the Epson page.
+- Housekeeping: Epson printer page meta description cut from 164 to under 160 characters.
+- `scripts/seo_audit.py`: 0 errors (30 warnings, all pre-existing length or lastmod notes on other pages).
+- Target keywords (CA + US): old router safe, router out of date, router firmware update, change router admin password, router end of life, replace old wifi router.
+- Owner TODOs: none new on this page; the printer and router pages keep their existing TODOs (remote tool, payment methods, follow-up sessions).
+
+### Next steps
+1. Blog: "Why does my printer go offline overnight?" (link Lexmark, Xerox and Brother pages; avoid repeating the general offline checklist in the existing printer post), "Do I have to pay to activate my Roku?", "Why is my TV talking to me?".
+2. Brand pages still open in the printer and router lists: Shaw (ISP-supplied, Canada) and a Ring/Arlo/Nest cross-link on the Netgear page.
+3. Housekeeping: add Acer to HP and Lenovo related links; add ASUS to TP-Link and Netgear related links; resolve remaining stale lastmod warnings on home-support pages when those pages next change.
+
+## 2026-12-14
+- Added home-user blog post `/blog/why-is-my-tv-talking-to-me` ("Why Is My TV Talking to Me? How to Turn It Off", about 1,000 words, BlogPosting + Breadcrumb JSON-LD). It explains the two spoken features that cause the problem and how they differ: the menu voice (screen reader: Samsung Voice Guide, LG Audio Guidance, Sony TalkBack or Screen reader, Roku's spoken-menu setting) and audio description (a separate setting, also inside some apps). It gives six plain steps to turn them off, says a cable or satellite box has its own talking setting, explains that a talking menu is not a virus, and warns about "your TV is hacked" scam calls with CAFC and FTC links. Brand names are named in a disclaimer at top and bottom, with the never-call-first statement, CAD price note, US phone note and hours.
+- Linked from the smart TV hub (new "Is your TV reading the menus out loud?" line above "By brand"), and the post links to the Samsung, LG, Sony and Roku pages. Added to the blog index (list and JSON-LD) and `sitemap.xml`. Bumped lastmod for the blog index and the smart TV hub (clears a stale-lastmod warning on the hub).
+- Deliberately left out: model names and years, exact menu paths beyond "names differ by model", the Roku setting's exact name, remote button timings, and any claim about which models have the mute-hold shortcut.
+- `scripts/seo_audit.py`: 0 errors (30 warnings, all pre-existing title-length or lastmod notes on other pages).
+- Target keywords (CA + US): TV talking to me, TV reading menu out loud, turn off TV voice guide, Samsung Voice Guide off, LG audio guidance off, Sony TalkBack off, Roku screen reader off, TV talking help for seniors, audio description on TV.
+- Owner TODOs on the page: remote tool, payment methods, follow-up sessions (same as the other TV pages).
+- Note: the 12-12 (Shaw) and 12-13 (printer overnight) entries live on unmerged branches, so this section may need a trivial merge when they land (keep all entries).
+
+### Next steps
+1. Blog: "Do I have to pay to activate my Roku?" (check the Roku page's free-setup wording first so the two agree).
+2. Cross-link the Samsung, LG and Sony TV pages to the new TV-talking post (one line each in the "More" area).
+3. Netgear page: add a Ring/Arlo/Google Nest cross-link (smart home and cameras).
+4. Housekeeping: add Acer to the HP and Lenovo related links; add ASUS to the TP-Link and Netgear related links; clear remaining stale lastmod warnings on home-support pages when those pages next change.
+5. Owner TODOs still open site-wide: remote tool names for phones and TVs, French support and Chromebook support, two-session wording.
+
+## 2026-12-15
+- Added home-user blog post `/blog/do-i-have-to-pay-to-activate-my-roku` ("Do I Have to Pay to Activate My Roku? What Is Real", about 1,000 words, BlogPosting + Breadcrumb JSON-LD). It states that Roku setup and the Roku account are free, explains that adding a payment method for later purchases is not an activation fee and that a PIN blocks accidental buying, gives the real setup order (roku.com/link typed by hand, never an ad), lists signs of fake activation-fee sites, and sets out what to do after paying or letting someone connect (bank, disconnect, passwords, CAFC / ReportFraud.ftc.gov). Brand names are named in a disclaimer at top and bottom, with the never-call-first statement, CAD price note, US phone note and hours.
+- Consistent with the Roku page's existing free-setup wording (the Roku page is unchanged except for one extra "Read more" link to the post).
+- Linked from the blog index (list and JSON-LD) and `sitemap.xml`.
+- `scripts/seo_audit.py`: 0 errors (30 warnings, all pre-existing title-length or lastmod notes on other pages).
+- Target keywords (CA + US): do I have to pay to activate Roku, Roku activation fee scam, roku.com/link scam, Roku setup free, Roku PIN purchases, Roku help for seniors.
+- Owner TODOs on the Roku page: remote tool, payment methods, follow-up sessions (unchanged).
+
+### Next steps
+1. Cross-link the Samsung, LG and Sony TV pages to the TV-talking post (one line each in the "More" area).
+2. Netgear page: add a Ring/Arlo/Google Nest cross-link (smart home and cameras).
+3. Blog ideas: "Why does my printer go offline overnight?" (link Lexmark, Xerox and Brother pages; avoid repeating the general offline checklist in the existing printer post); "Why is my Wi-Fi slow upstairs?" already exists, so consider a mesh-vs-extender explainer linking the extender page.
+4. Housekeeping: add Acer to the HP and Lenovo related links; add ASUS to the TP-Link and Netgear related links; clear remaining stale lastmod warnings on home-support pages when those pages next change.
+5. Owner TODOs still open site-wide: remote tool names for phones and TVs, French support and Chromebook support, two-session wording.
+
+## 2026-12-16
+- Added home-user blog post `/blog/extender-or-mesh-which-do-you-need` ("Wi-Fi Extender or Mesh? Which One Your Home Needs", about 1,100 words, BlogPosting + Breadcrumb JSON-LD). It explains in plain words what an extender does (repeats the signal, often cuts speed, belongs halfway, not in the weak room) versus a mesh system (one network name, units share the load, placement and wired links matter), gives a simple chooser, a three-spot speed test to run before buying, common money-wasting mistakes, and the honest limits (cannot fix the internet plan or provider faults). Brand-neutral: no brand names, so no brand disclaimer was needed; it carries the never-call-first statement, CAD price note, US phone note and hours.
+- Linked from the blog index (list and JSON-LD), the Wi-Fi extender setup page (one line under the "Try this first" checklist) and `sitemap.xml`. Bumped lastmod on the blog index and the extender page.
+- `scripts/seo_audit.py`: 0 errors.
+- Target keywords (CA + US): wifi extender or mesh, do I need a mesh wifi system, wifi extender vs mesh, weak wifi upstairs, wifi dead spot test.
+- Skipped this run: the Shaw brand page and the "Why does my printer go offline overnight?" post exist only on unmerged branches (`seo/home-2026-12-12`, `seo/home-2026-12-13`), so re-creating them here would conflict. Merge those first, then continue.
+
+### Next steps
+1. Once the Shaw (12-12) and printer-overnight (12-13) PRs land, cross-link the Shaw page from the router page's ISP list if it is not already there.
+2. Cross-link the Samsung, LG and Sony TV pages to the TV-talking post (one line each in the "More" area).
+3. Netgear page: add a Ring/Arlo/Google Nest cross-link (smart home and cameras).
+4. Housekeeping: add Acer to the HP and Lenovo related links; add ASUS to the TP-Link and Netgear related links.
+5. Owner TODOs still open site-wide: remote tool names for phones and TVs, French support and Chromebook support, two-session wording.

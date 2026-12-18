@@ -1,7 +1,7 @@
 # Competitive keyword map: Lower Mainland business IT
 
 Owned by the **Daily SEO, competitive keywords** routine. That routine re-checks
-competitors and updates this file. Last updated: 2026-12-15 (target phrase check added; see `seo/competitor-log.md`).
+competitors and updates this file. Last updated: 2026-12-18 (daily target phrase check and competitor additions; see `seo/competitor-log.md`).
 
 ## Who we're competing with (Oct 2026 snapshot)
 
@@ -148,3 +148,25 @@ Priority: A = build first, B = next, C = later. Status: `todo` / `done (URL)`.
 - Don't claim pricing, response times, certifications or partnerships until the owner confirms them. Mark these `<!-- TODO owner: ... -->`.
 - Every keyword has one primary page (marked **primary** in the cluster tables). Supporting pages link to the primary rather than targeting the same terms.
 - Service paths: the site has no `/services/` folder yet, so services start as anchored sections on `services.html`. Give a service its own page only once it has its own content.
+
+## Competitor additions (2026-12-18)
+
+Seen in the daily target-phrase check for "best MSP Lower Mainland", "business IT support Lower Mainland", "small business IT support Vancouver BC" and the Surrey / Langley / Abbotsford / Fraser Valley managed IT queries. Directory and self-reported claims only; nothing verified. Details in `seo/competitor-log.md` (2026-12-18).
+
+| Competitor | Base | What they push |
+|---|---|---|
+| Microserve | Burnaby (Vancouver, Surrey, Coquitlam, New Westminster, Richmond) | "Proudly Canadian" managed IT, multi-city location pages |
+| Purplo Consulting | Vancouver | Small business IT support |
+| NYRO Dynamics | Greater Vancouver | SMB managed IT |
+| Resolute IT | Vancouver | Helpdesk, remote and onsite, patching, backup, security monitoring. Check whether this is the same firm as "Resolved IT" above. |
+| Hillcrest Computer Services | Abbotsford | BBB A+, Fraser Valley service area |
+| PrimeTime Computers | Maple Ridge | Since 1996, Lower Mainland and Fraser Valley |
+| MicroAge Chilliwack | Chilliwack | Fraser Valley and Comox Valley |
+| Modality Technology Partners | Abbotsford | Construction, manufacturing, professional services |
+| ActiveCo Technology Management | Lower Mainland | Network services for SMEs |
+| CompuBC IT Services | Delta | Lower Mainland (BBB listing) |
+| 7Technologies | Surrey | Cybersecurity and managed IT, est. 2021 |
+
+**Price points seen (self-reported or directory estimates, unverified):** GAM Tech 5-minute response guarantee for 20–200 users; TeckPath fixed monthly pricing; Clutch-listed Vancouver hourly rates of about $100–$199/hr.
+
+**Still no "best" claim.** Directories own the "best" and "top" phrases. The owner decision in the table above is unchanged.

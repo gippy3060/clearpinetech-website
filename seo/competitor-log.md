@@ -68,3 +68,26 @@ Owner confirmed: data is stored in Canada; the response targets and the 5-busine
 ## 2026-12-15 (owner keyword requests)
 
 Added five owner-requested keyword groups to `seo/keyword-map.md` (section 4): Business IT support (done on `/business-it-support`), new clinic setup, new office setup, best MSP in Vancouver / Surrey / New Westminster (city pages, under the existing owner decision), and office network design (`services.html#network-support`). Two checklist posts were proposed for clinic and office setup; not written yet.
+
+## 2026-12-18
+
+**Phrases checked (standard web search, 5 queries):** best MSP Lower Mainland; business IT support Lower Mainland; small business IT support Vancouver BC; managed IT services Surrey / Langley / Abbotsford; top IT support companies Fraser Valley.
+
+**Findings**
+- Directories (Clutch, BBB, YP, GoodFirms, ThreeBestRated) dominate every "best", "top" and city-list query. Clutch's Vancouver list names Nucleus Networks, GAM Tech, Adastra, Adaptive, Superion, WBM Technologies, Neish Networks, Noblexus, Insight. Clutch's Abbotsford ratings were updated July 2026. Several samples are very small (Superion: 4 reviews; Nucleus: 3 reviews).
+- Clearpine did not appear in any result snippet checked. This is not a rank: the search is sampled and does not report positions.
+- Newly seen providers, not yet in the keyword map: Microserve (Burnaby office; Vancouver, Burnaby, Surrey, Coquitlam, New Westminster, Richmond); Purplo Consulting (Vancouver, "helps small business"); NYRO Dynamics (Greater Vancouver, SMB focus); Resolute IT (helpdesk, patching, backup; the map lists "Resolved IT", so check whether these are the same firm); Hillcrest Computer Services (Abbotsford, BBB A+); PrimeTime Computers (Maple Ridge, est. 1996); MicroAge Chilliwack (Fraser Valley and Comox Valley); Modality Technology Partners (Abbotsford; construction, manufacturing, professional services); ActiveCo Technology Management (Lower Mainland, SME network services); CompuBC IT Services (Delta, per BBB); 7Technologies (Surrey, est. 2021); Resilient Solutions and happier IT (Surrey, BBB).
+- Published or stated price points: GAM Tech 24/7 support with a 5-minute response guarantee (20 to 200 users); TeckPath fixed monthly pricing; Clutch-listed Vancouver hourly rates of about $100 to $199/hr (directory estimate, unverified); an unverified Craigslist ad at a flat $88/hr. Pricing was not disclosed by most firms in the results.
+- Business IT support queries returned a lot of job listings and classified ads. These are noise, not competitors.
+
+**Changes in this run**
+- `seo/keyword-map.md`: new "Competitor additions (2026-12-18)" section listing the newly seen providers. Header "last updated" date.
+- `seo/competitor-log.md`: this entry.
+- No site pages, prices or response-time claims were changed.
+
+**Owner decisions still open (unchanged from 2026-12-15)**
+1. The "best MSP in Lower Mainland" decision: build a how-to-choose section only, with no "best" claim about Clearpine.
+2. Whether Clearpine is listed on Clutch, Google Business Profile and DesignRush. Directory presence drives most of these results.
+3. Named reference clients and response-time commitment, which must be confirmed before they appear on any page.
+
+**Limits:** standard-mode web search, sampled snippets only, with no rank or volume data. Competitor ratings and pricing are self-reported, from directories, or unverified. The Search Console table in `seo/keyword-map.md` is still stale (2026-10-13); the owner has not yet supplied a fresh export.

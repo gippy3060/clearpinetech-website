@@ -757,3 +757,17 @@ Separate from the business/MSP SEO work. Scope: `/home-support/` URLs only.
 3. Netgear page: add a Ring/Arlo/Google Nest cross-link (smart home and cameras).
 4. Housekeeping: add Acer to the HP and Lenovo related links; add ASUS to the TP-Link and Netgear related links.
 5. Owner TODOs still open site-wide: remote tool names for phones and TVs, French support and Chromebook support, two-session wording.
+
+## 2026-12-18
+- Cross-linked the Samsung, LG and Sony TV pages to the TV-talking post `/blog/why-is-my-tv-talking-to-me` with one line each in the "More" paragraph under the scam area. Bumped their `sitemap.xml` lastmod values to 2026-12-18.
+- `scripts/seo_audit.py`: 0 errors (warnings down from 122 to 119, from the lastmod bumps).
+- Target keywords (CA + US): TV talking to me, Samsung/LG/Sony TV voice guide off, TV reading menus out loud.
+- No new owner TODOs; the existing TV TODOs (remote tool, payment methods, follow-up sessions) are unchanged.
+- Housekeeping finding: several home-support branches are still unmerged, so their pages are missing from `main`. These include the Xfinity page (`seo/home-2026-10-23`/`10-24`), the Netgear page (`10-28`/`10-29`), the Brother-related printer hub change (`10-31`), the Wi-Fi slow upstairs post and extender link (`11-07`/`11-08`), the old-router post (`12-10`), the Shaw page (`12-12`), the printer-overnight post (`12-13`), the remote-tools reconciliation (`12-09-remote-tools`) and the Android phone pages (`12-17`). Future runs should not recreate these pages. The owner should merge them, in order, before more brand pages are added.
+
+### Next steps
+1. Owner to merge the unmerged home-support branches listed above (the oldest first), resolving the log and sitemap conflicts by keeping all entries and URLs.
+2. Once the Netgear page lands, add a Ring / Arlo / Google Nest cross-link on it (smart home and cameras).
+3. Once the Shaw page lands, link it from the router hub's ISP list if not already there.
+4. Housekeeping: add Acer to the HP and Lenovo related links; add ASUS to the TP-Link and Netgear related links.
+5. Owner TODOs still open site-wide: remote tool names for phones and TVs, French support and Chromebook support, two-session wording.

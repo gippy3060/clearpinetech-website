@@ -771,3 +771,20 @@ Separate from the business/MSP SEO work. Scope: `/home-support/` URLs only.
 3. Once the Shaw page lands, link it from the router hub's ISP list if not already there.
 4. Housekeeping: add Acer to the HP and Lenovo related links; add ASUS to the TP-Link and Netgear related links.
 5. Owner TODOs still open site-wide: remote tool names for phones and TVs, French support and Chromebook support, two-session wording.
+
+## 2026-12-19
+- Housekeeping, focused on internal links between brand pages (no new URLs):
+  - `/home-support/wifi-router-help/netgear/`: new "Have a different router?" paragraph (TP-Link, ASUS, Linksys, Eero), a cross-link to the smart home cameras and doorbells hub, and a link to the extender-or-mesh post. Placed between the "What remote support cannot do" panel and the FAQ.
+  - `/home-support/wifi-router-help/tp-link/`: "Have a different router?" line (Netgear, ASUS, Eero).
+  - `/home-support/computer-help/hp/` and `/home-support/computer-help/lenovo/`: "Using an ASUS or an Acer?" line, so both brand pages link to the ASUS and Acer computer pages.
+  - Bumped `sitemap.xml` lastmod to 2026-12-19 for these four pages.
+- Target keywords (CA + US): Netgear router help, TP-Link help, HP laptop help, Lenovo laptop help (internal-link support only; no new keyword pages).
+- `scripts/seo_audit.py`: 0 errors (warnings down from 119 to 115, from the lastmod bumps).
+- Still unmerged on other branches (not recreated here): Shaw page (`seo/home-2026-12-12`) and printer-overnight post (`seo/home-2026-12-13`), plus the earlier branches listed on 2026-12-18.
+- No new owner TODOs. Existing TODOs (remote tool names on phone/TV pages, French and Chromebook support, two-session wording) are unchanged.
+
+### Next steps
+1. Owner to merge the unmerged home-support branches, oldest first, keeping all log entries and sitemap URLs.
+2. Once the Shaw page lands, link it from the router hub's ISP list if not already there.
+3. Blog idea: "Why does my printer go offline overnight?" once the 12-13 branch lands (avoid repeating the general offline checklist in the existing printer post).
+4. Add a Ring / Arlo / Google Nest cross-link on the TP-Link and Eero router pages if those pages gain a cameras section.

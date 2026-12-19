@@ -1,7 +1,7 @@
 # Competitive keyword map: Lower Mainland business IT
 
 Owned by the **Daily SEO, competitive keywords** routine. That routine re-checks
-competitors and updates this file. Last updated: 2026-12-15 (target phrase check added; see `seo/competitor-log.md`).
+competitors and updates this file. Last updated: 2026-12-19 (Lower Mainland watch list added; see `seo/competitor-log.md`).
 
 ## Who we're competing with (Oct 2026 snapshot)
 
@@ -148,3 +148,21 @@ Priority: A = build first, B = next, C = later. Status: `todo` / `done (URL)`.
 - Don't claim pricing, response times, certifications or partnerships until the owner confirms them. Mark these `<!-- TODO owner: ... -->`.
 - Every keyword has one primary page (marked **primary** in the cluster tables). Supporting pages link to the primary rather than targeting the same terms.
 - Service paths: the site has no `/services/` folder yet, so services start as anchored sections on `services.html`. Give a service its own page only once it has its own content.
+
+## Lower Mainland watch list (2026-12-19)
+
+Names found in today's sampled search that are not in the competitor table above. Listed for tracking only. Self-reported claims are not verified.
+
+| Name | Base | Notes |
+|---|---|---|
+| Modality Technology Partners | Abbotsford HQ | Managed IT for growing orgs across Western Canada; construction and manufacturing focus. Closest local competitor to our Abbotsford base |
+| TeckPath | Burnaby | Managed IT, 24/7 support, fixed monthly cost; claims SOC 2 Type II; publishes a buyer's guide |
+| ITBCPRO Solutions | Burnaby | SMB and nonprofit managed IT; listing shows $100–$149/hr |
+| Microserve | Burnaby office | Service areas include Vancouver, Burnaby, Surrey, Coquitlam, New Westminster, Richmond |
+| Nucleus Networks | Vancouver (multi-city) | Top of Clutch Vancouver MSP list (July 2026) |
+| Resilient Solutions, happier IT | Surrey | BBB-listed MSPs |
+| 7Technologies | Surrey | Cybersecurity-led managed services, founded 2021 |
+| Core IT, Ethix IT | Burnaby, Vancouver | Clutch BC listings with hourly rates |
+| Sea to Sky Network Solutions, Comwell Systems, Innovation Networks, ActiveCo | BC / Lower Mainland | Cloudtango 2026 listings |
+
+Brand check: Clearpine Tech did not appear in any result on 2026-12-19. Directory profiles (Clutch, BBB, Cloudtango, GoodFirms) are the first listings to claim.

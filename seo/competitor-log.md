@@ -68,3 +68,34 @@ Owner confirmed: data is stored in Canada; the response targets and the 5-busine
 ## 2026-12-15 (owner keyword requests)
 
 Added five owner-requested keyword groups to `seo/keyword-map.md` (section 4): Business IT support (done on `/business-it-support`), new clinic setup, new office setup, best MSP in Vancouver / Surrey / New Westminster (city pages, under the existing owner decision), and office network design (`services.html#network-support`). Two checklist posts were proposed for clinic and office setup; not written yet.
+
+## 2026-12-19
+
+**Phrases checked (standard web search):** best MSP Lower Mainland 2026; business IT support Lower Mainland; small business IT support BC; managed IT services Surrey / Langley / Abbotsford; "Clearpine Tech managed IT Abbotsford" (brand check).
+
+**Findings**
+- Directories still own the "best" and "top" queries. Clutch's Vancouver MSP list (Nucleus Networks at the top, July 2026), Cloudtango's 2026 MSP lists and BBB category pages came up first.
+- **Clearpine did not appear** in any result, including the brand check. Results for the Abbotsford query were other local firms (Design2Web IT, Modality Technology Partners, Plurilock, Superion). No Clearpine listing was found on Clutch, Cloudtango, BBB or GoodFirms in this run.
+- **New Lower Mainland names not yet in the map:**
+  - TeckPath (Burnaby): managed IT, 24/7 support, fixed monthly cost; claims operation since 2012 and SOC 2 Type II. Self-described, not checked.
+  - ITBCPRO Solutions (Burnaby): small and mid-sized business and nonprofit managed IT; listing shows $100–$149/hr and 2–9 staff.
+  - Microserve (Burnaby office): service areas include Vancouver, Burnaby, Surrey, Coquitlam, New Westminster and Richmond; company announcement of CRN MSP 500 Elite 150 (2026).
+  - Modality Technology Partners (Abbotsford HQ): managed IT for growing organizations across Western Canada, construction and manufacturing focus. **Closest local competitor to the Abbotsford base that is not in the map yet.**
+  - Sea to Sky Network Solutions, Comwell Systems Group, Innovation Networks, ActiveCo Technology Management: Cloudtango 2026 listings with Lower Mainland or BC presence.
+  - Core IT (Burnaby), Ethix IT (Vancouver): Clutch BC listings with hourly rates.
+  - Resilient Solutions, happier IT (Surrey, BBB); 7Technologies (Surrey, founded 2021, cybersecurity-led).
+  - BayTech: a Craigslist classified offering $88/hr pay-as-you-go support. Single ad, unverified. Not treated as a competitor for the map.
+- **Pricing and response-time claims** this run: GAM Tech 5-minute response guarantee (self-reported); Hexafusion 15-minute first response in business hours (self-reported). Both are marketing claims, not verified.
+- **Small-business phrase** is still contested. ITBCPRO, Resolved IT and GAM Tech all target small and mid-sized businesses in their own copy.
+
+**Changes in this run**
+- `seo/competitor-log.md`: this entry.
+- `seo/keyword-map.md`: new "Lower Mainland watch list (2026-12-19)" section listing the names above, with the Abbotsford note for Modality. Header "last updated" date bumped.
+- No site pages, prices, response times or claims were changed.
+
+**Owner decisions needed (unchanged from 2026-12-15)**
+1. Confirm the `/managed-it-services` and `/business-it-support` pillar pages go ahead and who writes the final copy.
+2. Whether Clearpine is listed on Clutch, Google Business Profile, BBB and DesignRush. None of these returned a Clearpine listing in today's check.
+3. Named reference clients and the directory profile wording.
+
+**Limits:** sampled standard search results only. No position or ranking data. Competitor ratings, response times and pricing are self-reported or from directories, and are unverified. Search Console data in the keyword map is still stale (2026-10-13).

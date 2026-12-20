@@ -788,3 +788,20 @@ Separate from the business/MSP SEO work. Scope: `/home-support/` URLs only.
 2. Once the Shaw page lands, link it from the router hub's ISP list if not already there.
 3. Blog idea: "Why does my printer go offline overnight?" once the 12-13 branch lands (avoid repeating the general offline checklist in the existing printer post).
 4. Add a Ring / Arlo / Google Nest cross-link on the TP-Link and Eero router pages if those pages gain a cameras section.
+
+## 2026-12-20
+- Added `/home-support/data-recovery/` ("Deleted Files and Lost Photos: Help Finding Them", title "Deleted Files and Lost Photos Help | $100 CAD", 45 chars; meta description 150 chars). This is the data-recovery basics item from the priority list, and no page on `main` or on an open PR covered it.
+- Page content: large call buttons with hours; a "do this first" checklist (stop saving to the drive, check Recycle Bin or Trash, cloud photo libraries such as iCloud Recently Deleted and Google Photos Trash, Windows Previous Versions and Time Machine, no recovery software from ads); six problem cards; an honest limits list (physical drive failure needs a recovery lab, no guarantees, no passcode or encryption bypass); a FAQ that warns about recovery-fee calls, with CAFC and FTC reporting; price with the CAD note and no-fix-no-charge; family-member note; brand disclaimer (Microsoft, Apple, Google) at top and bottom; never-call-first statement; Service + Offer + FAQPage + Breadcrumb JSON-LD.
+- Internal links: one line on the hub services paragraph, one line on `/home-support/computer-help/` and one on `/home-support/virus-removal/`. Added the URL to `sitemap.xml`.
+- Checked on `main`: the three original pages (hub, printer help, Wi-Fi router help) already read "Canada and the USA" with the CAD price note, hours and phone note, so no conversion work was needed this run.
+- Not touched: the Shaw page, the printer-overnight post and the Android phone pages. They are on open PRs (#144, #146, #156), so they were not recreated.
+- `scripts/seo_audit.py`: 0 errors (116 warnings, all pre-existing lastmod or title notes on other pages).
+- Target keywords (CA + US): deleted photos recovery, recover deleted files Windows, recover deleted photos iPhone, Recycle Bin recovery, lost photos help for seniors, data recovery lab (honest referral).
+- Owner TODOs on the new page (HTML comments): confirm the remote tool used for this service, and confirm whether the $100 CAD fee covers any follow-up sessions for file recovery.
+
+### Next steps
+1. Owner to merge the open home-support PRs (#138, #140, #144, #146, #156), oldest first, keeping all log entries and sitemap URLs.
+2. Blog post: "What to do if you accidentally emptied the Recycle Bin" (links to the new data-recovery page; avoid overlap with the existing scam and router posts).
+3. Once the Shaw page lands, link it from the router hub's ISP list if not already there.
+4. Housekeeping: add a data-recovery link to the phone and iPhone pages (photos vanished after a phone move) once they are on `main`.
+5. Owner TODOs still open site-wide: remote tool names for phones and TVs, French support and Chromebook support, two-session wording.

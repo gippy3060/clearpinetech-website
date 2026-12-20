@@ -1,7 +1,7 @@
 # Competitive keyword map: Lower Mainland business IT
 
 Owned by the **Daily SEO, competitive keywords** routine. That routine re-checks
-competitors and updates this file. Last updated: 2026-12-15 (target phrase check added; see `seo/competitor-log.md`).
+competitors and updates this file. Last updated: 2026-12-20 (daily competitor check; see `seo/competitor-log.md`).
 
 ## Who we're competing with (Oct 2026 snapshot)
 

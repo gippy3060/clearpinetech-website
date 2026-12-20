@@ -68,3 +68,25 @@ Owner confirmed: data is stored in Canada; the response targets and the 5-busine
 ## 2026-12-15 (owner keyword requests)
 
 Added five owner-requested keyword groups to `seo/keyword-map.md` (section 4): Business IT support (done on `/business-it-support`), new clinic setup, new office setup, best MSP in Vancouver / Surrey / New Westminster (city pages, under the existing owner decision), and office network design (`services.html#network-support`). Two checklist posts were proposed for clinic and office setup; not written yet.
+
+## 2026-12-20 (daily check)
+
+**Phrases checked (standard web search, 4 queries):** best MSP Lower Mainland; business IT support Vancouver; small business IT support Lower Mainland BC; managed IT services Surrey / Burnaby / Richmond.
+
+**Findings**
+- Directories again lead the "best" and "top" results: Clutch city and province MSP lists (Vancouver, Surrey, Richmond, Burnaby, BC), BBB's managed service provider category, and Smartt's city pages. Clearpine did not appear in any result checked, which matches 2026-12-15.
+- The "MSP" query has an ambiguity: it also returns BC's Medical Services Plan. Keep "MSP" in the managed-IT sense on our pages, and the same clarification applies in copy.
+- New names seen (not yet in the map's competitor table): SuperCloud (Vancouver; serves Surrey, Burnaby, Richmond, Delta, Coquitlam, Langley, White Rock), Resolute (Vancouver managed IT and M365; free IT assessment), Microserve (Vancouver / Burnaby; claims 24/7 support), Transparent Solutions (Vancouver; IT support plus Proxmox hosting), CGTechnologies (Vancouver; Clutch lists $100–$149/hr, 10–49 staff), Plurilock (Metro Vancouver branch offices; 24/7 remote monitoring), Hexafusion (already in map; now claims 15-minute first response in business hours), CyberITEX (Vancouver; remote-first small-business support), ITBCPRO (BC; SMB and nonprofit), Adaptive Technical, PCTech and Alpha Geek Computers (BBB Surrey listings covering Burnaby, Richmond and Surrey), OnPoint ONE (Burnaby).
+- Rate points seen today, all unverified: CyberITEX says Lower Mainland MSP rates run CAD $130–$185/hr and small-office retainers start around $1,800–$3,500/mo. The same page has Austin, Texas content, so treat its numbers as weak. A Craigslist listing from BayTech advertises a flat $88/hr. CGTechnologies on Clutch shows $100–$149/hr. None of these changes the pricing picture on `seo/keyword-map.md`.
+- Pattern to note: several Lower Mainland providers now publish response-time claims (Hexafusion 15-minute first response, GAM Tech 5-minute guarantee). Clearpine's response targets are on `/managed-it-services` and the how-to post, so they are comparable without any new claim.
+
+**Changes in this run**
+- `seo/competitor-log.md`: this entry.
+- `seo/keyword-map.md`: "last updated" date only. No pages, prices or response-time claims changed.
+
+**Owner decisions still open (unchanged from 2026-12-15)**
+1. Whether Clearpine is listed on Clutch, Google Business Profile and DesignRush. Review requests are the fastest route into directory rankings.
+2. The "best MSP" owner decision (directories own these queries; no "best" claim about Clearpine).
+3. A fresh Search Console export. The 2026-10-13 table is still the only query data, and it is stale.
+
+**Limits:** sampled search results only, with no rank position data. Competitor rates and ratings are self-reported or from directories and are unverified.

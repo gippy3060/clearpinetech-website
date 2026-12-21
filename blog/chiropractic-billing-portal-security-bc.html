@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Securing Insurer Billing Portals in a BC Chiropractic Clinic</title>
+<meta name="description" content="Secure insurer billing portals in a BC chiropractic clinic: individual logins, payment-change checks, staff exits, exports and monthly reconciliation.">
+<link rel="canonical" href="https://clearpinetech.ca/blog/chiropractic-billing-portal-security-bc">
+
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="theme-color" content="#123b2f">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Clearpine Technologies">
+<meta property="og:locale" content="en_CA">
+<meta property="og:url" content="https://clearpinetech.ca/blog/chiropractic-billing-portal-security-bc">
+<meta property="og:title" content="Securing Insurer Billing Portals in a BC Chiropractic Clinic">
+<meta property="og:description" content="Secure insurer billing portals in a BC chiropractic clinic: individual logins, payment-change checks, staff exits, exports and monthly reconciliation.">
+<meta property="og:image" content="https://clearpinetech.ca/img/og-clearpine.png">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/css/styles.css" as="style">
+<link rel="stylesheet" href="/css/styles.css">
+<script defer src="/js/main.js"></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://clearpinetech.ca/" },
+        { "@type": "ListItem", "position": 2, "name": "Insights", "item": "https://clearpinetech.ca/blog/" },
+        { "@type": "ListItem", "position": 3, "name": "Securing insurer billing portals in a BC chiropractic clinic", "item": "https://clearpinetech.ca/blog/chiropractic-billing-portal-security-bc" }
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://clearpinetech.ca/blog/chiropractic-billing-portal-security-bc#article",
+      "headline": "Securing insurer billing portals in a BC chiropractic clinic",
+      "description": "Secure insurer billing portals in a BC chiropractic clinic: individual logins, payment-change checks, staff exits, exports and monthly reconciliation.",
+      "url": "https://clearpinetech.ca/blog/chiropractic-billing-portal-security-bc",
+      "mainEntityOfPage": { "@type": "WebPage", "@id": "https://clearpinetech.ca/blog/chiropractic-billing-portal-security-bc" },
+      "datePublished": "2026-12-21",
+      "dateModified": "2026-12-21",
+      "inLanguage": "en-CA",
+      "image": "https://clearpinetech.ca/img/og-clearpine.png",
+      "author": { "@id": "https://clearpinetech.ca/#organization" },
+      "publisher": { "@id": "https://clearpinetech.ca/#organization" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntityOfPage": { "@id": "https://clearpinetech.ca/blog/chiropractic-billing-portal-security-bc#article" },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can our front desk share one insurer portal login?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is best avoided. A shared login hides who submitted, changed or viewed a claim, and it keeps working after the person who knew the password has left. Use individual accounts wherever the portal offers them, and keep any unavoidable shared credential in a business password manager so it can be changed quickly."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should we do when an insurer email asks us to change our bank details?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Do not act on the email alone. Confirm the change by phoning the insurer on a number from your own records or the portal's official help page, not a number in the message, and make the change only through the portal's own process. Staff should treat any request to change payment details as suspicious until it has been verified."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do we handle portal access for RMTs who rent rooms?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Decide first who holds each billing account, then give each practitioner only the access their role needs. Remove their access the day their room agreement ends. Who owns the records and the billing relationship is a question for your agreements and advisors; we handle the technical side."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does managed IT support cost for a chiropractic clinic?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Our managed IT support is $95 per user per month, with a minimum of 5 users and a 1-year agreement. It is delivered remotely during business hours. Microsoft 365 licences, after-hours support and on-site visits are billed separately, although on-site visits are free if the problem cannot be fixed remotely. Custom billing is available for fewer than 5 users."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/">
+      <svg class="brand-mark" viewBox="0 0 40 40" role="img" aria-label="Clearpine Technologies logo" xmlns="http://www.w3.org/2000/svg">
+        <rect width="40" height="40" rx="9" fill="#123b2f"/>
+        <path d="M20 8l6.5 11h-3.6L27 26.5h-4.4L20 32l-2.6-5.5H13L17.1 19h-3.6L20 8z" fill="#2d8a6b"/>
+        <rect x="18.7" y="27" width="2.6" height="6" rx="1.1" fill="#c9a227"/>
+      </svg>
+      <span class="brand-text">
+        <span class="brand-name">Clearpine</span>
+        <span class="brand-tag">Technologies</span>
+      </span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu">☰</button>
+    <nav class="site-nav" id="site-nav" aria-label="Primary">
+      <ul>
+        <li class="has-dropdown">
+          <a href="/services">Services</a>
+          <ul class="submenu">
+            <li><a href="/services">All services</a></li>
+            <li><a href="/managed-it-services">Managed IT services</a></li>
+            <li><a href="/business-it-support">Business IT support</a></li>
+            <li><a href="/blog/how-to-choose-managed-it-provider-bc">How to choose a provider</a></li>
+          </ul>
+        </li>
+        <li><a href="/industries">Industries</a></li>
+        <li><a href="/projects">Case studies</a></li>
+        <li><a href="/capabilities">Capabilities</a></li>
+        <li><a href="/about">About</a></li>
+        <li class="nav-phone"><a href="tel:+12362583060">(236) 258-3060</a></li>
+        <li><a class="btn btn-primary" href="/contact">Contact us</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-header">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="/">Home</a></li>
+          <li><a href="/blog/">Insights</a></li>
+          <li>Securing insurer billing portals in a BC chiropractic clinic</li>
+        </ol>
+      </nav>
+      <h1>Securing insurer billing portals in a BC chiropractic clinic</h1>
+      <p class="post-meta">Chiropractic and massage clinics &middot; <time datetime="2026-12-21">21 December 2026</time></p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <article class="post-content">
+
+<p>Most chiropractic and massage therapy clinics in BC spend part of every week inside insurer billing portals: submitting claims, checking what was paid, chasing the ones that were not, and updating the bank details the insurer deposits to. Those portals hold a lot of sensitive information, and they are often the least-managed system in the building. Nobody owns them, the logins were set up years ago by whoever was at the front desk, and staff come and go without anyone asking who still has access. This guide is about closing that gap. It covers the practical steps a clinic can take without buying anything new, and it is general information rather than legal advice. For the privacy obligations that apply to your clinic, check current guidance from your regulatory college and the BC Office of the Information and Privacy Commissioner. <!-- TODO owner: confirm the College of Chiropractors of BC and the College of Massage Therapists of BC guidance on records and third-party billing to link from this guide. --></p>
+
+<h2>What a billing portal actually holds</h2>
+<p>An insurer portal is more than a place to send invoices. Depending on the plan and the service, it can contain patient names and dates of birth, plan and member numbers, the services billed and the dates they were provided, diagnosis or treatment codes, claim histories, payment amounts, and the bank account the insurer deposits to. Some clinics also keep copies of explanation-of-benefits statements or attachments in the portal or downloaded to a computer.</p>
+<p>That combination is valuable to someone who wants to commit fraud. Patient details can be used for identity theft. Bank details and a convincing message from "the insurer" can divert real payments. A login that lets someone submit claims can also be used to submit fake ones.</p>
+
+<h2>Risk 1: one login shared by the whole front desk</h2>
+<p>The most common setup in small clinics is a single billing login that everyone uses. It is convenient until something goes wrong. When a claim is changed or a deposit goes to the wrong account, you cannot tell who did it. When the person who set up the portal leaves, nobody is sure whether the password has changed, and the people who know it may still have it written on a sticky note.</p>
+<p>Where the portal supports individual user accounts, create one for each person who submits claims or changes settings, and do not give anyone more than they need. Some insurers and portals offer only one account per clinic. If that is your situation, the shared credential needs stricter handling (see Step 3) and a plan for how to change it.</p>
+
+<h2>Risk 2: payment-detail changes and fake insurer emails</h2>
+<p>Clinics that bill insurers are a target for payment-redirection fraud. A message that looks like it came from an insurer or a billing service asks the clinic to update its banking details, or sends a link to a login page that looks almost right. If the change is made, the next deposit goes elsewhere, and the clinic may not notice for weeks.</p>
+<p>The defence is a rule that is easy to follow under pressure: <strong>a request to change payment details is never acted on from the message alone.</strong> Phone the insurer or billing service on a number from your own records or from the portal's official help page, not a number in the email. Make any change only through the portal's own process. Bookmark the official portal address and use the bookmark, rather than following links in emails. Staff who handle billing should know that this kind of message is common and should feel free to ask the owner before acting.</p>
+<p>The same caution applies to invoices. If a message asks you to pay a new billing company or a new account, verify it through a separate channel before you pay. Our <a href="/blog/clinic-email-security-bc">clinic email security guide</a> covers the mailbox side of these attacks, because a compromised inbox is often how the fake request arrives.</p>
+
+<h2>Risk 3: contractors and room-renting practitioners</h2>
+<p>Chiropractic clinics often share their space with massage therapists, RMTs and other practitioners who rent rooms. That arrangement raises a question that many clinics have not answered: who holds each billing account, and who can see the claims? If a practitioner submits claims through the clinic's login, the clinic is effectively vouching for work it may not supervise. If a practitioner uses a personal account, the clinic may have no way to remove access when the room agreement ends.</p>
+<p>Decide this in writing before you give anyone access. For each practitioner, record which billing accounts they can use, what they can see, and what happens to their access when they leave. Our guide to <a href="/blog/multidisciplinary-clinic-shared-it-bc">sharing IT with room-renting practitioners</a> covers the wider set-up. <!-- TODO owner: confirm how room-renting practitioners are counted for the per-user price and whether Clearpine manages their billing-portal accounts. --></p>
+
+<h2>Risk 4: exports and downloads</h2>
+<p>Portals make it easy to download claim reports as spreadsheets or PDFs. Those files then travel. They are attached to emails, saved to desktops, copied to personal cloud storage, and left in Downloads folders on shared front-desk computers. Once a file is downloaded, the portal's protections no longer apply to it.</p>
+<p>Decide where claim reports may be saved, usually a clinic-controlled, backed-up folder with access limited to billing staff. Delete old downloads on a regular schedule. Do not send claim reports to personal email. If an insurer or accountant needs a file, send it through a method your clinic has agreed on, and remove the copy from the mailbox once it has been received.</p>
+
+<h2>Step 1: list every portal and who controls it</h2>
+<p>You cannot secure what you have not written down. Make a short register with one line per portal:</p>
+<ul>
+  <li>The insurer or billing service, and the official web address you use for it.</li>
+  <li>Who holds the account, and whether the logins are individual or shared.</li>
+  <li>Whether multi-factor authentication (MFA) is turned on, and what method it uses.</li>
+  <li>Who can submit claims, who can change settings, and who can change the bank details.</li>
+  <li>Who receives the account's notification emails, and whether that mailbox is one a current staff member can read.</li>
+  <li>The date the password was last changed, and the date access was last reviewed.</li>
+</ul>
+<p>Keep the register somewhere secure, not in a shared document that everyone can open. Review it every quarter, and whenever someone joins or leaves the clinic.</p>
+
+<h2>Step 2: give each person only the access they need</h2>
+<p>Use the portal's own roles where they exist, and set them deliberately rather than leaving the default in place:</p>
+<ul>
+  <li><strong>Front-desk staff</strong> usually need to check eligibility and submit claims, not change the bank details.</li>
+  <li><strong>Billing staff or the owner</strong> are the people who should be able to change payment details, and only through the verified process in the section above.</li>
+  <li><strong>Practitioners</strong> should see only the claims for their own treatments where the portal allows it, and should not hold administrator rights.</li>
+</ul>
+<p>Keep the number of administrator accounts small, ideally two, so the clinic is not locked out when one person is away. Write down who has which level.</p>
+
+<h2>Step 3: protect every account with MFA and a password manager</h2>
+<p>Turn on multi-factor authentication for every portal account that offers it, and make it mandatory in your clinic's own practice. An authenticator app is generally a better choice than text-message codes. Where a portal offers only a single shared login with no MFA, treat that as a priority item to raise with the insurer or billing service, and store the credential in a business password manager with access limited to the people who need it. Change the password whenever someone who knew it leaves.</p>
+<p>Do not let browsers save portal passwords on shared computers, and do not write them on paper near the desk. A password manager with individual vaults and shared folders limited to specific people is a practical middle ground while the portal itself limits you. <!-- TODO owner: confirm which billing and insurer portals support individual accounts and MFA, so the guidance can name specifics without inventing them. --></p>
+
+<h2>Step 4: check payment details every month</h2>
+<p>Each month, reconcile what the insurers paid against the claims you submitted. Note any deposit that is missing, late or unexpectedly different. Check that the bank account the portal shows is the account you expect, and record who checked it and when. A monthly reconciliation is the earliest point at which a redirected payment can be caught. Without it, a diverted deposit can go unnoticed until a practitioner asks where their money is.</p>
+<p>If a payment is missing, contact the insurer or billing service through the verified number, not through a message that arrived about it. Keep a record of the call, including the reference numbers and the name of the person you spoke to.</p>
+
+<h2>Step 5: handle departures and room agreements promptly</h2>
+<p>Access problems usually show up when someone leaves. The day a front-desk employee, billing clerk or room-renting practitioner stops working in the clinic, do four things: disable their portal access, change any shared credential they knew, remove them from notification emails, and confirm they have not set up their own exports or forwarding rules. A quarterly check of active portal users against the current staff and room-agreement list catches the accounts that were never switched off.</p>
+
+<h2>Step 6: keep your own copies of what you need</h2>
+<p>The insurer's systems are not a substitute for your records. Decide which claim reports, statements and payment summaries your clinic must be able to produce later, such as for an audit, a dispute or a practitioner's own records, and keep a copy in a backed-up, clinic-controlled location. Test that you can open and find a file from several months ago. Our <a href="/blog/clinic-cyber-incident-response-bc">clinic cyber incident response guide</a> covers what to do if a portal account is compromised, including how to tell the insurer and which records to preserve.</p>
+
+<h2>Step 7: keep the billing computers separate from guest Wi-Fi</h2>
+<p>The computer used to log in to billing portals should be a clinic-owned device with current updates, endpoint protection, encryption and an individual user login. It should not be shared with patients or used for general browsing. Put patient and guest Wi-Fi on its own network that cannot reach clinic devices, and do not let the billing computer sit on that network. A compromised computer can capture session cookies and passwords whatever the strength of the portal's own security.</p>
+
+<h2>Questions to ask before you connect a new billing service</h2>
+<ul>
+  <li>Does the portal support individual user accounts, and what roles can we assign?</li>
+  <li>Can we require MFA for every user?</li>
+  <li>Who can change our bank details, and how are changes verified?</li>
+  <li>Is there an audit log of sign-ins, submissions and changes, and how long is it kept?</li>
+  <li>How do we report a suspected compromise, and how quickly is it acted on?</li>
+  <li>What happens to our claim history if we leave the service?</li>
+</ul>
+<p>Keep the answers on file. They are part of showing that your clinic made reasonable security arrangements for the personal information it holds.</p>
+
+<h2>A monthly billing security checklist</h2>
+<ul>
+  <li>Portal register is up to date, including every account and its owner.</li>
+  <li>Every user is an individual where the portal allows it, with MFA turned on.</li>
+  <li>Administrator accounts are limited to two, and their use is known.</li>
+  <li>No bank-detail change was made from an email alone; any change was verified by phone.</li>
+  <li>Last month's deposits reconciled against claims, and anything missing followed up.</li>
+  <li>Departed staff and practitioners removed from every portal and notification address.</li>
+  <li>Downloaded claim reports cleared from shared computers and personal storage.</li>
+  <li>Claim records are backed up in a clinic-controlled location, and a restore was tested.</li>
+</ul>
+
+<h2>Frequently asked questions</h2>
+<h3>Can our front desk share one insurer portal login?</h3>
+<p>It is best avoided. A shared login hides who submitted, changed or viewed a claim, and it keeps working after the person who knew the password has left. Use individual accounts wherever the portal offers them, and keep any unavoidable shared credential in a business password manager so it can be changed quickly.</p>
+<h3>What should we do when an insurer email asks us to change our bank details?</h3>
+<p>Do not act on the email alone. Confirm the change by phoning the insurer on a number from your own records or the portal's official help page, not a number in the message, and make the change only through the portal's own process. Staff should treat any request to change payment details as suspicious until it has been verified.</p>
+<h3>How do we handle portal access for RMTs who rent rooms?</h3>
+<p>Decide first who holds each billing account, then give each practitioner only the access their role needs. Remove their access the day their room agreement ends. Who owns the records and the billing relationship is a question for your agreements and advisors; we handle the technical side.</p>
+<h3>What does managed IT support cost for a chiropractic clinic?</h3>
+<p>Our managed IT support is $95 per user per month, with a minimum of five users and a one-year agreement, delivered remotely during business hours. Microsoft 365 licences, after-hours support and on-site visits are billed separately; on-site visits are free if a problem cannot be fixed remotely. Custom billing is available for fewer than five users. Our <a href="/blog/allied-health-clinic-it-support-cost-bc">allied health IT cost guide</a> has example budgets for chiropractic and physio clinics.</p>
+
+<p>Clearpine Technologies is an Abbotsford-based managed IT provider serving clinics and law firms across the Lower Mainland and Fraser Valley. See our <a href="/industries/chiropractic">IT support for chiropractic and massage clinics</a>, our <a href="/industries/allied-health">allied health IT support</a> page, or our checklist for <a href="/blog/new-clinic-it-setup-checklist-bc">setting up IT for a new clinic in BC</a>. For the wider picture, read about <a href="/blog/clinic-email-security-bc">clinic email security</a> and <a href="/blog/five-clinic-security-gaps">five common clinic security gaps</a>.</p>
+
+      </article>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="cta">
+        <h2>Want your clinic's billing set-up checked?</h2>
+        <p>Book a free IT assessment and we'll review billing portal accounts, MFA, devices, exports and backups with you.</p>
+        <div class="cta-actions">
+          <a class="btn btn-light" href="/free-it-assessment">Book a free IT assessment</a>
+          <a class="btn btn-light" href="tel:+12362583060">Call (236) 258-3060</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4>Clearpine Technologies</h4>
+        <p>Managed IT, cybersecurity and infrastructure deployment for Canadian clinics and public sector. Abbotsford, British Columbia.</p>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="/services#managed-it">Managed IT support</a></li>
+          <li><a href="/managed-it-services">Managed IT services</a></li>
+          <li><a href="/business-it-support">Business IT support</a></li>
+          <li><a href="/free-it-assessment">Free IT assessment</a></li>
+          <li><a href="/services#cybersecurity">Cybersecurity</a></li>
+          <li><a href="/services#deployment">Hardware deployment</a></li>
+          <li><a href="/services#project-management">Project management</a></li>
+          <li><a href="/services#additional">Additional services</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="/industries">Industries</a></li>
+          <li><a href="/projects">Case studies</a></li>
+          <li><a href="/capabilities">Capabilities statement</a></li>
+          <li><a href="/about">About us</a></li>
+          <li><a href="/blog/">Insights</a></li>
+          <li><a href="/contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+12362583060">(236) 258-3060</a></li>
+          <li><a href="mailto:info@clearpinetech.ca">info@clearpinetech.ca</a></li>
+          <li>Abbotsford, BC, Canada &middot; <a href="https://maps.app.goo.gl/QUKnd2QTRrVnYjWF9" rel="noopener">Google Maps</a></li>
+          <li><a href="https://g.page/r/CSSKcdn393goEBM/review" rel="noopener">Leave us a Google review</a></li>
+          <li>Serving the Fraser Valley,<br>Lower Mainland &amp; Canada-wide</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span data-year>2026</span> Clearpine Technologies Inc. All rights reserved.</span>
+      <span>Corporation number 1818348-1 &middot; BC registration A0143401</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

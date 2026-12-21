@@ -68,3 +68,24 @@ Owner confirmed: data is stored in Canada; the response targets and the 5-busine
 ## 2026-12-15 (owner keyword requests)
 
 Added five owner-requested keyword groups to `seo/keyword-map.md` (section 4): Business IT support (done on `/business-it-support`), new clinic setup, new office setup, best MSP in Vancouver / Surrey / New Westminster (city pages, under the existing owner decision), and office network design (`services.html#network-support`). Two checklist posts were proposed for clinic and office setup; not written yet.
+
+## 2026-12-21 (daily re-check)
+
+**Phrases checked (standard web search):** best MSP Lower Mainland; business IT support Vancouver / Lower Mainland; small business IT support Surrey / Burnaby BC; managed IT services Langley / Surrey 2026; top managed IT company Fraser Valley / Abbotsford / Chilliwack.
+
+**Findings**
+- Directories still own the "best" and "top" results. Clutch's Vancouver, Surrey, Langley and Abbotsford MSP lists are the first hits (Clutch rankings last updated July 2026). Clearpine did not appear in the results checked.
+- Superion has the most prominent Clutch listing for Abbotsford and Surrey (5/5, four reviews). This is a directory rating, not an independent ranking.
+- New names seen on the search results (not yet in the keyword map): Transparent Solutions (Surrey, says it offers flat-rate pricing), Happier IT (Surrey office, "25+ years"), Core IT (Burnaby, Clutch), Microserve (Burnaby office, multi-city), Snazcom IT (Surrey / Burnaby / Richmond / Coquitlam), Resolute Technology Solutions (Vancouver), SuperCloud (Metro Vancouver), CompuBC (BBB listing, Delta), Tavanca Networks, Genieall, EC Managed IT (Langley / Surrey, Clutch), Tethered Computer Services and Eclipse IT (Langley), Modality Technology Partners (Abbotsford), WildFrog Systems (Fraser Valley, since 2012), Infedo Network Solutions (Chilliwack, Clutch), MicroAge Chilliwack (Threebestrated).
+- Self-described claims seen today, unverified: GAM Tech "5-minute response guarantee" (20 to 200 users); ImprovingIT called "premier local" MSP in Chilliwack (directory wording); Smartt "no long-term contracts" (Langley page).
+- A Craigslist ad from "BayTech" advertises flat-rate on-demand IT at $88/hour. It is an unverified classified ad and is not added to the price table.
+- Gennix IT (Langley) describes itself as serving Lower Mainland SMBs with 15+ years in managed IT (2026 listing).
+
+**Changes in this run**
+- `seo/keyword-map.md`: competitor table extended with the new names above; "last updated" date moved to 2026-12-21.
+- `seo/competitor-log.md`: this entry.
+- No site pages, prices or response-time claims were changed. Nothing on the site needs a new claim from these results.
+
+**Owner decisions still open (unchanged from 2026-12-15):** whether Clearpine is listed on Clutch, Google Business Profile and DesignRush; named reference clients; the best-MSP city-page decision; a fresh Search Console export (the table in the keyword map is still from 2026-10-13).
+
+**Limits:** sampled search results only, with no rank position data. Competitor claims are self-reported or from directories and are unverified.

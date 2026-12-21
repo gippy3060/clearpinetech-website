@@ -1,7 +1,7 @@
 # Competitive keyword map: Lower Mainland business IT
 
 Owned by the **Daily SEO, competitive keywords** routine. That routine re-checks
-competitors and updates this file. Last updated: 2026-12-15 (target phrase check added; see `seo/competitor-log.md`).
+competitors and updates this file. Last updated: 2026-12-21 (daily phrase re-check; see `seo/competitor-log.md`).
 
 ## Who we're competing with (Oct 2026 snapshot)
 
@@ -19,6 +19,12 @@ competitors and updates this file. Last updated: 2026-12-15 (target phrase check
 | Glimpse Networks | Vancouver | Outsourced IT department **or** co-managed, M365 backup |
 | Resolved IT, Superion, IX Solutions | Surrey | Managed IT, Microsoft 365, cybersecurity |
 | Raxxos | Cloverdale | Langley/Surrey managed IT |
+| Transparent Solutions | Surrey | Managed IT for local businesses, flat-rate pricing (self-described) |
+| Happier IT | Surrey | "25+ years" managed IT, King George Blvd office |
+| Core IT | Burnaby | Managed services and cybersecurity, est. 2002 (Clutch) |
+| Microserve | Burnaby office | Serves Vancouver, Burnaby, Surrey, Coquitlam, New West, Richmond |
+| Snazcom IT | Surrey / Burnaby | Serves Surrey, Burnaby, Richmond, Coquitlam |
+| Infedo Network Solutions, WildFrog Systems, MicroAge Chilliwack | Chilliwack / Fraser Valley | Unlimited-support and Fraser Valley MSP wording (directory and self-described) |
 
 **Patterns worth copying, done honestly:**
 1. One landing page per **service × city** pair, but only where the content is really different.

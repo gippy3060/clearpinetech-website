@@ -788,3 +788,18 @@ Separate from the business/MSP SEO work. Scope: `/home-support/` URLs only.
 2. Once the Shaw page lands, link it from the router hub's ISP list if not already there.
 3. Blog idea: "Why does my printer go offline overnight?" once the 12-13 branch lands (avoid repeating the general offline checklist in the existing printer post).
 4. Add a Ring / Arlo / Google Nest cross-link on the TP-Link and Eero router pages if those pages gain a cameras section.
+
+## 2026-12-21
+- Added home-user blog post `/blog/why-is-my-computer-suddenly-slow` ("Why Is My Computer Suddenly Slow? Simple Checks", about 1,300 words, BlogPosting + Breadcrumb JSON-LD). Six checks in order: full restart, pending updates, drive nearly full (about 80 percent), start-up programs, the program using the most power (Task Manager / Activity Monitor), and the browser (tabs, extensions). It also covers warning signs (pop-ups and "speed-up" callers as scams), when an upgrade (SSD, memory) is worth asking about, and what a remote session can and cannot do. Covers the services list item "slow computers".
+- Brand notice: the post names Microsoft Windows and Apple Mac, so the disclaimer sits at top and bottom. It carries the never-call-first statement, the $100 CAD note, the US price and phone notes, and the hours.
+- Linked from the blog index (new card at the top of the list and JSON-LD), from `/home-support/computer-help/` (one line under the brand links), and in `sitemap.xml`. Bumped the computer-help sitemap lastmod to 2026-12-21.
+- `scripts/seo_audit.py`: 0 errors (115 warnings, all pre-existing lastmod or title notes on other pages).
+- Target keywords (CA + US): computer suddenly slow, why is my computer so slow, computer running slow fix, slow laptop help, slow computer help for seniors, remote computer help slow.
+- Not recreated this run: data recovery page (on open PR branch `seo/home-2026-12-20`), Shaw ISP page (`seo/home-2026-12-12`), printer-overnight post (`seo/home-2026-12-13`). Those pages stay out of `main` until their PRs land, so this post does not link to them.
+- Owner TODOs: none new. The post names no remote tool, so the open site-wide TODOs (remote tool names, payment methods, follow-up sessions) do not apply here.
+
+### Next steps
+1. Owner to merge the open home-support PRs, oldest first, keeping all log entries and sitemap URLs.
+2. Once the data-recovery page is on `main`, write "What to do if you accidentally emptied the Recycle Bin" and link it to that page (avoid repeating its checklist).
+3. Once the Shaw page lands, link it from the router hub's ISP list if not already there.
+4. Housekeeping: clear the stale lastmod warnings on the computer-help brand pages when they next change.

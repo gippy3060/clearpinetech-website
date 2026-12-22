@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Securing Virtual Care and Video Visits in a BC Clinic</title>
+<meta name="description" content="How BC clinics can secure video visits: approved platforms, private sessions, patient identity checks, recordings, home offices and an outage plan.">
+<link rel="canonical" href="https://clearpinetech.ca/blog/virtual-care-video-security-bc-clinics">
+
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="theme-color" content="#123b2f">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Clearpine Technologies">
+<meta property="og:locale" content="en_CA">
+<meta property="og:url" content="https://clearpinetech.ca/blog/virtual-care-video-security-bc-clinics">
+<meta property="og:title" content="Securing Virtual Care and Video Visits in a BC Clinic">
+<meta property="og:description" content="How BC clinics can secure video visits: approved platforms, private sessions, patient identity checks, recordings, home offices and an outage plan.">
+<meta property="og:image" content="https://clearpinetech.ca/img/og-clearpine.png">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/css/styles.css" as="style">
+<link rel="stylesheet" href="/css/styles.css">
+<script defer src="/js/main.js"></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://clearpinetech.ca/" },
+        { "@type": "ListItem", "position": 2, "name": "Insights", "item": "https://clearpinetech.ca/blog/" },
+        { "@type": "ListItem", "position": 3, "name": "Securing virtual care and video visits in a BC clinic", "item": "https://clearpinetech.ca/blog/virtual-care-video-security-bc-clinics" }
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://clearpinetech.ca/blog/virtual-care-video-security-bc-clinics#article",
+      "headline": "Securing virtual care and video visits in a BC clinic",
+      "description": "How BC clinics can secure video visits: approved platforms, private sessions, patient identity checks, recordings, home offices and an outage plan.",
+      "url": "https://clearpinetech.ca/blog/virtual-care-video-security-bc-clinics",
+      "mainEntityOfPage": { "@type": "WebPage", "@id": "https://clearpinetech.ca/blog/virtual-care-video-security-bc-clinics" },
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "inLanguage": "en-CA",
+      "image": "https://clearpinetech.ca/img/og-clearpine.png",
+      "author": { "@id": "https://clearpinetech.ca/#organization" },
+      "publisher": { "@id": "https://clearpinetech.ca/#organization" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntityOfPage": { "@id": "https://clearpinetech.ca/blog/virtual-care-video-security-bc-clinics#article" },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is a free consumer video app good enough for patient visits?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not for clinical sessions. Consumer apps are built for personal calls, so they may not give you the settings, account controls, data location or contract terms a clinic needs. Use a platform your regulatory college accepts for virtual care, set up with a business account, and check the terms before patients are asked to join."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should we record virtual visits?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only if you have decided to, documented why, and told the patient. Recordings are personal health information, so they need the same access controls, retention rules and backups as your other records. For most clinics the simpler approach is to keep clinical notes in the clinic record and turn recording off by default."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do we make sure we are speaking to the right patient?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Confirm identity before you discuss anything personal: ask for the date of birth and one more detail, and check it against the record. Send the session link only to the contact details on file, and use a unique link for each appointment rather than a permanent room that anyone with the address can join."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does managed IT support cost for a clinic that offers virtual care?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Our managed IT support is $95 per user per month, with a minimum of five users and a one-year agreement. It is delivered remotely during business hours. Microsoft 365 licences, after-hours support and on-site visits are billed separately, although on-site visits are free if the problem cannot be fixed remotely. Custom billing is available for fewer than five users."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/">
+      <svg class="brand-mark" viewBox="0 0 40 40" role="img" aria-label="Clearpine Technologies logo" xmlns="http://www.w3.org/2000/svg">
+        <rect width="40" height="40" rx="9" fill="#123b2f"/>
+        <path d="M20 8l6.5 11h-3.6L27 26.5h-4.4L20 32l-2.6-5.5H13L17.1 19h-3.6L20 8z" fill="#2d8a6b"/>
+        <rect x="18.7" y="27" width="2.6" height="6" rx="1.1" fill="#c9a227"/>
+      </svg>
+      <span class="brand-text">
+        <span class="brand-name">Clearpine</span>
+        <span class="brand-tag">Technologies</span>
+      </span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu">☰</button>
+    <nav class="site-nav" id="site-nav" aria-label="Primary">
+      <ul>
+        <li class="has-dropdown">
+          <a href="/services">Services</a>
+          <ul class="submenu">
+            <li><a href="/services">All services</a></li>
+            <li><a href="/managed-it-services">Managed IT services</a></li>
+            <li><a href="/business-it-support">Business IT support</a></li>
+            <li><a href="/blog/how-to-choose-managed-it-provider-bc">How to choose a provider</a></li>
+          </ul>
+        </li>
+        <li><a href="/industries">Industries</a></li>
+        <li><a href="/projects">Case studies</a></li>
+        <li><a href="/capabilities">Capabilities</a></li>
+        <li><a href="/about">About</a></li>
+        <li class="nav-phone"><a href="tel:+12362583060">(236) 258-3060</a></li>
+        <li><a class="btn btn-primary" href="/contact">Contact us</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-header">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="/">Home</a></li>
+          <li><a href="/blog/">Insights</a></li>
+          <li>Securing virtual care and video visits in a BC clinic</li>
+        </ol>
+      </nav>
+      <h1>Securing virtual care and video visits in a BC clinic</h1>
+      <p class="post-meta">Healthcare clinics &middot; <time datetime="2026-12-22">22 December 2026</time></p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <article class="post-content">
+
+<p>Video visits are now a normal part of how many BC practices work. Physiotherapists check in on exercise programs, psychologists and counsellors hold sessions from a home office, family physicians review results with patients who cannot get to the clinic, and chiropractors and naturopaths use video for follow-ups. The clinical side of virtual care is governed by your regulatory college, and this guide does not try to replace that guidance. <!-- TODO owner: confirm the college guidance on virtual care and video platforms for each profession you serve, so this guide can link to it. --> What it covers is the technology around the visit: which platform you use, how a session is kept private, what happens to any recording or chat, how you confirm who you are speaking to, and what you do when the connection fails. Most of those decisions are made once and then forgotten, which is why they are worth making on purpose.</p>
+
+<h2>Why video visits need their own security review</h2>
+<p>A video session is personal health information in motion. It includes the patient's name, what they say about their health, and often what they show on screen, such as a rash, a gait or a set of exercises. Unlike a clinic record, the session does not sit in one place with an audit trail. It can pass through a vendor's servers, a browser, a home network and a laptop that is also used for email. Each of those is a place where the information can be exposed, copied or stored without anyone deciding that it should be.</p>
+<p>The risks are usually ordinary ones. A patient is connected to a waiting room that anyone can join. A session link is emailed to an old address. A practitioner records a session to a personal phone so they can review it later. A call happens in a shared kitchen with a family member listening in. A video drops in the middle of a sensitive conversation and the practitioner has no way to reach the patient. None of these is exotic, and each has a plain control.</p>
+
+<h2>Step 1: use a platform built for clinical care, with a business account</h2>
+<p>Start with the platform itself. A consumer video app may be convenient for a personal call, but it is designed for friends and family. For clinical sessions, look for a platform that your regulatory college accepts for virtual care, that is provided under a business account, and that lets you control who can join, what is recorded and where data is kept. If your electronic medical record or practice software includes a virtual care module, check whether it meets the same requirements before you assume it does.</p>
+<p>Ask the vendor, in writing, a short set of questions:</p>
+<ul>
+  <li>Is the service covered by a written agreement that describes how patient information is protected and who is responsible for it?</li>
+  <li>Where is session data stored, including any recordings, chat messages and logs, and for how long?</li>
+  <li>Can the clinic set waiting-room rules, require a unique link per appointment and remove a participant?</li>
+  <li>Are recordings off by default, and can the clinic turn them off for every user?</li>
+  <li>How are accounts created, suspended and removed, and does the platform support multi-factor authentication for each practitioner?</li>
+  <li>What happens to session data if the clinic stops using the platform?</li>
+</ul>
+<p>Keep the answers on file. They are the evidence that your clinic chose the platform deliberately, which is what a privacy commissioner or a college will ask about first if a problem arises. The duties under BC's private-sector privacy law apply to the clinic even when a vendor hosts the service. Our <a href="/blog/pipeda-compliance-clinic-it">guide to privacy compliance for clinic IT</a> covers the general obligations.</p>
+
+<h2>Step 2: keep every session private</h2>
+<p>Most privacy problems in a video visit come down to who else can hear or see the session. Set a few defaults and make them routine:</p>
+<ul>
+  <li><strong>One link per appointment.</strong> A permanent meeting room that anyone with the address can join is convenient for the practice and unsafe for patients. Generate a new link for each visit, and let it expire after the session.</li>
+  <li><strong>A waiting room.</strong> The practitioner admits each patient after confirming who they are, rather than letting anyone who has the link walk straight in.</li>
+  <li><strong>Locked sessions once started.</strong> Where the platform allows it, lock the meeting after the expected participants have joined.</li>
+  <li><strong>A private room.</strong> Practitioners work from a closed door, and patients are asked to do the same. Ask patients to check who is nearby, and to use headphones if someone else is in the home.</li>
+  <li><strong>Screen-sharing on purpose.</strong> Share only the document or exercise you mean to share. Close email, patient lists and other charts before the session starts.</li>
+</ul>
+<p>Patients are not always told this, so include a short note in your booking confirmation: what to expect, how to join from a phone or computer, and what to do if they are not sure they are in the right session.</p>
+
+<h2>Step 3: confirm who you are speaking to</h2>
+<p>A video visit has no front desk to check a photo ID. Before you discuss anything personal, confirm the patient's identity. Ask for their date of birth and one detail that is not on the booking form, such as the address on file or the last visit date, and compare it with the record. If the patient is a minor or is attending on someone's behalf, confirm the right person is present and that they are allowed to be there.</p>
+<p>Send session links only to the contact details on the patient's record, and do not put clinical details in the email or text itself. A message that gives the appointment time and says where to join, without repeating anything clinical, is enough. If a patient asks for the link to be sent somewhere new, verify the change before you act on it, in the same way you would verify a change to a bank detail.</p>
+
+<h2>Step 4: decide about recording before the first session</h2>
+<p>Recording is the decision most clinics make by accident. A practitioner starts a recording to review later, or the platform saves a session by default, and now there is a file containing a patient's health information on someone's laptop or in a cloud folder that nobody has looked at since. If you decide to record a session, you need a reason you can explain, the patient's knowledge and agreement, and the same access controls, retention rules and backups you apply to clinical notes.</p>
+<p>For most clinics the simpler approach is to turn recording off for every user and keep the clinical record in the clinic's own system. Write the session note in the record while the details are fresh. Check the platform's settings for chat logs and transcripts too, because those can hold as much personal information as a video. Our guide to <a href="/blog/emr-backup-best-practices-bc-clinics">EMR backup best practices for BC clinics</a> explains how to keep the clinical record itself safe.</p>
+
+<h2>Step 5: set up each practitioner's computer and home office</h2>
+<p>Many virtual sessions happen on a practitioner's own laptop or in a home office. That is acceptable when the set-up is right, and risky when it is not. For each device that is used for patient sessions:</p>
+<ul>
+  <li>Use a clinic-owned device, or a personal device that the clinic has approved and that is managed for updates, endpoint protection and disk encryption.</li>
+  <li>Give each practitioner an individual login, and turn on multi-factor authentication for the platform and the clinical record.</li>
+  <li>Lock the screen when stepping away, even briefly, and keep the device out of view of visitors and family members.</li>
+  <li>Connect to a home network that is protected and up to date. Put guest devices, smart speakers and gaming consoles on a separate network where you can.</li>
+  <li>Do not save session files, screenshots or notes to personal cloud storage or to a desktop folder.</li>
+</ul>
+<p>Practitioners who work from home have more to think about than the video platform. Our guide to <a href="/blog/counsellor-home-office-security-bc">home office security for counsellors</a> covers the same ground in more detail, and the principles apply to other practitioners who see patients from home.</p>
+
+<h2>Step 6: keep the notes, messages and follow-ups in one place</h2>
+<p>Virtual care creates a lot of small pieces of information: session notes typed during the call, a photo of a rash sent after it, an exercise sheet emailed afterwards, a text message asking to move the appointment. Those pieces tend to end up in personal inboxes, phones and chat apps, where they are hard to find and harder to protect. Decide where each type of information belongs, usually the clinic record for clinical notes and a secure, clinic-controlled channel for files, and tell practitioners which channel to use.</p>
+<p>Avoid sending clinical information by standard text message or personal email unless your clinic has agreed on a secure method for it. Our <a href="/blog/clinic-email-security-bc">clinic email security guide</a> covers the mailbox side, including how to spot the phishing messages that often target clinic staff after an appointment is booked.</p>
+
+<h2>Step 7: plan for the call that drops</h2>
+<p>A connection failure during a sensitive conversation is a patient-care problem as well as a technical one. Decide in advance what the practitioner does. A simple plan works well:</p>
+<ul>
+  <li>Give every patient a phone number to call if the video fails, and agree on the next step before the session starts.</li>
+  <li>Set a rule for how long to wait before calling, so the practitioner does not spend ten minutes stuck on a frozen screen.</li>
+  <li>Keep a written log of the session, including whether it was completed, interrupted or moved to the phone.</li>
+  <li>Know who to call at your IT provider if the platform itself is down, and what the fallback is if it stays down through the day.</li>
+</ul>
+<p>Test this plan once a quarter, the same way you would test a restore. Our guide to <a href="/blog/clinic-cyber-incident-response-bc">responding to a cyber incident in a clinic</a> covers what to do if a platform account is compromised during or after a session.</p>
+
+<h2>Questions to ask your IT provider about virtual care</h2>
+<ul>
+  <li>Can you set up the platform with business accounts, and enforce multi-factor authentication for every practitioner?</li>
+  <li>How do you keep practitioner devices updated and encrypted, including the ones used from home?</li>
+  <li>How will you help us change session settings, such as recording and waiting-room rules, for all users at once?</li>
+  <li>What is your process when a practitioner leaves, and how quickly is their access removed from the platform and the clinical record?</li>
+  <li>What is the plan if the platform or our internet connection is down during clinic hours?</li>
+</ul>
+
+<h2>A quarterly virtual care checklist</h2>
+<ul>
+  <li>Platform is on a business account, and the written agreement and data-location answers are on file.</li>
+  <li>Recording is off by default, and every recording that exists has a documented reason and an owner.</li>
+  <li>Waiting rooms are on, links are per appointment, and no permanent room is in use.</li>
+  <li>Every practitioner has an individual account with multi-factor authentication turned on.</li>
+  <li>Devices used for sessions are clinic-managed or approved, encrypted and up to date.</li>
+  <li>Session files, chat logs and screenshots are not stored on personal devices or accounts.</li>
+  <li>Departed practitioners have lost platform and record access on their last day.</li>
+  <li>The connection-failure plan has been read by every practitioner and tested once.</li>
+</ul>
+
+<h2>What this does not cover</h2>
+<p>This guide covers the technology around virtual care, not the clinical standards for providing it. Your regulatory college sets those, along with rules about consent, licensing across jurisdictions, and what must be recorded in a patient's file. Check the current guidance from your college and the BC Office of the Information and Privacy Commissioner before you finalise any policy. <!-- TODO owner: confirm which college guidance links to add for each profession, and whether Clearpine can help clinics write a short virtual care policy with the clinic's own advisors. --></p>
+
+<h2>Frequently asked questions</h2>
+<h3>Is a free consumer video app good enough for patient visits?</h3>
+<p>Not for clinical sessions. Consumer apps are built for personal calls, so they may not give you the settings, account controls, data location or contract terms a clinic needs. Use a platform your regulatory college accepts for virtual care, set up with a business account, and check the terms before patients are asked to join.</p>
+<h3>Should we record virtual visits?</h3>
+<p>Only if you have decided to, documented why, and told the patient. Recordings are personal health information, so they need the same access controls, retention rules and backups as your other records. For most clinics the simpler approach is to keep clinical notes in the clinic record and turn recording off by default.</p>
+<h3>How do we make sure we are speaking to the right patient?</h3>
+<p>Confirm identity before you discuss anything personal: ask for the date of birth and one more detail, and check it against the record. Send the session link only to the contact details on file, and use a unique link for each appointment rather than a permanent room that anyone with the address can join.</p>
+<h3>What does managed IT support cost for a clinic that offers virtual care?</h3>
+<p>Our managed IT support is $95 per user per month, with a minimum of five users and a one-year agreement, delivered remotely during business hours. Microsoft 365 licences, after-hours support and on-site visits are billed separately; on-site visits are free if a problem cannot be fixed remotely. Custom billing is available for fewer than five users. Our <a href="/blog/medical-clinic-it-support-cost-bc">medical clinic IT support cost guide</a> has more detail on how the costs are built up.</p>
+
+<p>Clearpine Technologies is an Abbotsford-based managed IT provider serving clinics across the Lower Mainland and Fraser Valley. See our <a href="/industries/medical-clinics">IT support for medical clinics</a> page, our <a href="/industries/allied-health">allied health IT support</a> page, or our <a href="/industries/counselling">counselling practice IT</a> page. If you are setting up a new practice, our <a href="/blog/new-clinic-it-setup-checklist-bc">new clinic IT setup checklist</a> covers virtual care alongside the rest of the set-up.</p>
+
+      </article>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="cta">
+        <h2>Want your virtual care set-up checked?</h2>
+        <p>Book a free IT assessment and we'll review your video platform settings, practitioner devices, home office set-up and backups with you.</p>
+        <div class="cta-actions">
+          <a class="btn btn-light" href="/free-it-assessment">Book a free IT assessment</a>
+          <a class="btn btn-light" href="tel:+12362583060">Call (236) 258-3060</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4>Clearpine Technologies</h4>
+        <p>Managed IT, cybersecurity and infrastructure deployment for Canadian clinics and public sector. Abbotsford, British Columbia.</p>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="/services#managed-it">Managed IT support</a></li>
+          <li><a href="/managed-it-services">Managed IT services</a></li>
+          <li><a href="/business-it-support">Business IT support</a></li>
+          <li><a href="/free-it-assessment">Free IT assessment</a></li>
+          <li><a href="/services#cybersecurity">Cybersecurity</a></li>
+          <li><a href="/services#deployment">Hardware deployment</a></li>
+          <li><a href="/services#project-management">Project management</a></li>
+          <li><a href="/services#additional">Additional services</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="/industries">Industries</a></li>
+          <li><a href="/projects">Case studies</a></li>
+          <li><a href="/capabilities">Capabilities statement</a></li>
+          <li><a href="/about">About us</a></li>
+          <li><a href="/blog/">Insights</a></li>
+          <li><a href="/contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+12362583060">(236) 258-3060</a></li>
+          <li><a href="mailto:info@clearpinetech.ca">info@clearpinetech.ca</a></li>
+          <li>Abbotsford, BC, Canada &middot; <a href="https://maps.app.goo.gl/QUKnd2QTRrVnYjWF9" rel="noopener">Google Maps</a></li>
+          <li><a href="https://g.page/r/CSSKcdn393goEBM/review" rel="noopener">Leave us a Google review</a></li>
+          <li>Serving the Fraser Valley,<br>Lower Mainland &amp; Canada-wide</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span data-year>2026</span> Clearpine Technologies Inc. All rights reserved.</span>
+      <span>Corporation number 1818348-1 &middot; BC registration A0143401</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

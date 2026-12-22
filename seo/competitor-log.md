@@ -68,3 +68,24 @@ Owner confirmed: data is stored in Canada; the response targets and the 5-busine
 ## 2026-12-15 (owner keyword requests)
 
 Added five owner-requested keyword groups to `seo/keyword-map.md` (section 4): Business IT support (done on `/business-it-support`), new clinic setup, new office setup, best MSP in Vancouver / Surrey / New Westminster (city pages, under the existing owner decision), and office network design (`services.html#network-support`). Two checklist posts were proposed for clinic and office setup; not written yet.
+
+## 2026-12-22 (daily check)
+
+**Phrases checked (standard web search):** best MSP in Lower Mainland; business IT support Lower Mainland / Vancouver; small business IT support Vancouver BC; managed IT services Surrey / Burnaby / Langley.
+
+**Findings**
+- Clearpine did not appear in any of the four result sets. Directories (Clutch city lists, BBB, Yellow Pages) still answer the "best" and "top" queries.
+- Correction to the 2026-12-15 entry: `/managed-it-services` and `/business-it-support` now exist in the repo (both drafted, see the 2026-12-15 entries), so the "no pillar page" gap is closed. The page is not yet ranking for these phrases in the sampled results.
+- New names seen this run, not previously in the keyword map: Microserve (Burnaby office; covers Vancouver to Richmond and Coquitlam), SuperCloud (Metro Vancouver, incl. Langley and White Rock), Adaptive Technical (Burnaby, serves Langley and the Fraser Valley), Rent-A-Nerd (Burnaby office; claims Surrey MSP since 1997), PCTech (BBB A+; Vancouver to Tri-Cities and Fraser Valley), Cantatus (Surrey, since 1999), Happier IT (Surrey), Alpha Geek Computers (Langley, BBB A+), Purplo Consulting (Vancouver, small-business focus), ITBCPRO Solutions (Burnaby, small and mid-sized businesses and nonprofits).
+- Pricing data points (second-hand or self-published, unverified): ITBCPRO lists $100 to $149/hour. BayTech advertises $88/hour flat with no contract, from a Craigslist ad.
+- Smartt's Surrey managed-IT page is branded "Rent-A-Nerd" with a Burnaby address. That is a page-level inconsistency to avoid, not something to copy.
+- Self-reported claims seen again: GAM Tech's "Top 50 Best Managed IT Companies" (2021 to 2025) and its "5-minute response guarantee". Not verified.
+
+**Changes in this run**
+- `seo/competitor-log.md`: this entry.
+- `seo/keyword-map.md`: last-updated date, and a list of the new names under the competitor table.
+- No site pages, prices or response-time claims were changed.
+
+**Owner decisions needed:** none new. Open items from 2026-12-15 still apply: Clutch, Google Business Profile and DesignRush listings, and named reference clients.
+
+**Limits:** sampled standard search results only, with no rank position data.

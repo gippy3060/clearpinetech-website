@@ -1,7 +1,7 @@
 # Competitive keyword map: Lower Mainland business IT
 
 Owned by the **Daily SEO, competitive keywords** routine. That routine re-checks
-competitors and updates this file. Last updated: 2026-12-15 (target phrase check added; see `seo/competitor-log.md`).
+competitors and updates this file. Last updated: 2026-12-22 (daily check: new names added below; see `seo/competitor-log.md`).
 
 ## Who we're competing with (Oct 2026 snapshot)
 
@@ -19,6 +19,8 @@ competitors and updates this file. Last updated: 2026-12-15 (target phrase check
 | Glimpse Networks | Vancouver | Outsourced IT department **or** co-managed, M365 backup |
 | Resolved IT, Superion, IX Solutions | Surrey | Managed IT, Microsoft 365, cybersecurity |
 | Raxxos | Cloverdale | Langley/Surrey managed IT |
+
+**Added 2026-12-22 (seen in Lower Mainland results, not yet profiled):** Microserve (Burnaby), SuperCloud (Metro Vancouver), Adaptive Technical (Burnaby), Rent-A-Nerd (Burnaby / Surrey), PCTech (Vancouver to Fraser Valley), Cantatus (Surrey), Happier IT (Surrey), Alpha Geek Computers (Langley), Purplo Consulting (Vancouver), ITBCPRO Solutions (Burnaby, $100 to $149/hr listed).
 
 **Patterns worth copying, done honestly:**
 1. One landing page per **service × city** pair, but only where the content is really different.

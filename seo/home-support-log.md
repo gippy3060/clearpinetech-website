@@ -803,3 +803,18 @@ Separate from the business/MSP SEO work. Scope: `/home-support/` URLs only.
 2. Once the data-recovery page is on `main`, write "What to do if you accidentally emptied the Recycle Bin" and link it to that page (avoid repeating its checklist).
 3. Once the Shaw page lands, link it from the router hub's ISP list if not already there.
 4. Housekeeping: clear the stale lastmod warnings on the computer-help brand pages when they next change.
+
+## 2026-12-22
+- Audited the backlog against `main` first. Priority items 1–6 already have pages on `main` (hub, printer, Wi-Fi, seniors, computer, virus, email, phone, TV, extender, smart home, all listed brand pages, and the existing blog posts). The remaining gaps are either on unmerged PR branches (Shaw page, printer-overnight post, data recovery page, Android phone page, remote-tools reconciliation), which this run does not recreate, or duplicates of existing content.
+- Added blog post `/blog/why-does-my-wifi-keep-dropping` ("Why Does My Wi-Fi Keep Dropping? Simple Checks", about 1,100 words, BlogPosting + Breadcrumb JSON-LD). Nine checks in order: restart the device, forget and rejoin the network, restart router and modem, test with a cable if available, check the internet line (lights and outage notices, which the internet company must fix), keep the router cool, reduce interference, router firmware, device Wi-Fi software. It covers warning signs (booster/speed-up pop-ups, remote-access callers, gift-card payment requests) and what a remote session cannot do.
+- Brand-neutral copy: no brand names, so no brand disclaimer is needed. The post carries the never-call-first statement, the $100 CAD note, the US price and phone notes, the hours, and the CAFC and FTC reporting links.
+- Linked from the Wi-Fi & router hub ("Weak or slow Wi-Fi" card), from the "slow upstairs" post, from the blog index (new top card and JSON-LD), and added to `sitemap.xml`.
+- Target keywords (CA + US): Wi-Fi keeps dropping, Wi-Fi keeps disconnecting, internet keeps dropping, Wi-Fi cuts out, drops in the evening.
+- `scripts/seo_audit.py`: 0 errors.
+- Owner TODOs: the post keeps the existing `TODO owner: confirm remote tool used and accepted payment methods` comment, the same open item as the other posts. No new TODOs.
+
+### Next steps
+1. Owner to merge the open home-support PRs, oldest first, keeping all log entries and sitemap URLs.
+2. Once the data-recovery page is on `main`, write "What to do if you accidentally emptied the Recycle Bin" and link it there.
+3. Once the Shaw page lands, link it from the router hub's ISP list if not already there.
+4. Possible next blog topic that does not duplicate existing posts: "Why does my Wi-Fi slow down only in the evening?" (link to the drops post and the router pages).

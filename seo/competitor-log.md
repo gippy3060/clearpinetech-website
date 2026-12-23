@@ -68,3 +68,36 @@ Owner confirmed: data is stored in Canada; the response targets and the 5-busine
 ## 2026-12-15 (owner keyword requests)
 
 Added five owner-requested keyword groups to `seo/keyword-map.md` (section 4): Business IT support (done on `/business-it-support`), new clinic setup, new office setup, best MSP in Vancouver / Surrey / New Westminster (city pages, under the existing owner decision), and office network design (`services.html#network-support`). Two checklist posts were proposed for clinic and office setup; not written yet.
+
+## 2026-12-23
+
+**Phrases checked (standard web search, 5 queries plus 3 follow-ups):** best MSP Lower Mainland 2026; business IT support Vancouver Lower Mainland; small business IT support Surrey Burnaby BC; managed IT services Langley Surrey Abbotsford Fraser Valley; Transparent Solutions Surrey pricing; Microserve Burnaby CRN 2026; Modality Technology Partners Abbotsford pricing.
+
+**Findings**
+- **"Best MSP" queries are still directory-led.** Cloudtango's "MSP Select Canada 2026" and Clutch's city lists (Vancouver, Surrey, Langley, Abbotsford) come first. The search engine itself says there is no single authoritative Lower Mainland ranking. Clearpine did not appear in the directory results checked this run.
+- **New names from this run** (not yet in the map): Modality Technology Partners (Abbotsford; referral-led, named a Pacific Northwest finalist in the 2026 MSP Titans awards; serves Fraser Valley, Metro Vancouver and Edmonton); CanComCo (Abbotsford and Fraser Valley, self-described managed IT and communications); Transparent Solutions (Surrey; managed IT and disaster recovery for SMBs; promotes flat-rate pricing with no surprise charges); Happier IT (Surrey office; claims 25+ years); Core IT (Burnaby; established 2002; managed services and cybersecurity); Snazcom IT Services (BBB listing; Surrey, Burnaby and other Lower Mainland cities); SuperCloud (Metro Vancouver, including Surrey, Burnaby, Richmond, Delta, Langley); Sea to Sky Network Solutions, Comwell Systems Group and Innovation Networks (Cloudtango list; SMB client counts 20+, 40+ and 30+ self-reported); ActiveCo Technology Management (Lower Mainland SMB managed network services); Resolute (Vancouver managed IT).
+- **Microserve** (Burnaby) says it made CRN's 2026 MSP 500 Elite 150 list. The source is its own February 2026 press release. Its exact rank was not found. It also claims BCBusiness 2026 Top 100 recognition. It is a mid-market and enterprise firm, so it is less of a direct match for 5 to 50 user clinics and small firms.
+- **TeckPath** (Burnaby) claims 24/7 monitoring at a fixed monthly price, service since 2012, and SOC 2 Type II status. All self-reported.
+- **GAM Tech** advertises a 5-minute response guarantee and 20 to 200 users. Its service areas include Burnaby, Richmond, Surrey, North Vancouver, Coquitlam and Langley. This matches the existing map row and adds the specific guarantee.
+- **Integrity Tech Consulting** is confirmed on the Langley Chamber listing at flat-rate pricing from $80/user/month. This matches the price table.
+- **Smartt** (Burnaby head office) advertises 24/7/365 helpdesk, no long-term lock-in, and 24 years in Burnaby. It has Surrey and Langley service pages.
+- **Clutch hourly benchmarks** for Surrey and Abbotsford providers run about $100 to $149/hr, with some listings at $150 to $199/hr. These are directory figures for different companies and are not verified.
+- **Excluded on purpose:** a Craigslist listing for a Delta provider at $88/hr with no contract. The source is an ad, not a published rate, so it is not recorded as a competitor price.
+
+**Gaps and watch items**
+1. **Abbotsford is now the most crowded local field for us.** Modality (referral-led, Abbotsford office), CanComCo, Design2Web, Next Hop, Empyrion, Superion and Plurilock all target "managed IT Abbotsford". Our Abbotsford location page is still the home-base A-priority item and needs local content first.
+2. **Flat-rate pricing is becoming standard language** (Transparent Solutions, Integrity, Hexafusion, TeckPath). Clearpine's $95/user with a 5-user minimum is still in the $80 to $180 band. Keep the price visible and do not compare on price alone.
+3. **Response-time guarantees and 24/7 claims are common** (GAM Tech, Smartt, TeckPath). Clearpine's stated targets (Critical 1 business hour, High 4 business hours) are on the site, so the comparison page should describe them as business-hours targets, not 24/7 coverage.
+4. **Small-business messaging is contested** and still not owned by anyone in these results.
+
+**Changes in this run**
+- `seo/keyword-map.md`: "last updated" date; new "Target phrase check (2026-12-23)" section.
+- `seo/competitor-log.md`: this entry.
+- No site pages, prices or response-time claims changed.
+
+**Owner decisions needed (unchanged from 2026-12-15, plus one new item)**
+1. Clutch, Google Business Profile and DesignRush listings: is Clearpine on them, and can review requests be started? Still the fastest route into the directory results that dominate "best" queries.
+2. Whether `/managed-it-services` and `/business-it-support` should be published on the current owner-confirmed wording. Both are drafts with TBC items.
+3. New: the Abbotsford market is getting crowded. Should the Abbotsford location page be prioritised ahead of Surrey and Langley, and who supplies the local facts it needs?
+
+**Limits:** sampled search results only, with no rank position data. Competitor ratings, award claims, client counts and prices are self-reported or from directories and are unverified. No Search Console data has been refreshed; the 2026-10-13 export is still stale.

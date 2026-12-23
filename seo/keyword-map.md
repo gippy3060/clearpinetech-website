@@ -1,7 +1,7 @@
 # Competitive keyword map: Lower Mainland business IT
 
 Owned by the **Daily SEO, competitive keywords** routine. That routine re-checks
-competitors and updates this file. Last updated: 2026-12-15 (target phrase check added; see `seo/competitor-log.md`).
+competitors and updates this file. Last updated: 2026-12-23 (target phrase re-check added; see `seo/competitor-log.md`).
 
 ## Who we're competing with (Oct 2026 snapshot)
 
@@ -62,6 +62,19 @@ Phrases checked: *best MSP Lower Mainland*, *business IT support Vancouver / Low
 4. **Published pricing** is now a common differentiator ($80 Integrity, $89 North Star, $99 to $150 Vancouver MSP, $180 Fusion). Clearpine's $95 with a 5-user minimum is inside that range. Keep the price on the site and in comparison content, as the owner has confirmed.
 
 **Owner to confirm before anything is published:** whether Clearpine is listed on Clutch, Google Business Profile or DesignRush (review requests are the fastest way into those lists); the case-study or reference clients we can name; the response-time commitment, which the map says must not be claimed until confirmed.
+
+## Target phrase check (2026-12-23)
+
+Re-check of the same phrases with standard search. Full detail and sources are in `seo/competitor-log.md`.
+
+- **Directories still lead "best" queries** (Cloudtango MSP Select Canada 2026, Clutch city lists). The search engine found no single authoritative Lower Mainland ranking. Clearpine did not appear in the directory results checked.
+- **New names to add to the competitor table:** Modality Technology Partners (Abbotsford; referral-led; 2026 MSP Titans finalist), CanComCo (Abbotsford), Transparent Solutions (Surrey; flat-rate claim), Happier IT (Surrey), Core IT (Burnaby), Snazcom (Surrey/Burnaby), SuperCloud (Metro Vancouver), TeckPath (Burnaby; 24/7 fixed monthly price; SOC 2 Type II claim), Microserve (Burnaby; self-reported CRN 2026 MSP 500 Elite 150).
+- **Abbotsford is now crowded** for "managed IT Abbotsford": Modality, CanComCo, Design2Web, Next Hop, Empyrion, Superion and Plurilock all target it. `/locations/abbotsford` needs local content before it can compete.
+- **Flat-rate and response-guarantee language is common** (GAM Tech 5-minute guarantee, Smartt 24/7/365, TeckPath 24/7 fixed monthly price). Clearpine's stated targets are business-hours targets. Describe them as business-hours targets, not 24/7 coverage.
+- **Integrity Tech's $80/user/month flat rate** is confirmed on the Langley Chamber listing.
+- **Clutch hourly benchmarks** for Surrey and Abbotsford are about $100 to $149/hr, unverified.
+
+Owner decisions: the Clutch / Google Business Profile / DesignRush listings (unchanged); and whether the Abbotsford location page should move ahead of Surrey and Langley.
 
 ## Search Console signals (owner screenshot, 2026-10-13, last 3 months)
 

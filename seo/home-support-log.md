@@ -818,3 +818,18 @@ Separate from the business/MSP SEO work. Scope: `/home-support/` URLs only.
 2. Once the data-recovery page is on `main`, write "What to do if you accidentally emptied the Recycle Bin" and link it there.
 3. Once the Shaw page lands, link it from the router hub's ISP list if not already there.
 4. Possible next blog topic that does not duplicate existing posts: "Why does my Wi-Fi slow down only in the evening?" (link to the drops post and the router pages).
+
+## 2026-12-23
+- Audited the backlog against `main`. Priority items 1–6 are on `main`. Data recovery has no page on `main` (it sits on the open `seo/home-2026-12-20` PR, which is based on an old `main`), so this run took the next item from the 12-22 list instead: a blog post for data recovery basics that does not depend on that page.
+- Added blog post `/blog/what-to-do-if-you-emptied-the-recycle-bin` ("I Emptied the Recycle Bin by Mistake? What to Do Next", about 1,270 words, BlogPosting + Breadcrumb JSON-LD). Steps in order: stop using the drive, check the Recycle Bin, Trash, Photos "Recently Deleted" and cloud trash, check File History or Time Machine, then careful use of recovery programs (maker's own site only, run from a different drive). It covers why recovery sometimes fails, the signs of a failing drive (stop, and use a specialist lab), and "recovery" scam calls.
+- Brand notice: the post names Microsoft (Windows, OneDrive), Apple (Mac, iPhone, iCloud) and Google (Google Drive). The disclaimer sits at top and bottom. It carries the never-call-first statement, the $100 CAD note, the US price and phone notes, the hours and the Pacific Time wording.
+- Linked from the blog index (new top card and JSON-LD), from `/home-support/computer-help/` (one line under the slow-computer link), and in `sitemap.xml`. Bumped lastmod for the blog index and the computer-help hub.
+- Target keywords (CA + US): emptied recycle bin by mistake, recover deleted files Windows, undo empty recycle bin, recover deleted files Mac Trash, recover deleted photos iPhone, deleted file recovery help, remote computer help deleted files.
+- `scripts/seo_audit.py`: 0 errors.
+- Owner TODO (in the post as an HTML comment): confirm the scope of recovery checks included in the $100 CAD remote session and whether any recovery work is charged separately. This is not a confirmed fact.
+
+### Next steps
+1. Owner to merge the open home-support PRs, oldest first, keeping all log entries and sitemap URLs. The data-recovery PR branch (`seo/home-2026-12-20`) is out of date with `main`: rebase it, rather than merging, before it lands.
+2. Once the data-recovery page is on `main`, link it from the new Recycle Bin post (Step 4 and the closing "Deleted something" paragraph).
+3. Once the Shaw page lands, link it from the router hub's ISP list if not already there.
+4. Blog idea that does not repeat the existing posts: "Why does my Wi-Fi slow down only in the evening?" (link the drops post and the router pages).

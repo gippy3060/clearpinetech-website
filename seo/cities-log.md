@@ -58,7 +58,49 @@ Business page:
 
 ---
 
+## 2026-12-23: US queue: New York City (Manhattan)
+
+**URL**
+- Home users: `/home-support/manhattan/` (US area; no business page for the US)
+- Branch `seo/cities-2026-12-23`, from `main`. Miami (PR #167) was already merged, so no stacking was needed.
+- Added to `sitemap.xml` and the `/home-support/index.html` city list (alphabetical, before Miami).
+
+**Local facts used, with sources**
+
+- **Providers and buildings:** Spectrum is widely available across Manhattan, Verizon Fios is wired into many buildings, and Optimum availability varies by building. Some co-ops and condos have a building-wide bulk agreement, so the provider you're billed by can differ from the one wired to your unit. Sources: cabletv.com/ny/manhattan, cityrealty.com ISP article, streeteasy.com "best internet provider NYC" (all secondary; not opened in full). Co-op bulk-billing detail from Habitat Magazine (2017 and 2019 articles, dated). The page points readers to the building office and the provider's own address lookup.
+- **Existing ISP pages linked:** `/home-support/wifi-router-help/spectrum/` and `/verizon-fios/`. No Optimum page exists, so none is linked.
+- **Prewar buildings and Wi-Fi:** the thick-wall point is general building knowledge, not a sourced claim. Mesh and placement advice follows the existing extender page.
+- **Storms, power and flooding:**
+  - Sandy (2012): most of Manhattan south of about 39th Street lost power, and several substations flooded. Sources: NYC Sandy after-action chapter on utilities (nyc.gov SIRR "Ch 6 Utilities" PDF, in search results) and DNAinfo / NBC New York coverage (search results).
+  - Ida (2021): much of the severe flooding was inside private buildings. Eleven of the 13 storm deaths were drownings in basements of homes. Sources: NYC Emergency Management "Impacts of PTC Ida" PDF, FEMA P-2333 Ida reports, ABC7 (search results). The Federal Reserve Bank of New York basement-housing brief was not read.
+- **Fraud reporting:**
+  - NY Attorney General consumer complaint line 1-800-771-7755, from ag.ny.gov's "File a complaint" page (search results; the page was not opened directly).
+  - NYPD non-emergency: 311, from the NYPD contact page on nyc.gov (search result). The page also lists general inquiries at 646-610-5000, which the page does not use.
+  - FTC ReportFraud.ftc.gov and FBI IC3.gov, the same routes as Miami.
+- **Time zone:** Eastern. 11 am – 11 pm local, matching the Miami and Toronto pages.
+- **Smart-home and building rules:** the note that co-op and condo boards may restrict shared-space installs is general guidance. The page asks readers to check with the building before cable or camera work outside their unit.
+
+**Target keywords**
+- remote computer help Manhattan, tech support Manhattan apartment, Spectrum Wi-Fi help Manhattan, Verizon Fios Wi-Fi help NYC, co-op internet help Manhattan, remote tech help NYC seniors
+
+**Differences from Miami (not a doorway page)**
+- Police and reporting: NYPD via 311 (Miami uses the county sheriff), plus the New York AG consumer line, not the Florida AG.
+- Providers and buildings: Spectrum, Verizon Fios and building-wide co-op/condo contracts, not Xfinity, AT&T and Hotwire.
+- Housing: prewar apartments and high-rise buildings, not single-family homes with mesh needs. Storm content covers Sandy and Ida and the basement risk, not hurricane-season back-up power alone.
+- Family section: booking help for a parent in another city.
+
+**Skipped / not done**
+- No separate NYPD scam hotline. The 646-610-SCAM number is from a 2022 announcement, not confirmed on a current official page.
+- Neighbouring-area differentiation (Bergen County, Westchester, Long Island) is for later pages.
+
+**Owner TODOs**
+1. Confirm Spectrum and Verizon Fios coverage in Manhattan buildings (HTML comment in `home-support/manhattan/index.html`). The sentence relies on secondary sources.
+2. Confirm 311 as the NYPD non-emergency route and whether NYPD has an online report link to add (nypdonline.org was mentioned in search results but not confirmed on an official page).
+3. Confirm the NY AG line 1-800-771-7755 on the ag.ny.gov page before the next review.
+
+---
+
 ## Queue status
 
 - **Canada:** Toronto done (2026-12-21 and earlier). Montreal done (2026-12-22). Next: Calgary.
-- **US:** Miami done (PR #167). Next: New York City (Manhattan).
+- **US:** Miami done (PR #167). Manhattan done (2026-12-23). Next: Bergen County NJ.

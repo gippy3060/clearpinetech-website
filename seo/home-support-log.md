@@ -833,3 +833,18 @@ Separate from the business/MSP SEO work. Scope: `/home-support/` URLs only.
 2. Once the data-recovery page is on `main`, link it from the new Recycle Bin post (Step 4 and the closing "Deleted something" paragraph).
 3. Once the Shaw page lands, link it from the router hub's ISP list if not already there.
 4. Blog idea that does not repeat the existing posts: "Why does my Wi-Fi slow down only in the evening?" (link the drops post and the router pages).
+
+## 2026-12-24
+- Audited the backlog against `main`. Priority items 1–6 are on `main`, and the open-PR items (Shaw page, data recovery, printer-overnight post, Android phone page) were left alone. The service list still had no dedicated page for backups, which is part of "Computers and software" and was only mentioned inside other pages.
+- Added `/home-support/backup-help/` ("Remote Backup Help for Home Computers and Phones", title "Backup Help for Home Computers and Phones | $100 CAD"). Covers setting up automatic backups (File History or cloud on Windows, Time Machine on Mac, iCloud on iPhone, Backup on Android), a "Check your backup today" checklist with a one-file restore test, a second-copy habit, the limits of recovery, ransomware and "backup cleaner" pop-up warnings, and FAQ. Written in plain words for a non-technical reader.
+- Brand notice: names Microsoft (Windows, OneDrive), Apple (Mac, iPhone, iCloud, Time Machine) and Google (Android, Google Photos, Google Drive). Disclaimer sits at top and bottom. Carries the never-call-first statement, $100 CAD note, US price and phone notes, hours with Pacific Time wording, and Service + Offer + FAQPage + Breadcrumb JSON-LD.
+- Linked from the hub's computer card, the computer-help "Backups" card, and `sitemap.xml`. Bumped lastmod for the computer-help and hub entries.
+- Target keywords (CA + US): backup help for seniors, how to back up my computer, Windows backup help, Mac Time Machine help, iPhone backup help, remote backup setup, photos backup help.
+- Deliberately not stated as fact (owner TODO in the page head comment): which remote tool is used, and whether backup setup is included in the $100 CAD session or charged separately.
+- `scripts/seo_audit.py`: 0 errors.
+
+### Next steps
+1. Owner to merge the open home-support PRs, oldest first, keeping all log entries and sitemap URLs.
+2. Once the data-recovery page is on `main`, link it from the backup page's limits list and from the Recycle Bin post.
+3. Add `/home-support/backup-help/` to the footer lists on the hub and computer-help once the owner confirms the remote-tool and backup-fee questions.
+4. Blog idea that does not repeat existing posts: "Why does my Wi-Fi slow down only in the evening?" (link the drops post and the router pages).

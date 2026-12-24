@@ -68,3 +68,35 @@ Owner confirmed: data is stored in Canada; the response targets and the 5-busine
 ## 2026-12-15 (owner keyword requests)
 
 Added five owner-requested keyword groups to `seo/keyword-map.md` (section 4): Business IT support (done on `/business-it-support`), new clinic setup, new office setup, best MSP in Vancouver / Surrey / New Westminster (city pages, under the existing owner decision), and office network design (`services.html#network-support`). Two checklist posts were proposed for clinic and office setup; not written yet.
+
+## 2026-12-24
+
+**Phrases checked (standard web search):** best MSP lower mainland; business IT support Vancouver BC; small business IT support Lower Mainland. Sampled results only, no rank position data.
+
+**Findings**
+- Directories still own "best MSP" queries. Clutch's Vancouver list (Nucleus Networks at the top, GAM Tech listed) is the first hit. Clutch's own disclaimer says rankings can be lowered or removed for guideline violations, so the list is a weak signal. Clearpine did not appear.
+- Business IT support results are mostly vendor marketing pages. Claims are self-reported:
+  - Microserve (Burnaby head office) says 24/7 support. It targets mid-sized and enterprise clients, so it is less comparable to Clearpine's 5-user minimum.
+  - Fusion Computing says it has served Metro Vancouver since 2012.
+  - Resolute offers remote and onsite support, onboarding and Microsoft 365 support.
+  - SuperCloud claims coverage across Metro Vancouver (Surrey, Burnaby, Richmond, Delta, Coquitlam, Langley, White Rock).
+- Small-business and pay-as-you-go messaging:
+  - Hexafusion (Vancouver) advertises a 15-minute first response during business hours and on-site visits across the region.
+  - CyberITEX is remote-first and says it can reach a tech in minutes during business hours and within an hour after hours.
+  - Resolved IT (Greater Vancouver) lists 24/7/365 helpdesk and proactive monitoring.
+  - SilverPoint Systems says it has served Vancouver, Langley and the Lower Mainland since 2010.
+  - Coleman Technologies (Langley) positions itself as managed IT, cybersecurity and AI.
+  - BayTech runs a classified ad at a flat $88/hour with no contract. The ad is unverified.
+- Pricing context from one vendor (CyberITEX, unverified): Lower Mainland MSP hourly rates of about $130 to $185, and small-office retainers from about $1,800 to $3,500 per month before security tooling. The $75 to $200 per-user range already on our pricing blog is consistent with this, but the two bases differ (per user vs per office), so do not compare them directly.
+- Names not yet in the keyword map: Microserve, SuperCloud, CyberITEX, Resolved IT, SilverPoint Systems, BayTech, Dyrand Systems, ActiveCo Technology Management, Pacific Servers (North Vancouver, since 2014), Miles IT (Vancouver, 24/7 monitoring), Transparent Solutions (Proxmox hosting), Com Pro (already listed).
+
+**Changes in this run**
+- `seo/competitor-log.md`: this entry.
+- No site pages, prices or response-time claims were changed. The new names above are not yet in `seo/keyword-map.md`.
+
+**Owner decisions needed (unchanged from 2026-12-15)**
+1. Whether Clearpine is listed on Clutch, Google Business Profile and DesignRush.
+2. Whether to add the newly seen competitors to the keyword map competitor table, which the next run can do once the owner agrees.
+3. Response-time and reference-client claims stay off public pages until confirmed. Several competitors now advertise "15-minute" or "5-minute" first responses, so this gap will matter for conversions.
+
+**Limits:** standard search only. Competitor claims are self-reported, marketing or classified-ad sources, and unverified.

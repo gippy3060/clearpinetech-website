@@ -840,7 +840,7 @@ Separate from the business/MSP SEO work. Scope: `/home-support/` URLs only.
 - Brand notice: names Microsoft (Windows, OneDrive), Apple (Mac, iPhone, iCloud, Time Machine) and Google (Android, Google Photos, Google Drive). Disclaimer sits at top and bottom. Carries the never-call-first statement, $100 CAD note, US price and phone notes, hours with Pacific Time wording, and Service + Offer + FAQPage + Breadcrumb JSON-LD.
 - Linked from the hub's computer card, the computer-help "Backups" card, and `sitemap.xml`. Bumped lastmod for the computer-help and hub entries.
 - Target keywords (CA + US): backup help for seniors, how to back up my computer, Windows backup help, Mac Time Machine help, iPhone backup help, remote backup setup, photos backup help.
-- Deliberately not stated as fact (owner TODO in the page head comment): which remote tool is used, and whether backup setup is included in the $100 CAD session or charged separately.
+- Owner answers (follow-up on this PR): remote tools are Quick Assist, AnyDesk and LogMeIn, now stated on the page in the same wording as the email page. Whether backup setup is covered by the $100 CAD session "depends on the requirements", so the page says that and does not promise inclusion. No open TODOs remain on this page.
 - `scripts/seo_audit.py`: 0 errors.
 
 ### Next steps

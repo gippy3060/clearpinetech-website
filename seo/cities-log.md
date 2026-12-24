@@ -100,7 +100,52 @@ Business page:
 
 ---
 
+## 2026-12-24: Canada queue: Calgary
+
+**URLs**
+- Home users: `/home-support/calgary/`
+- Businesses: `/remote-it-support/calgary/`
+- Branch `seo/cities-2026-12-24`, from `main`. Added to `sitemap.xml` (both URLs, plus `lastmod` bumped on the two hubs) and to the `#city-list` on `/home-support/index.html` and `/remote-it-support/index.html` (alphabetical, first entry). The two Calgary pages link to each other.
+- Audit: `python3 scripts/seo_audit.py` reports 0 errors and no warnings on the Calgary pages. Title and description lengths: home 58 / 143, business 56 / 147.
+
+**Local facts used, with sources**
+
+- **Police and fraud reporting:** Calgary Police Service non-emergency line 403-266-1234; 9-1-1 for emergencies. Online reporting is under "Report a Crime" on calgary.ca, and covers some property and fraud-related incidents within the city. For online financial crime, CPS asks you to file a complaint and keep the police case number for your bank. Source: calgary.ca Report a Crime and non-emergency pages (search results; the pages were not opened in full). Canadian Anti-Fraud Centre 1-888-495-8501 as on the other Canadian pages.
+- **Providers:** Telus and Rogers. Rogers and former Shaw customers are covered by the existing `/home-support/wifi-router-help/rogers/` page, which is linked. The existing `/telus/` page is linked too. Telus has said it is building PureFibre across much of Calgary; its April 2026 release covers Calgary-Bonavista. Telus's availability tool is by address. No official neighbourhood map exists, per Telus forum moderators. Source: telus.com PureFibre Calgary area page and the April 20, 2026 release (search results).
+- **Condos and apartments:** fibre can reach a building without reaching each suite, and building owners must approve upgrades. Source: Telus community forum posts. These are anecdotal and several years old, so the page says "in some buildings" and asks readers to check with the building office.
+- **Hail:** the June 13, 2020 hailstorm caused about $1.2 billion in insured damage, hit northeast Calgary hardest, and damaged about 70,000 homes and vehicles, per the Insurance Bureau of Canada as reported by CBC, The Weather Network, 660 News and Canadian Underwriter (search results).
+- **Floods:** the 2013 southern Alberta floods. Insured damage figures vary by source ($2 billion to $3.5 billion). The page does not quote a figure. That basement water was common is general knowledge, not sourced in this run.
+- **Time zone:** Mountain Time. Alberta observes daylight time, and so does Pacific, so 9 am – 9 pm Mountain is 8 am – 8 pm Pacific all year. Business hours are not stated with a start time, as for other non-Eastern cities.
+- **On-site area:** Abbotsford to Calgary is about 625 km straight-line (our calculation, roughly 900 km by road), outside the 300 km regular on-site area. The page uses "served remotely; on-site visits can be arranged on demand" wording.
+- **Privacy law (business page):** Alberta's Personal Information Protection Act (PIPA) covers most private-sector organizations in Alberta, including employee information. It is overseen by the OIPC Alberta. Source: alberta.ca PIPA page and oipc.ab.ca (search results).
+- **Health information (business page):** the Health Information Act (HIA) applies to designated custodians (physicians, pharmacists, dentists, optometrists, Alberta Health Services) and their affiliates. Source: oipc.ab.ca HIA page and the University of Alberta HIA comparison (search results). The overlap for private clinics is unresolved in the sources, so the page says the rules depend on the practitioner's role and points to the regulatory college. The June 2026 HIA amendments were reported by IAPP and are not on the page, because they were not checked against the statute.
+- **Law society:** Law Society of Alberta, a self-governing regulator under the Legal Profession Act, based in Calgary. Membership is required to practise law in Alberta. Source: lawsociety.ab.ca (search results).
+- **Neighbourhoods (home page):** Bridgeland, Hillhurst, Cranston, Evanston. These are general knowledge, not sourced in this run.
+
+**Target keywords**
+- Home: remote computer help Calgary, tech support Calgary home, Telus Wi-Fi help Calgary, Rogers Shaw Wi-Fi help Calgary, senior computer help Calgary
+- Business: managed IT Calgary, IT support Calgary small business, Alberta PIPA IT support, remote helpdesk Calgary, Alberta HIA clinic IT
+
+**Differences from Toronto and Montreal (not a doorway page)**
+- Privacy and health law: Alberta PIPA and HIA, not PIPEDA alone (Toronto) or Quebec Law 25 (Montreal).
+- Regulator: Law Society of Alberta, not LSO or Barreau du Québec.
+- Police and reporting: Calgary Police Service, 403 area code, not Toronto Police or SPVM.
+- Providers: Telus and Rogers/Shaw, not Rogers and Bell/Vidéotron.
+- Housing and weather: hail (2020) and the 2013 flood, not the Montreal ice storm or Toronto's older plexes.
+- Time zone: Mountain, 9 am – 9 pm local.
+
+**Skipped / not done**
+- No Chinook wind content. The search found no sources for it, so it is left out.
+- No French-language content (service is in English).
+
+**Owner TODOs**
+1. Re-check the Calgary Police Service non-emergency number (403-266-1234) and online reporting route on calgary.ca. They were taken from search results, not from a page opened in full (HTML comment in `home-support/calgary/index.html`).
+2. Confirm the Alberta Health Information Act position for private clinics. Also check the June 2026 HIA amendments reported by IAPP against the statute before relying on them (HTML comment in `remote-it-support/calgary/index.html`).
+3. Confirm the remote-access tool and accepted payment methods (HTML comment in `home-support/calgary/index.html`, inherited from the Toronto and Montreal pattern).
+
+---
+
 ## Queue status
 
-- **Canada:** Toronto done (2026-12-21 and earlier). Montreal done (2026-12-22). Next: Calgary.
+- **Canada:** Toronto done (2026-12-21 and earlier). Montreal done (2026-12-22). Calgary done (2026-12-24). Next: Ottawa.
 - **US:** Miami done (PR #167). Manhattan done (2026-12-23). Next: Bergen County NJ.

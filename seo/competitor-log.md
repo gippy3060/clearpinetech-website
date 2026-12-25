@@ -68,3 +68,27 @@ Owner confirmed: data is stored in Canada; the response targets and the 5-busine
 ## 2026-12-15 (owner keyword requests)
 
 Added five owner-requested keyword groups to `seo/keyword-map.md` (section 4): Business IT support (done on `/business-it-support`), new clinic setup, new office setup, best MSP in Vancouver / Surrey / New Westminster (city pages, under the existing owner decision), and office network design (`services.html#network-support`). Two checklist posts were proposed for clinic and office setup; not written yet.
+
+## 2026-12-25
+
+**Phrases checked (standard web search, 5 queries):** best MSP Lower Mainland; business IT support Vancouver Lower Mainland; small business IT support Surrey BC; managed IT services Langley / Abbotsford / Chilliwack; IT support small business Burnaby / New Westminster.
+
+**Findings**
+- "Best MSP" is still a directory query. Clutch's Vancouver and Surrey MSP lists come up first, with BBB and Three Best Rated also ranking. "MSP" also returns BC's Medical Services Plan, so the phrase is ambiguous. For our own pages, prefer "managed IT" wording and avoid relying on the bare "MSP" acronym.
+- Vendor pages still lead the "business IT support" and "small business IT support" queries. Several firms claim a local office or a city focus, which keeps city pages a crowded space.
+- New names seen today (not yet in the map): **Microserve** (Burnaby head office, Vancouver page), **SuperCloud** (Vancouver to Langley, multi-city), **NetDigix Systems** (New Westminster; 24/7 on-site support claim), **ITBCPRO Solutions** (New Westminster, Burnaby office; 24-hour enquiry reply claim), **Runabout Technology Services** (New Westminster), **Core IT** (Burnaby), **Tecnet Canada** (Burnaby), **Transparent Solutions** (Surrey; "flat-rate pricing with no surprise charges"), **Happier IT** (Surrey office; claims 25+ years), **Modality Technology Partners** (Abbotsford; construction, manufacturing, professional services), **WildFrog Systems** (Fraser Valley; Chilliwack, Abbotsford, Langley since 2012), **Infedo Network Solutions** (Chilliwack), **Coleman / PrimeTime** listings on yp.ca point to Maple Ridge or Langley addresses, not Vancouver. Listing accuracy is unreliable.
+- Hourly and pricing signals: Raxxos is listed on Clutch at $100 to $149 per hour (one-time support model). A Craigslist ad from "BayTech" advertises $88 per hour (not verified; treated as weak evidence).
+- Response-time claims: GAM Tech advertises a 5-minute response guarantee; ITBCPRO a 24-hour enquiry reply; Hexafusion a 15-minute first response in business hours (New Westminster page). Clearpine publishes its own response targets (owner-approved on 2026-12-15).
+- Hexafusion runs one page per city (Surrey, New Westminster). This matches the existing "city pages, but only with real local content" rule.
+
+**Changes in this run**
+- `seo/competitor-log.md`: this entry.
+- `seo/keyword-map.md`: header "last updated" date; today's new competitor names added to the Lower Mainland list below.
+- No site pages, prices or response-time claims were changed.
+
+**Owner decisions still open (unchanged from 2026-12-15)**
+1. Confirm the two pillar pages and who writes the content.
+2. Whether Clearpine is listed on Clutch, Google Business Profile and DesignRush.
+3. Named reference clients, and whether to publish the 15-minute / 5-minute style response claims that competitors use. Not to be added without owner confirmation.
+
+**Limits:** sampled search results only, with no rank position data. Competitor ratings, prices and response claims are self-reported or from directories, and unverified. The Search Console table in the keyword map is still stale (owner export needed).

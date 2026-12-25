@@ -1,7 +1,7 @@
 # Competitive keyword map: Lower Mainland business IT
 
 Owned by the **Daily SEO, competitive keywords** routine. That routine re-checks
-competitors and updates this file. Last updated: 2026-12-15 (target phrase check added; see `seo/competitor-log.md`).
+competitors and updates this file. Last updated: 2026-12-25 (phrase check repeated; new competitor names added under the 2026-12-15 check; see `seo/competitor-log.md`).
 
 ## Who we're competing with (Oct 2026 snapshot)
 
@@ -54,6 +54,8 @@ Phrases checked: *best MSP Lower Mainland*, *business IT support Vancouver / Low
 - **Fusion Computing** is quoted at $180/user/mo in a Resolute comparison article (second-hand; not checked on Fusion's own site). That matches the price table above.
 - **Small-business messaging** is common. Clutch lists Com Pro with about 80% small-business clients; Integrity Tech's chamber listing targets small businesses, non-profits and churches in Langley, Cloverdale and Surrey. Several firms say "small business" in their hero copy, so this phrase is contested but not owned.
 - **Buyer guides** from Teckpath and Resolute tell readers to check contract term, exit process, Canadian vs offshore support, SLA and privacy. These are the criteria we should answer on our own pages.
+
+**Added 2026-12-25 (same phrase set, fresh search):** Microserve (Burnaby / Vancouver), SuperCloud (Vancouver to Langley), NetDigix Systems and ITBCPRO Solutions (New Westminster), Runabout Technology Services (New Westminster), Core IT and Tecnet Canada (Burnaby), Transparent Solutions and Happier IT (Surrey), Modality Technology Partners (Abbotsford), WildFrog Systems and Infedo (Fraser Valley). Raxxos is listed at $100 to $149 per hour on Clutch. Note: "MSP" alone also returns BC's Medical Services Plan, so prefer "managed IT" phrasing in our copy.
 
 **Gaps for Clearpine (from this check)**
 1. **No `/managed-it-services` or `/business-it-support` page exists yet.** Both are priority A in the map (cluster 1) and are the closest match to "business IT support" and "small business IT support". They are the largest gap for the phrases in the request.

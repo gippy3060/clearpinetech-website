@@ -145,7 +145,50 @@ Business page:
 
 ---
 
+## 2026-12-26: US queue: Bergen County NJ
+
+**URL**
+- Home users: `/home-support/bergen-county-nj/` (US area; no business page for the US)
+- Branch `seo/cities-2026-12-26`, from `main`. Miami is already on `main` (PR #167 merged), so no stacking was needed.
+- Added to `sitemap.xml` (lastmod 2026-12-26) and to the `/home-support/index.html` city list (alphabetical, first entry).
+
+**Local facts used, with sources**
+
+- **Fraud reporting:**
+  - NJ Division of Consumer Affairs: 800-242-5846 and NJConsumerAffairs.gov. The number is from the Division's official brochure (njconsumeraffairs.gov, Consumer Protection Tips PDF and snap-fraud-alert PDF, found in search). The njconsumeraffairs.gov site itself could not be reached from this session, so it was not opened.
+  - Bergen County Prosecutor's Office crime tip line 201-226-5532, from the prosecutor's site as listed in search results (bcpo.net). Not used on the page, pending confirmation.
+  - Local police: the page says "your local police department on its non-emergency line, listed on your town's website". Bergen towns each run their own police, so no single number is given.
+  - Sheriff's impersonation advice (hang up, note the number, report to police or the sheriff): Bergen County Sheriff advisory, reported in search results (rlsmedia.com, AOL).
+  - FTC ReportFraud.ftc.gov and FBI IC3.gov, the same routes as Miami.
+- **Providers:** Verizon Fios and Optimum cover much of Bergen County; Spectrum has coverage in pockets around Paramus. Sources: a 2026 business guide (search result; it gives coverage percentages that differ between providers' figures, so the page does not quote them) and Verizon/Optimum listing pages (search). Existing ISP pages linked: `/home-support/wifi-router-help/verizon-fios/` and `/spectrum/`. There is no Optimum page, so none is linked.
+- **Condo towers:** Fort Lee and Palisades high-rise condos are real, and listings show both Spectrum and Verizon Fios in some buildings. A building-wide bulk arrangement is general knowledge only. No Fort Lee building agreement was found in sources, so the page says "may" and carries a TODO.
+- **Flooding:** remnants of Hurricane Ida, September 2021. Lodi and Saddle Brook: Saddle River floodwaters swamped cars and homes, and water came up through floors and walls, per CBS New York (search result). The NWS total of about 6.9 inches in Lodi is from a NWS list in search results, but the page does not quote it. Little Ferry was not named: the only source is a 2026 analysis with an implausible rainfall figure, so it was not used.
+- **Time zone:** Eastern. 11 am – 11 pm local, the same as Miami and Manhattan.
+- **Housing:** large houses with finished basements, and high-rise condos in Fort Lee. The "larger houses" line is general, not sourced.
+
+**Target keywords**
+- remote computer help Bergen County, tech support Bergen County NJ, Verizon Fios Wi-Fi help Bergen County, Optimum Wi-Fi help NJ, Ida flood basement tech help NJ, remote tech help second home NJ
+
+**Differences from Manhattan and Miami (not a doorway page)**
+- State and fraud route: New Jersey Division of Consumer Affairs and county and town police, not NYPD via 311 (Manhattan), the NY Attorney General (Manhattan) or the Florida AG and county sheriff (Miami).
+- Providers: Optimum, Verizon Fios and Spectrum, not Spectrum and Verizon in Manhattan, or Xfinity, AT&T and Hotwire in Miami.
+- Housing and storms: Ida flooding in river towns and basement risk, not Sandy in Manhattan or hurricane-season power cuts in Miami.
+- Family section: a parent in Bergen County booked from elsewhere, as in Manhattan. Second-home section: general checklist without Miami's snowbird framing.
+
+**Skipped / not done**
+- Little Ferry and Moonachie flooding: not confirmed by a reliable source.
+- Hurricane Irene (2011) and Sandy's Bergen impacts: not researched.
+- Coverage percentages for Verizon and Optimum: sources conflict, so none are quoted.
+- Morris County and Westchester distinctions: later pages, when those queue items come up.
+
+**Owner TODOs**
+1. Verify 800-242-5846 (NJ Division of Consumer Affairs) and the local police non-emergency routing on official sites. The page's TODO comment is in `home-support/bergen-county-nj/index.html`, above the Scams section. These sites were unreachable from the run's session.
+2. Decide whether to add the Bergen County Prosecutor's tip line 201-226-5532 after confirming it on bcpo.net (the site was unreachable from the run).
+3. Confirm the condo bulk-agreement point and the Verizon and Optimum coverage statements with each provider's address checker (HTML comments in the page).
+
+---
+
 ## Queue status
 
 - **Canada:** Toronto done (2026-12-21 and earlier). Montreal done (2026-12-22). Calgary done (2026-12-24). Next: Ottawa.
-- **US:** Miami done (PR #167). Manhattan done (2026-12-23). Next: Bergen County NJ.
+- **US:** Miami done (PR #167). Manhattan done (2026-12-23). Bergen County NJ done (2026-12-26). Next: Westchester County NY.

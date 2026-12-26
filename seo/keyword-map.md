@@ -148,3 +148,12 @@ Priority: A = build first, B = next, C = later. Status: `todo` / `done (URL)`.
 - Don't claim pricing, response times, certifications or partnerships until the owner confirms them. Mark these `<!-- TODO owner: ... -->`.
 - Every keyword has one primary page (marked **primary** in the cluster tables). Supporting pages link to the primary rather than targeting the same terms.
 - Service paths: the site has no `/services/` folder yet, so services start as anchored sections on `services.html`. Give a service its own page only once it has its own content.
+
+## 2026-12-26 competitor check
+
+Sampled standard web searches for the target phrases in Abbotsford, Chilliwack, Langley, Surrey, Burnaby and Vancouver. Full detail in `seo/competitor-log.md` (2026-12-26 entry).
+
+- **New names to track:** Microserve Vancouver (Burnaby; mid-sized and enterprise focus), Transparent Solutions (Surrey, flat-rate), Happier IT (Surrey), Modality Technology Partners (Abbotsford), WildFrog Systems (Chilliwack, Abbotsford, Langley), Infedo Network Solutions (Chilliwack), Walnut Grove Computers (Langley).
+- **Crowded home base:** Abbotsford and Chilliwack now have at least four local providers in the sampled results, plus Clutch's Abbotsford list. The "IT company Abbotsford" row (cluster 1) is the most contested of the local rows.
+- **Response-time benchmarks:** GAM Tech (5-minute guarantee) and Hexafusion (15-minute first response) are publishing numbers. Clearpine's 1-business-hour critical target is owner-confirmed; the marketing decision is the owner's.
+- **Unchanged:** every row status, primary-page rule and owner decision above still applies. "Best MSP" remains an owner decision with no page.

@@ -848,3 +848,18 @@ Separate from the business/MSP SEO work. Scope: `/home-support/` URLs only.
 2. Once the data-recovery page is on `main`, link it from the backup page's limits list and from the Recycle Bin post.
 3. Add `/home-support/backup-help/` to the footer lists on the hub and computer-help once the owner confirms the remote-tool and backup-fee questions.
 4. Blog idea that does not repeat existing posts: "Why does my Wi-Fi slow down only in the evening?" (link the drops post and the router pages).
+
+## 2026-12-25
+- Audited the backlog against `main`. Priority items 1–6 are on `main`. The open-PR items (Shaw ISP page, data recovery page, printer-overnight post, Android phone page) were left alone. The next item on the 12-22 and 12-24 lists was an evening Wi-Fi post, which had no page on `main`.
+- Added blog post `/blog/why-is-my-wifi-slow-in-the-evening` ("Why Is My Wi-Fi Slow in the Evening? Simple Checks", about 1,300 words, BlogPosting + Breadcrumb JSON-LD). Eight steps in order: compare a morning and evening speed test, test with a cable, find what is using the connection (downloads, backups, updates), restart the router and modem once, 5 GHz for close devices, check for crowded nearby networks (channel setting, automatic first), check the internet plan and the line, check the router's age and software. It covers warning signs ("speed booster" pop-ups, remote-access callers, gift-card requests) and what a remote session cannot do.
+- Brand-neutral copy: no brand names, so no brand disclaimer is needed. The post carries the never-call-first statement, the $100 CAD note, the US price and phone notes, the hours and the Pacific Time wording.
+- Linked from the blog index (new card above the drops card, plus JSON-LD), from the drops post ("Check 7" follow-on sentence), from the Wi-Fi & router hub's "Weak or slow Wi-Fi" card, and added to `sitemap.xml`.
+- Target keywords (CA + US): Wi-Fi slow at night, internet slow in the evening, Wi-Fi slow after dinner, why is my internet slow at night, evening internet speed, neighbours' Wi-Fi slow down.
+- `scripts/seo_audit.py`: 0 errors, 119 warnings (no new warnings).
+- Owner TODO (HTML comment in the post): confirm the remote tool used and accepted payment methods, the same open item as the other home-support posts. No new TODOs.
+
+### Next steps
+1. Owner to merge the open home-support PRs, oldest first, keeping all log entries and sitemap URLs.
+2. Once the data-recovery page is on `main`, link it from the Recycle Bin post and the backup page's limits list.
+3. Once the Shaw page lands, link it from the router hub's ISP list if not already there.
+4. Once the printer-overnight post lands, cross-link it from the printer hub and the offline post (avoid repeating its checklist).

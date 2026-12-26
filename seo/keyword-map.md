@@ -92,6 +92,11 @@ Query rows cover only part of the total, because Google hides rare queries.
 | word / excel unlicensed product | 2 | 639 | 8.9 | `/blog/microsoft-365-unlicensed-product` | Page: 3,904 impressions, 12 clicks. Improve title/description |
 | printer offline | 1 | 715 | 17.8 | `/blog/why-does-my-printer-say-offline` | Page: 1,801 impressions, 1 click |
 
+**Changed 2026-12-26 (measure from late January 2027, compare CTR and position with the rows above):**
+- `/locations/chilliwack` and `/locations/abbotsford`: titles, H1s and intros now lead with "IT services"; new sections for network support, choosing an MSP, and businesses other than clinics and law firms.
+- The iPhone, unlicensed product and printer offline posts: new titles and descriptions, and an early link to home support. The iPhone post also has a new section on transferring after setup.
+- Do not rewrite these five titles again before there are at least 28 days of data.
+
 ## Keyword clusters → target page
 
 Priority: A = build first, B = next, C = later. Status: `todo` / `done (URL)`.

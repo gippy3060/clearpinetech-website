@@ -857,7 +857,7 @@ Separate from the business/MSP SEO work. Scope: `/home-support/` URLs only.
 - No city pages, no PR-backlog files and no `main` changes were touched beyond the three link edits above.
 - Target keywords (CA + US): Wi-Fi parental controls, how to set up parental controls on Wi-Fi, pause internet at bedtime, block websites home router, Screen Time / Family Link help.
 - `scripts/seo_audit.py`: 0 errors.
-- Owner TODO: none added. The page says the remote session is a flat $100 CAD, as the other pages do. Whether setting up parental controls is included in that session is not stated; if the owner wants that confirmed, a TODO comment should be added.
+- Owner confirmed 2026-12-26: setting up parental controls is included in the flat $100 CAD remote session. The page now says so. No TODO remains.
 
 ### Next steps
 1. Owner to merge the open home-support PRs, oldest first (`seo/home-2026-10-07-no-fix`, `remote-tools`, then the 12-10 to 12-25 branches), keeping all log entries and sitemap URLs. Expect a `sitemap.xml` conflict; keep every URL.

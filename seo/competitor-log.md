@@ -68,3 +68,24 @@ Owner confirmed: data is stored in Canada; the response targets and the 5-busine
 ## 2026-12-15 (owner keyword requests)
 
 Added five owner-requested keyword groups to `seo/keyword-map.md` (section 4): Business IT support (done on `/business-it-support`), new clinic setup, new office setup, best MSP in Vancouver / Surrey / New Westminster (city pages, under the existing owner decision), and office network design (`services.html#network-support`). Two checklist posts were proposed for clinic and office setup; not written yet.
+
+## 2026-12-27
+
+**Phrases checked (standard web search):** best MSP Lower Mainland; small business IT support Fraser Valley / Abbotsford / Surrey / Langley; business IT support Vancouver / Surrey pricing; Clearpine Technologies Abbotsford managed IT.
+
+**Findings**
+- Clutch and BBB lists still lead the "best MSP" and local results. Clearpine did not appear in any sampled result, including the search for its own name.
+- Hexafusion advertises $599/month flat for 5 to 12 endpoints plus one server, and a 15-minute first response in Surrey. CyberITEX lists pay-as-you-go remote support at $79 per 30 minutes. Both come from search summaries; competitor sites and Clutch could not be opened from this session.
+- Only the Abbotsford and Chilliwack city pages linked to `/managed-it-services` and `/business-it-support` in their body text. The home page linked to neither.
+
+**Changes in this run**
+- `/locations/surrey`: new title, description, H1 and intro; new "Small business IT support in Surrey" and "How to compare MSPs in Surrey" sections; worked prices and the owner-confirmed response targets. Removed the "rather than a subcontractor" line, because the home page says projects use senior contractors.
+- `/business-it-support`: new title, description and H1; comparison table; warning signs; Lower Mainland city links.
+- Links to both pillar pages added on Burnaby, Langley, Maple Ridge, Mission, New Westminster, North Vancouver and Vancouver. The home page managed IT card now goes to `/managed-it-services`.
+- `sitemap.xml` dates updated for the changed pages. No new prices, response times or "best" claims.
+
+**Owner decisions needed**
+1. Earlier runs of this routine pushed branches (`claude/kind-cray-*`) without pull requests, so their work never reached the site. Decide whether this routine may open a pull request each day, as the other SEO routines do.
+2. Whether Clearpine is listed on Clutch, and whether to ask clients for reviews there and on Google.
+
+**Next:** `/locations/langley`, then `/locations/vancouver`, each with locally specific content.

@@ -97,6 +97,11 @@ Query rows cover only part of the total, because Google hides rare queries.
 - The iPhone, unlicensed product and printer offline posts: new titles and descriptions, and an early link to home support. The iPhone post also has a new section on transferring after setup.
 - Do not rewrite these five titles again before there are at least 28 days of data.
 
+**Changed 2026-12-27 (measure from late January 2027; leave these titles alone until then):**
+- `/locations/surrey`: title, H1 and intro lead with "IT services"; new small-business and MSP-comparison sections.
+- `/business-it-support`: title and H1 now say "Lower Mainland"; new pay-as-you-go vs monthly table, warning signs, and links to every Lower Mainland city page.
+- Seven other city pages and the home page now link to the pillar pages.
+
 ## Keyword clusters → target page
 
 Priority: A = build first, B = next, C = later. Status: `todo` / `done (URL)`.
@@ -108,7 +113,7 @@ Priority: A = build first, B = next, C = later. Status: `todo` / `done (URL)`.
 | business IT support Lower Mainland, business IT support Vancouver, small business IT support BC, IT support for small business | `/business-it-support` (new pillar) **— primary for business / small-business terms** | A | done (`/business-it-support`; draft, owner to confirm TBC items) |
 | best MSP Lower Mainland, top MSP Vancouver, best IT company Lower Mainland | **Owner decision, no page yet.** If built, only as a "how to choose a provider" section on `/managed-it-services`. No "best" claim about Clearpine. | A (decision) | TODO owner |
 | IT company Abbotsford, IT services Abbotsford, managed IT Abbotsford | `/locations/abbotsford` (strengthen; home base) | A | todo |
-| IT support Surrey, managed IT Surrey | `/locations/surrey` (strengthen) | A | todo |
+| IT support Surrey, managed IT Surrey | `/locations/surrey` (strengthen) | A | done 2026-12-27; measure from late January 2027 |
 | IT support Langley, managed IT Langley | `/locations/langley` (strengthen) | A | todo |
 | IT support Chilliwack, managed IT services Chilliwack, managed service provider Chilliwack | `/locations/chilliwack` (strengthen) | A | todo |
 | IT services Vancouver, managed IT Vancouver | `/locations/vancouver` (strengthen) **— primary for "Vancouver" terms**; the pillars link here | A (raised from B) | todo |

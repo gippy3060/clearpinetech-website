@@ -864,3 +864,18 @@ Separate from the business/MSP SEO work. Scope: `/home-support/` URLs only.
 2. Once the Shaw and Samsung/Pixel pages are on `main`, link them from the phone and Wi-Fi hubs.
 3. Once the data-recovery page is on `main`, link it from the backup page and the Recycle Bin post.
 4. Blog idea that does not repeat existing posts: "Why does my computer restart by itself?" (link virus and slow-computer pages; include a Windows update check and a power-supply caution for laptops).
+
+## 2026-12-27
+- Priority items 1–6 are on `main` or in open PRs (Shaw, data recovery, Android phone, printer-overnight, evening Wi-Fi), so this run took the next blog idea from the 12-26 list and repeated none of them.
+- Added `/blog/why-does-my-computer-restart-by-itself` ("Why Does My Computer Restart by Itself? Simple Checks", BlogPosting + Breadcrumb JSON-LD). It starts from what the reader saw before the restart, then covers updates and active hours, heat, power, recent changes, and Reliability history or the Mac problem report. It includes safety advice (swollen battery, burning smell, never open a power supply) and says which cases need a local repair shop instead of a remote session.
+- Sources checked by search: Apple's article on Macs that restarted because of a problem (linked from the post). Windows menu names come from search results and general knowledge, not a live check on a Windows PC; the post says wording can differ.
+- Brand notice (Microsoft, Apple) at top and bottom. Carries the never-call-first statement, $100 CAD, no-fix-no-charge, US price and phone notes, and hours.
+- Linked from the computer-help hub, the slow-computer post and the blog index (list and JSON-LD). Added to `sitemap.xml`; bumped lastmod for those three pages.
+- Target keywords (CA + US): why does my computer restart by itself, computer keeps restarting, laptop restarts on its own, PC randomly restarts, Mac restarted because of a problem.
+- `scripts/seo_audit.py`: 0 errors. No new owner TODOs.
+
+### Next steps
+1. Owner to merge or close the open home-support PRs, oldest first, keeping all log entries and sitemap URLs.
+2. Once the data-recovery page is on `main`, link it from the backup page, the Recycle Bin post and this post.
+3. Blog idea that does not repeat existing posts: "Why is there no sound on my computer?" (check open PRs first).
+4. The iPhone and printer-offline posts were retitled on 2026-12-26; leave those titles alone until late January 2027.

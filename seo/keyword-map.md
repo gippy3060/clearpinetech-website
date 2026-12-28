@@ -102,6 +102,9 @@ Query rows cover only part of the total, because Google hides rare queries.
 - `/business-it-support`: title and H1 now say "Lower Mainland"; new pay-as-you-go vs monthly table, warning signs, and links to every Lower Mainland city page.
 - Seven other city pages and the home page now link to the pillar pages.
 
+**Changed 2026-12-28 (leave this title alone until late January 2027):**
+- `/locations/langley`: title, H1 and intro lead with "IT services"; new small-business and provider-comparison sections, worked prices, and an FAQ on offices under 5 users.
+
 ## Keyword clusters → target page
 
 Priority: A = build first, B = next, C = later. Status: `todo` / `done (URL)`.
@@ -114,7 +117,7 @@ Priority: A = build first, B = next, C = later. Status: `todo` / `done (URL)`.
 | best MSP Lower Mainland, top MSP Vancouver, best IT company Lower Mainland | **Owner decision, no page yet.** If built, only as a "how to choose a provider" section on `/managed-it-services`. No "best" claim about Clearpine. | A (decision) | TODO owner |
 | IT company Abbotsford, IT services Abbotsford, managed IT Abbotsford | `/locations/abbotsford` (strengthen; home base) | A | todo |
 | IT support Surrey, managed IT Surrey | `/locations/surrey` (strengthen) | A | done 2026-12-27; measure from late January 2027 |
-| IT support Langley, managed IT Langley | `/locations/langley` (strengthen) | A | todo |
+| IT support Langley, managed IT Langley | `/locations/langley` (strengthen) | A | done 2026-12-28; measure from late January 2027 |
 | IT support Chilliwack, managed IT services Chilliwack, managed service provider Chilliwack | `/locations/chilliwack` (strengthen) | A | todo |
 | IT services Vancouver, managed IT Vancouver | `/locations/vancouver` (strengthen) **— primary for "Vancouver" terms**; the pillars link here | A (raised from B) | todo |
 | IT support Burnaby, managed IT Burnaby | `/locations/burnaby` (page exists; strengthen) | A | todo |

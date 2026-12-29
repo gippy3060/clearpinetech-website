@@ -95,6 +95,7 @@ Query rows cover only part of the total, because Google hides rare queries.
 **Changed 2026-12-26 (measure from late January 2027, compare CTR and position with the rows above):**
 - `/locations/chilliwack` and `/locations/abbotsford`: titles, H1s and intros now lead with "IT services"; new sections for network support, choosing an MSP, and businesses other than clinics and law firms.
 - The iPhone, unlicensed product and printer offline posts: new titles and descriptions, and an early link to home support. The iPhone post also has a new section on transferring after setup.
+- `/locations/langley` (changed 2026-12-28, measure from late January 2027): title, H1 and intro lead with "IT services"; new small-business and provider-comparison sections, worked prices, and an FAQ on offices under 5 users.
 - Do not rewrite these five titles again before there are at least 28 days of data.
 
 ## Keyword clusters → target page
@@ -109,7 +110,7 @@ Priority: A = build first, B = next, C = later. Status: `todo` / `done (URL)`.
 | best MSP Lower Mainland, top MSP Vancouver, best IT company Lower Mainland | **Owner decision, no page yet.** If built, only as a "how to choose a provider" section on `/managed-it-services`. No "best" claim about Clearpine. | A (decision) | TODO owner |
 | IT company Abbotsford, IT services Abbotsford, managed IT Abbotsford | `/locations/abbotsford` (strengthen; home base) | A | todo |
 | IT support Surrey, managed IT Surrey | `/locations/surrey` (strengthen) | A | todo |
-| IT support Langley, managed IT Langley | `/locations/langley` (strengthen) | A | todo |
+| IT support Langley, managed IT Langley | `/locations/langley` | A | strengthened 2026-12-28; measure |
 | IT support Chilliwack, managed IT services Chilliwack, managed service provider Chilliwack | `/locations/chilliwack` (strengthen) | A | todo |
 | IT services Vancouver, managed IT Vancouver | `/locations/vancouver` (strengthen) **— primary for "Vancouver" terms**; the pillars link here | A (raised from B) | todo |
 | IT support Burnaby, managed IT Burnaby | `/locations/burnaby` (page exists; strengthen) | A | todo |

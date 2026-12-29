@@ -967,3 +967,19 @@ Separate from the business/MSP SEO work. Scope: `/home-support/` URLs only.
 2. Once the data-recovery page is on `main`, link it from the backup page, the Recycle Bin post and the restart post.
 3. Blog idea that does not repeat existing posts: "Why won't my computer connect to my Bluetooth headphones or speaker?" (link this post; check open PRs first).
 4. Leave the iPhone and printer-offline post titles alone until late January 2027.
+
+## 2026-12-29
+- Priority items 1–6 are on `main` or in open PRs. New computer setup and data transfer is on the services list but only had one card on the computer-help hub, so this run gave it a page. No open PR title covers it, and people often have new computers to set up after the holidays.
+- Added `/home-support/computer-help/new-computer-setup/` ("New Computer Setup and File Transfer Help", Service + Offer + FAQPage + Breadcrumb JSON-LD). Covers a checklist for the old computer, four ways to move files (PC to PC by drive or cloud, Mac to Mac, PC to Mac), Windows 10 choices, honest limits, erasing the old computer, and six FAQs.
+- Sources: search summaries of Microsoft and Apple support pages (the pages themselves could not be opened from this session). Two facts older guides get wrong: Microsoft has retired its direct PC-to-PC transfer feature, and home-user Windows 10 Extended Security Updates now run to October 12, 2027. Recheck both when this page is next edited. File Explorer steps are from general knowledge, not a live check.
+- Brand notice (Microsoft, Apple) at top and bottom. Carries the never-call-first statement, $100 CAD, no charge if not fixed, US price and phone notes, and hours.
+- Linked from the home-support hub, the computer-help hub, backup help, and the Dell, HP and Lenovo pages. Added to `sitemap.xml`; bumped lastmod for those six pages.
+- Target keywords (CA + US): new computer setup help, help setting up new laptop, transfer files to new computer, move files from old PC to new PC, PC to Mac transfer help, new computer setup for seniors.
+- `scripts/seo_audit.py`: 0 errors.
+- Owner TODO: confirm whether a transfer that runs longer than one sitting is covered by the single $100 CAD session. The page does not promise it.
+
+### Next steps
+1. Owner to merge or close the open home-support PRs, oldest first, keeping all log entries and sitemap URLs.
+2. Link the new page from the Mac, ASUS, Acer and Surface pages when they are next edited.
+3. Blog idea: "Why won't my computer connect to my Bluetooth headphones or speaker?" (link the no-sound post once PR 189 lands).
+4. Leave the iPhone and printer-offline post titles alone until late January 2027.

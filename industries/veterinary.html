@@ -96,7 +96,7 @@
           "name": "Can you support our practice management software and imaging equipment?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "We support all the major veterinary practice management software, along with the computers, network, accounts and backups that it and your digital X-ray, ultrasound and in-house lab equipment depend on. For application-level or equipment-specific issues, the software or equipment vendor remains the right contact, and we work alongside them."
+            "text": "We support the computers, network, accounts and backups that your practice management software, digital X-ray, ultrasound and in-house lab equipment depend on. For application-level or equipment-specific issues, the software or equipment vendor remains the right contact, and we work alongside them."
           }
         },
         {
@@ -117,10 +117,26 @@
         },
         {
           "@type": "Question",
+          "name": "How long does a BC veterinary clinic need to keep electronic records?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The College of Veterinarians of BC's retention page lists medical records and X-rays at seven years. Check the current bylaws with the College for exactly when the period starts and what applies if a practice closes. On the IT side, that means backups and old systems have to stay readable for the whole period, including after you change software."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can our vets work on farm calls without an internet connection?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on your practice software. Some systems have an offline mode that syncs later, and others need a live connection. We can check what yours supports, set up encrypted laptops or tablets, and help you write a simple routine for notes and images taken out of coverage."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "Can you assess our clinic on site?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Our free IT assessment is free with no obligation, and can be done on site at any location within 300 km of Abbotsford, or remotely."
+            "text": "Yes. The free IT assessment has no obligation, and can be done on site at any location within 300 km of Abbotsford, or remotely."
           }
         }
       ]
@@ -215,13 +231,81 @@
           <h3>What veterinary clinics typically need</h3>
           <ul class="checklist">
             <li><strong>A network that carries more than office traffic.</strong> Practice software, digital X-ray, ultrasound, in-house blood analyzers and monitors often share one network with the front desk. We separate clinical equipment from staff and guest devices and document who can reach what.</li>
-            <li><strong>Reliable practice management software.</strong> We support all the major veterinary practice management software. Whether the system is hosted or runs from a server in the back room, it needs working accounts, individual logins, updates scheduled outside appointments and a tested way back if it fails.</li>
-            <li><strong>Imaging and lab data that is not lost.</strong> Radiographs and lab results are large and clinically important. Backups should cover the image archive and equipment workstations, not just the office files, and be test-restored. See <a href="/blog/emr-backup-best-practices-bc-clinics">EMR backup best practices for BC clinics</a>; the same principles apply.</li>
+            <li><strong>Reliable practice management software.</strong> Whether the system is hosted or runs from a server in the back room, it needs working accounts, individual logins, updates scheduled outside appointments and a tested way back if it fails. We look after the network, accounts and backups around it, and the software vendor remains the contact for application issues. <!-- TODO owner: confirm which veterinary practice management systems we have worked with before naming any on this page. --></li>
+            <li><strong>Imaging and lab data that is not lost.</strong> Radiographs and lab results are large and clinically important. Backups should cover the image archive and equipment workstations, not just the office files, and be test-restored. See <a href="/blog/vet-clinic-records-imaging-backup-bc">how to back up veterinary records and imaging</a>.</li>
             <li><strong>Client data kept private.</strong> Client names, addresses, phone numbers, payment details and pet histories are personal information. Encrypted devices, multi-factor authentication and prompt removal of access when staff leave are the basics. See <a href="/blog/pipeda-compliance-clinic-it">PIPEDA and clinic IT</a>.</li>
             <li><strong>Payments, phones and printers.</strong> Card terminals, VoIP phones, label and receipt printers and reminder systems are small items that stop the day when they fail. We support them during business hours.</li>
             <li><strong>Equipment in messy places.</strong> Treatment rooms, kennel areas and surgery can be hard on computers and Wi-Fi. We plan device placement, cabling and access points with the layout of the building in mind.</li>
             <li><strong>Mobile and satellite sites.</strong> Mobile vets and clinics with more than one location need secure remote access and consistent device setup.</li>
             <li><strong>Ransomware readiness.</strong> Patching, endpoint protection, email filtering and an offline or immutable backup copy. See <a href="/blog/five-clinic-security-gaps">five security gaps we see in clinics</a> and <a href="/blog/clinic-cyber-incident-response-bc">cyber incident response for BC clinics</a>.</li>
+          </ul>
+
+          <h3 id="records">What the CVBC's record rules mean for your IT</h3>
+          <p>
+            The College of Veterinarians of BC (CVBC) publishes its own standards for medical records,
+            and several of them come down to how your computers are set up. Check the current wording
+            with the CVBC. These are the points we would plan the technology around:
+          </p>
+          <!-- TODO owner: cvbc.ca could not be opened when this section was written (2026-12-27); the four CVBC points below come from search excerpts of the linked CVBC documents. Open the links and confirm the wording is current before merging. -->
+          <ul class="checklist">
+            <li><strong>Records last longer than computers.</strong> The CVBC's <a href="https://www.cvbc.ca/practice-facilities-homepage/medical-record-retention/" rel="noopener">record retention page</a> lists medical records and X-rays at seven years. Most clinics will replace a server, an X-ray system or their practice software in that time, so every replacement needs a plan for opening the old records, not only storing them.</li>
+            <li><strong>Changes need a trail.</strong> The CVBC's <a href="https://www.cvbc.ca/wp-content/uploads/2020/03/Guide-to-the-Medical-Records-Standards.pdf" rel="noopener">guide to the medical records standard</a> calls for an audit trail in electronic records, so the original entry can still be seen after a correction. Your practice software should keep that trail, but it only means something if each person signs in as themselves.</li>
+            <li><strong>Electronic records need a working backup.</strong> The CVBC's <a href="https://www.cvbc.ca/wp-content/uploads/2020/03/Schedule-D-Accreditation-Standards.pdf" rel="noopener">accreditation standards</a> expect a backup system that allows records to be stored and retrieved if the originals are lost. "Retrieved" is the part to test. Our guide to <a href="/blog/vet-clinic-records-imaging-backup-bc">backing up veterinary records, radiographs and ultrasound</a> covers how.</li>
+            <li><strong>Logs count too.</strong> The CVBC treats X-ray logs as part of the medical record. If your X-ray or controlled drug logs are spreadsheets on one computer, that computer belongs in the backup.</li>
+          </ul>
+
+          <h3 id="imaging">X-ray, ultrasound and lab equipment</h3>
+          <p>
+            The computer beside the X-ray table is often the oldest one in the building and the one
+            nobody wants to touch. It may run a version of Windows the equipment vendor chose years
+            ago, and it may hold the only copy of recent images.
+          </p>
+          <ul class="checklist">
+            <li><strong>Check with the vendor before changing anything.</strong> Updates, antivirus settings and replacement parts on an imaging or analyzer computer should match what the vendor supports, with a way to go back if the equipment stops being detected.</li>
+            <li><strong>Isolate what can't be updated.</strong> If an older computer has to stay because the equipment depends on it, we would put it on its own part of the network, block general web browsing and email on it, and set a date to replace it.</li>
+            <li><strong>Watch the link to the patient file.</strong> Images and lab results should arrive under the right animal without retyping. When the link breaks, results pile up on the device, so someone should be alerted before the end of the day.</li>
+            <li><strong>Give outside specialists proper access.</strong> If you send images to a radiologist or a referral hospital, use the vendor's sharing tool or a secure link with named accounts, not a personal email address.</li>
+          </ul>
+
+          <h3 id="accounts">Vets, technicians, relief staff and shared computers</h3>
+          <p>
+            Treatment-room computers are used by whoever is closest, often with one hand on a patient.
+            If signing in is slow, people will share a login, so the setup has to be quick as well as
+            secure.
+          </p>
+          <ul class="checklist">
+            <li>Everyone has their own practice-software login, with a fast way to switch users and a short idle lock.</li>
+            <li>Permissions follow the job: refunds, price changes, controlled drug entries and data exports are limited to the people who need them.</li>
+            <li>Relief vets, students and temporary staff get an account with an end date, closed on their last day.</li>
+            <li>Supplier, lab and pharmacy ordering passwords live in a shared vault, not on a note by the phone. See <a href="/blog/password-manager-clinic-law-firm-bc">password managers for clinics and law firms</a>.</li>
+            <li>Patient photos and messages to pet owners stay off personal camera rolls. Our <a href="/blog/byod-policy-clinic-law-firm-bc">guide to personal phones at work</a> includes a policy outline.</li>
+          </ul>
+
+          <h3 id="farm-calls">Farm calls and mobile practice in the Fraser Valley</h3>
+          <p>
+            Mixed and large-animal vets around Abbotsford, Chilliwack, Agassiz and Langley do much of
+            their work in barns and trucks, where mobile coverage can be patchy. Two things matter
+            most: being able to write the record at the farm, and not losing it on the way back.
+          </p>
+          <ul class="checklist">
+            <li><strong>Ask whether your software works offline.</strong> Some cloud systems need a live connection. If yours does, agree on a fallback for taking notes and a rule for entering them the same day.</li>
+            <li><strong>Encrypt and manage every device in the truck.</strong> A stolen laptop or tablet should be locked, wiped remotely and replaced without exposing client records.</li>
+            <li><strong>Sync before the next call.</strong> Portable X-ray and ultrasound units can hold studies until they are back on the clinic network. Make the transfer a daily step, and check that it finished.</li>
+            <li><strong>Plan for the clinic's own connection.</strong> Rural sites may have few internet options. A cellular backup line and overnight backups help. Our <a href="/locations/abbotsford">Abbotsford</a> and <a href="/locations/chilliwack">Chilliwack</a> pages cover this in more detail.</li>
+          </ul>
+
+          <h3 id="downtime">When the system goes down with an animal on the table</h3>
+          <p>
+            Every clinic should be able to keep treating patients for a few hours without its computers.
+            A one-page plan, printed and kept at the front desk and in the treatment area, is enough:
+          </p>
+          <ul class="checklist">
+            <li>A printed list of today's appointments, surgeries and hospitalized patients, refreshed each morning</li>
+            <li>Blank paper treatment sheets, consent forms and invoices, plus who enters them afterwards</li>
+            <li>Which equipment still works without the network, and where its results wait</li>
+            <li>How to take payment if the card terminal is offline</li>
+            <li>Phone numbers for your IT provider, software vendor, equipment vendor and internet provider</li>
+            <li>For overnight or emergency care, who to call outside business hours. After-hours support is billed separately under our agreement, so decide this before you need it.</li>
           </ul>
 
           <h3>What managed IT costs</h3>
@@ -231,6 +315,20 @@
             after-hours support and on-site visits are billed separately. On-site visits are free if
             the problem cannot be fixed remotely. Custom billing is available for fewer than 5 users. See <a href="/blog/veterinary-clinic-it-support-cost-bc">example budgets for veterinary clinics</a>.
           </p>
+
+          <h3 id="ask-provider">Questions to ask any IT provider about your veterinary clinic</h3>
+          <p>
+            Whoever you choose, ask these before you sign. A good provider will answer them plainly.
+            Our <a href="/free-it-assessment">free IT assessment</a> covers the same ground for your clinic.
+          </p>
+          <ul class="checklist">
+            <li><strong>Have you worked with our practice software and imaging vendors?</strong> Ask how they check vendor requirements before they change a workstation, server or imaging computer.</li>
+            <li><strong>Where are our radiographs, ultrasound images and lab results stored, and how are they backed up?</strong> A good answer names every location, including equipment workstations and in-house analyzers, not only the practice-management database.</li>
+            <li><strong>How is each person given their own login, and how is access removed when someone leaves?</strong> Ask what happens to a vet tech's or relief vet's access on their last day.</li>
+            <li><strong>What does the monthly price include?</strong> Under our managed IT agreement, Microsoft 365 licences, after-hours support and on-site visits are billed separately, and on-site visits are free if the problem cannot be fixed remotely. Custom billing is available for fewer than 5 users.</li>
+            <li><strong>What happens when the internet goes down?</strong> Ask which systems keep working, how card terminals are handled and who answers the phone line.</li>
+            <li><strong>How do you test a restore?</strong> Ask for a real restore of one patient record or one image, not only confirmation that the backup job ran.</li>
+          </ul>
 
           <h3>How we work with veterinary clinics</h3>
           <ul class="checklist">
@@ -265,13 +363,17 @@
 <h3>How much does managed IT support cost for a veterinary clinic?</h3>
 <p>Our managed IT support is $95 per user per month, with a minimum of 5 users and a 1-year agreement. It is delivered remotely during business hours. Microsoft 365 licences, after-hours support and on-site visits are billed separately, although on-site visits are free if the problem cannot be fixed remotely. Custom billing is available for fewer than 5 users.</p>
 <h3>Can you support our practice management software and imaging equipment?</h3>
-<p>We support all the major veterinary practice management software, along with the computers, network, accounts and backups that it and your digital X-ray, ultrasound and in-house lab equipment depend on. For application-level or equipment-specific issues, the software or equipment vendor remains the right contact, and we work alongside them.</p>
+<p>We support the computers, network, accounts and backups that your practice management software, digital X-ray, ultrasound and in-house lab equipment depend on. For application-level or equipment-specific issues, the software or equipment vendor remains the right contact, and we work alongside them. For how to back up records and images, see <a href="/blog/vet-clinic-records-imaging-backup-bc">backing up veterinary records, radiographs and ultrasound</a>.</p>
 <h3>Do you provide after-hours support for emergency clinics?</h3>
 <p>After-hours support is available but billed separately from the standard plan, which is delivered remotely during business hours. Contact us to discuss what your clinic needs.</p>
 <h3>Does BC privacy law apply to a veterinary clinic's client records?</h3>
 <p>Client contact details and payment information are personal information, and private businesses in BC are generally subject to the Personal Information Protection Act (PIPA). The College of Veterinarians of BC and your own advisors can confirm what applies to your clinic. We help put technical safeguards in place and document them.</p>
+<h3>How long does a BC veterinary clinic need to keep electronic records?</h3>
+<p>The College of Veterinarians of BC's retention page lists medical records and X-rays at seven years. Check the current bylaws with the College for exactly when the period starts and what applies if a practice closes. On the IT side, that means backups and old systems have to stay readable for the whole period, including after you change software.</p>
+<h3>Can our vets work on farm calls without an internet connection?</h3>
+<p>It depends on your practice software. Some systems have an offline mode that syncs later, and others need a live connection. We can check what yours supports, set up encrypted laptops or tablets, and help you write a simple routine for notes and images taken out of coverage.</p>
 <h3>Can you assess our clinic on site?</h3>
-<p>Yes. Our free IT assessment is free with no obligation, and can be done on site at any location within 300 km of Abbotsford, or remotely.</p>
+<p>Yes. The free IT assessment has no obligation, and can be done on site at any location within 300 km of Abbotsford, or remotely.</p>
 
     </div>
   </section>

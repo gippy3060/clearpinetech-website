@@ -848,3 +848,34 @@ Separate from the business/MSP SEO work. Scope: `/home-support/` URLs only.
 2. Once the data-recovery page is on `main`, link it from the backup page's limits list and from the Recycle Bin post.
 3. Add `/home-support/backup-help/` to the footer lists on the hub and computer-help once the owner confirms the remote-tool and backup-fee questions.
 4. Blog idea that does not repeat existing posts: "Why does my Wi-Fi slow down only in the evening?" (link the drops post and the router pages).
+
+## 2026-12-26
+- Checked the backlog first. Priority items 1–6 are on `main` (hub, printer, Wi-Fi, seniors, computer, virus, email, phone/TV/extender/camera, brand pages, most blog posts). Open unmerged home-support branches already cover: Shaw Wi-Fi page, data recovery page, Android phone and Samsung/Pixel pages, printer-overnight post, evening Wi-Fi post and a backup/router-safety set. I did not repeat any of them. The iPhone page already covers iPad, so no separate iPad page was added.
+- Gap found: Wi-Fi parental controls is in the service list but had no answer page. Added `/blog/how-to-set-up-wifi-parental-controls` ("Wi-Fi Parental Controls at Home: Simple Setup"). It explains the three places the settings can live (device, internet company account, router), which to pick, a five-step setup, gaps to watch (mobile data bypasses Wi-Fi rules, guest networks, browsers/VPNs, settings lost on router replacement), and a warning about calls and pop-ups claiming to be from the internet company.
+- Brand notice: names Apple, Google and Microsoft (Screen Time, Family Link, Family Safety) and carries the disclaimer at top and bottom. Internet companies are named only generically ("your internet company"). Never-call-first statement, $100 CAD note, US price and phone notes, hours with Pacific Time wording and the Canada and US footer all carried over from the Wi-Fi-upstairs post.
+- Linked from the blog index (top of list), the Wi-Fi & router hub (after the slow-Wi-Fi paragraph) and `sitemap.xml`.
+- No city pages, no PR-backlog files and no `main` changes were touched beyond the three link edits above.
+- Target keywords (CA + US): Wi-Fi parental controls, how to set up parental controls on Wi-Fi, pause internet at bedtime, block websites home router, Screen Time / Family Link help.
+- `scripts/seo_audit.py`: 0 errors.
+- Owner confirmed 2026-12-26: setting up parental controls is included in the flat $100 CAD remote session. The page now says so. No TODO remains.
+
+### Next steps
+1. Owner to merge the open home-support PRs, oldest first (`seo/home-2026-10-07-no-fix`, `remote-tools`, then the 12-10 to 12-25 branches), keeping all log entries and sitemap URLs. Expect a `sitemap.xml` conflict; keep every URL.
+2. Once the Shaw and Samsung/Pixel pages are on `main`, link them from the phone and Wi-Fi hubs.
+3. Once the data-recovery page is on `main`, link it from the backup page and the Recycle Bin post.
+4. Blog idea that does not repeat existing posts: "Why does my computer restart by itself?" (link virus and slow-computer pages; include a Windows update check and a power-supply caution for laptops).
+
+## 2026-12-27
+- Priority items 1–6 are on `main` or in open PRs (Shaw, data recovery, Android phone, printer-overnight, evening Wi-Fi), so this run took the next blog idea from the 12-26 list and repeated none of them.
+- Added `/blog/why-does-my-computer-restart-by-itself` ("Why Does My Computer Restart by Itself? Simple Checks", BlogPosting + Breadcrumb JSON-LD). It starts from what the reader saw before the restart, then covers updates and active hours, heat, power, recent changes, and Reliability history or the Mac problem report. It includes safety advice (swollen battery, burning smell, never open a power supply) and says which cases need a local repair shop instead of a remote session.
+- Sources checked by search: Apple's article on Macs that restarted because of a problem (linked from the post). Windows menu names come from search results and general knowledge, not a live check on a Windows PC; the post says wording can differ.
+- Brand notice (Microsoft, Apple) at top and bottom. Carries the never-call-first statement, $100 CAD, no-fix-no-charge, US price and phone notes, and hours.
+- Linked from the computer-help hub, the slow-computer post and the blog index (list and JSON-LD). Added to `sitemap.xml`; bumped lastmod for those three pages.
+- Target keywords (CA + US): why does my computer restart by itself, computer keeps restarting, laptop restarts on its own, PC randomly restarts, Mac restarted because of a problem.
+- `scripts/seo_audit.py`: 0 errors. No new owner TODOs.
+
+### Next steps
+1. Owner to merge or close the open home-support PRs, oldest first, keeping all log entries and sitemap URLs.
+2. Once the data-recovery page is on `main`, link it from the backup page, the Recycle Bin post and this post.
+3. Blog idea that does not repeat existing posts: "Why is there no sound on my computer?" (check open PRs first).
+4. The iPhone and printer-offline posts were retitled on 2026-12-26; leave those titles alone until late January 2027.

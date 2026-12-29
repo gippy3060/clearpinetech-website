@@ -117,6 +117,22 @@
         },
         {
           "@type": "Question",
+          "name": "How long do physiotherapy records need to be kept in BC?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The College of Health and Care Professionals of BC practice standard on records calls for a complete patient record to be kept for at least 16 years from the last encounter, or 16 years from the patient reaching the age of majority, whichever is later. Confirm with the college how it applies to your clinic. For IT, it means keeping old charts readable after you change software, and not relying on a short-term backup as your archive."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who should know our ICBC portal PIN?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only the staff who need it to submit invoices and reports. The PIN belongs to the clinic's vendor account and not to one person, so store it in a business password manager and reset it when someone who knew it leaves. ICBC also resets PINs on its own schedule, so decide who is responsible for updating it."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "Our physiotherapy clinic takes card payments at the front desk. What should we check?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -240,12 +256,75 @@
             charting or booking, see <a href="/blog/counsellor-home-office-security-bc">securing a counsellor's home office</a>, which applies to other practitioners too.
           </p>
 
-          <h3>Downtime planning</h3>
+          <h3 id="records">Patient records: 16 years, and who holds them</h3>
+          <!-- TODO owner: chcpbc.org could not be opened when this was written (read as search excerpts only). Open the two linked CHCPBC pages and confirm the 16-year retention wording, the 30-business-day notice and that both apply to physical therapists, before merging. -->
           <p>
-            Even a good platform can be unavailable for an hour or a morning. Decide in advance what
-            the front desk does: a printed or offline copy of the day's schedule, paper note templates,
-            and a way to take payment. Our <a href="/blog/clinic-cyber-incident-response-bc">cyber incident response guide for BC clinics</a>
-            covers the downtime section in more detail.
+            BC physiotherapists have been regulated by the College of Health and Care Professionals of BC
+            (CHCPBC) since June 2024. Its <a href="https://chcpbc.org/wp-content/uploads/2026/05/Practice-Standard-Records.pdf" rel="noopener">practice standard on records</a>
+            calls for a complete patient record to be kept for at least 16 years from the last encounter, or
+            16 years from the patient reaching the age of majority, whichever is later. The college's
+            <a href="https://chcpbc.org/2026/06/18/incorporating-new-records-requirements-into-your-practice/" rel="noopener">notes on the 2026 records requirements</a>
+            also say to tell it within 30 business days when records move to a new location. Check with the
+            college how these apply to you. On the IT side, they raise a few practical questions:
+          </p>
+          <ul class="checklist">
+            <li><strong>Who holds the charts when an associate leaves?</strong> Many physiotherapists work under contract in someone else's clinic. Put in writing who keeps the records and how a former associate can get to them if they need to. Then close the login on the last day without deleting the charts attached to it.</li>
+            <li><strong>What happens if you change platforms?</strong> Cancelling a subscription can end your access to old charts. Get a complete export, open a sample of it, and decide where it will live before you cancel. See <a href="/blog/switching-practice-software-bc">switching practice software without losing records</a>.</li>
+            <li><strong>Where are the older records?</strong> Scanned paper charts, a retired server or a former owner's external drive may still be inside the retention period. List each location, then move the files somewhere encrypted and backed up.</li>
+            <li><strong>Is your backup being used as an archive?</strong> A backup with 30 or 90 days of history helps you recover from a mistake or an attack. It does not keep a chart for 16 years, so plan the two separately.</li>
+          </ul>
+
+          <h3 id="claim-portals">ICBC and WorkSafeBC portal access</h3>
+          <!-- TODO owner: partners.icbc.com and worksafebc.com could not be opened when this was written (read as search excerpts only). Confirm the ICBC PIN details and the WorkSafeBC service name before merging. -->
+          <p>
+            Claim portals are easy to miss in an access review because they sit outside your booking
+            platform. ICBC's Health Care Provider Portal uses a vendor number and a PIN that belongs to
+            the vendor account, not to one person. ICBC's
+            <a href="https://www.icbc.com/policies/health-care-business-partner-terms" rel="noopener">business partner terms</a>
+            limit the PIN to staff who have a legitimate need to use it. That makes it a shared secret,
+            and it needs more care than a personal login.
+          </p>
+          <ul class="checklist">
+            <li><strong>Keep the PIN in a business password manager,</strong> shared only with the people who submit invoices and reports. A note taped to the front-desk monitor is visible to patients. Our <a href="/blog/password-manager-clinic-law-firm-bc">password manager guide</a> covers shared folders.</li>
+            <li><strong>Reset it when someone who knew it leaves.</strong> Disabling their email and booking account does not change the PIN.</li>
+            <li><strong>Put the scheduled resets in the calendar.</strong> ICBC says it <a href="https://partners.icbc.com/vendor-portal-managing-your-pin" rel="noopener">resets all PINs twice a year, in April and October</a>. Decide who handles it so invoicing does not stall.</li>
+            <li><strong>List your WorkSafeBC accounts too.</strong> Depending on how you bill, that could be My Provider Services, Teleplan or a separate portal for direct referrals. Record who has access to each, and check the list when staff change.</li>
+            <li><strong>Watch for look-alike emails.</strong> Open claim portals from a saved bookmark, not from a link in a message about an unpaid invoice.</li>
+          </ul>
+
+          <h3 id="movement-video">Gait videos and progress photos</h3>
+          <p>
+            A short video of someone walking, squatting or lifting is useful in treatment, and it is often
+            filmed on whichever phone is closest. The clip may then upload to a personal photo account
+            that the clinic cannot see or clear.
+          </p>
+          <ul class="checklist">
+            <li>Film on a clinic-managed tablet or phone, inside your charting app if it supports that</li>
+            <li>Turn off automatic photo backup to personal accounts on any device used for patient images</li>
+            <li>Move clips to the patient's chart the same day, then delete them from the device, including its recently deleted folder</li>
+            <li>Check your platform's file size and storage limits, so staff are not pushed into texting or emailing large files</li>
+          </ul>
+          <p>
+            If practitioners use their own phones for any clinic work, write the rules down first. Our
+            <a href="/blog/byod-policy-clinic-law-firm-bc">guide to personal device policies</a> has a one-page outline.
+            Patient consent for filming is a clinical and privacy question for you and your college.
+          </p>
+
+          <h3 id="downtime">Downtime planning</h3>
+          <p>
+            Even a good platform can be unavailable for an hour or a morning, and a physio clinic may have
+            several patients arriving every half hour. Keep a one-page plan at the front desk that covers:
+          </p>
+          <ul class="checklist">
+            <li>Where to find today's schedule and phone numbers, such as a copy printed or saved securely each morning</li>
+            <li>Paper note templates, and who enters the notes afterwards</li>
+            <li>How to get online if the internet line fails, for example a clinic phone hotspot that has been tested</li>
+            <li>How to take payment, and which claims can wait until the system is back</li>
+            <li>Who to call, in order: IT support, the platform vendor and the internet provider</li>
+          </ul>
+          <p>
+            If the cause might be an attack and not a simple fault, follow our
+            <a href="/blog/clinic-cyber-incident-response-bc">cyber incident response guide for BC clinics</a>.
           </p>
 
           <h3>What managed IT costs</h3>
@@ -296,6 +375,10 @@
 <p>Where your booking or patient platform offers its own secure sharing, use that rather than ordinary email attachments. Whatever you use, the account that sends files should have multi-factor authentication, and files should not be kept in personal downloads folders. We help set up the accounts and devices; the choice of tool and what is shared with whom is a decision for your clinic.</p>
 <h3>Can you help keep ICBC and WorkSafeBC claim paperwork secure?</h3>
 <p>We can help with where that paperwork is stored and how it is backed up: in your clinic system or a controlled, backed-up location, not in email or on a personal device. We do not handle claims or give advice on claim procedures. Your insurer, the claims bodies and your regulatory college set those rules.</p>
+<h3>How long do physiotherapy records need to be kept in BC?</h3>
+<p>The College of Health and Care Professionals of BC practice standard on records calls for a complete patient record to be kept for at least 16 years from the last encounter, or 16 years from the patient reaching the age of majority, whichever is later. Confirm with the college how it applies to your clinic. For IT, it means keeping old charts readable after you change software, and not relying on a short-term backup as your archive.</p>
+<h3>Who should know our ICBC portal PIN?</h3>
+<p>Only the staff who need it to submit invoices and reports. The PIN belongs to the clinic's vendor account and not to one person, so store it in a business password manager and reset it when someone who knew it leaves. ICBC also resets PINs on its own schedule, so decide who is responsible for updating it.</p>
 <h3>Our physiotherapy clinic takes card payments at the front desk. What should we check?</h3>
 <p>Keep card terminals on their own part of the network, away from general-purpose computers, and follow your payment provider's set-up and update rules. Card numbers should never be written down or emailed. We help with the network, accounts and devices around the terminal.</p>
 <h3>Can you assess our clinic on site?</h3>

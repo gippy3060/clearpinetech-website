@@ -725,6 +725,19 @@ Separate from the business/MSP SEO work. Scope: `/home-support/` URLs only.
 2. `ring` / `arlo` / `google-nest` cross-link on the Netgear page (Smart home and cameras).
 3. Housekeeping: add Acer to HP and Lenovo related links; add ASUS to TP-Link and Netgear related links; clear remaining stale lastmod warnings when those pages next change.
 
+## 2026-12-13
+- Added home-user blog post `/blog/why-does-my-printer-go-offline-overnight` ("Why Does My Printer Go Offline Overnight?", about 1,100 words, BlogPosting + Breadcrumb JSON-LD). It covers the overnight pattern: printer power-saving or Hibernate/Energy Saver modes, changing network addresses (reserved address / DHCP reservation, flagged as a remote-session job), overnight router restarts or power cuts, sleeping computers, weak signal, a three-night timer test and a morning checklist. It links to the general offline post and to the Lexmark, Xerox and Brother pages; it deliberately avoids model-specific menu paths.
+- Brand disclaimer (Lexmark, Xerox, Brother, Microsoft, Apple) at top and bottom; never-call-first statement, CAD price note, US phone note and hours included.
+- Wired in: blog index (list and JSON-LD), `sitemap.xml`, and a new "if it goes offline only overnight" link on the printer hub.
+- `scripts/seo_audit.py`: 0 errors (31 warnings, all pre-existing).
+- Target keywords (CA + US): printer offline overnight, printer goes offline at night, printer offline every morning, printer sleep mode offline, printer address changed after restart, printer reserved IP help.
+
+### Next steps
+1. Merge the open branches (#126 Samsung TV, #130 Sony TV, #132 D-Link) when the owner reviews them; keep all log entries on merge.
+2. Blog: "Do I have to pay to activate my Roku?", "Why is my TV talking to me?" (Samsung/LG/Sony/Roku audio guides; link the TV brand pages).
+3. Housekeeping: add Acer to HP and Lenovo related links; add ASUS to TP-Link and Netgear related links; consider an Arlo link on the Netgear page; Shaw brand page is still missing (hub only).
+4. Owner TODOs still open site-wide: remote tool names for phones and TVs, French support and Chromebook support, two-session wording.
+
 ## 2026-12-14
 - Added home-user blog post `/blog/why-is-my-tv-talking-to-me` ("Why Is My TV Talking to Me? How to Turn It Off", about 1,000 words, BlogPosting + Breadcrumb JSON-LD). It explains the two spoken features that cause the problem and how they differ: the menu voice (screen reader: Samsung Voice Guide, LG Audio Guidance, Sony TalkBack or Screen reader, Roku's spoken-menu setting) and audio description (a separate setting, also inside some apps). It gives six plain steps to turn them off, says a cable or satellite box has its own talking setting, explains that a talking menu is not a virus, and warns about "your TV is hacked" scam calls with CAFC and FTC links. Brand names are named in a disclaimer at top and bottom, with the never-call-first statement, CAD price note, US phone note and hours.
 - Linked from the smart TV hub (new "Is your TV reading the menus out loud?" line above "By brand"), and the post links to the Samsung, LG, Sony and Roku pages. Added to the blog index (list and JSON-LD) and `sitemap.xml`. Bumped lastmod for the blog index and the smart TV hub (clears a stale-lastmod warning on the hub).

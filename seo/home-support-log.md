@@ -952,3 +952,18 @@ Separate from the business/MSP SEO work. Scope: `/home-support/` URLs only.
 2. Once the data-recovery page is on `main`, link it from the backup page, the Recycle Bin post and this post.
 3. Blog idea that does not repeat existing posts: "Why is there no sound on my computer?" (check open PRs first).
 4. The iPhone and printer-offline posts were retitled on 2026-12-26; leave those titles alone until late January 2027.
+
+## 2026-12-28
+- Priority items 1–6 are on `main` or in open PRs, so this run took the blog idea from the 12-27 list. No branch that could be compared with `main` touches a sound page, and no page on `main` answered this for computers.
+- Added `/blog/why-is-there-no-sound-on-my-computer` ("Why Is There No Sound on My Computer? Simple Checks", BlogPosting + Breadcrumb JSON-LD). It first separates one silent program from a silent computer, then covers mute, the wrong output device, restart, the Get Help audio troubleshooter, updates and drivers. It also has a microphone section for calls, a headphone test for a broken speaker, a warning about "driver updater" downloads, and what needs a repair shop.
+- Sources: search summaries of Microsoft's "Fix sound or audio problems in Windows" and Apple's "If you can't hear sound from your Mac speakers" (both linked in the post). The microphone, browser-tab and keyboard steps are from general knowledge. No menu names were checked on a live Windows PC or Mac; the post says wording can differ.
+- Brand notice (Microsoft, Apple) at top and bottom. Carries the never-call-first statement, $100 CAD, no charge if not fixed, US price and phone notes, and hours.
+- Linked from the computer-help hub and the blog index (list and JSON-LD). Added to `sitemap.xml`; bumped lastmod for those two pages.
+- Target keywords (CA + US): why is there no sound on my computer, no sound on laptop, computer speakers not working, no sound Windows 11, no sound on Mac, microphone not working on calls.
+- `scripts/seo_audit.py`: 0 errors. No new owner TODOs.
+
+### Next steps
+1. Owner to merge or close the open home-support PRs, oldest first, keeping all log entries and sitemap URLs.
+2. Once the data-recovery page is on `main`, link it from the backup page, the Recycle Bin post and the restart post.
+3. Blog idea that does not repeat existing posts: "Why won't my computer connect to my Bluetooth headphones or speaker?" (link this post; check open PRs first).
+4. Leave the iPhone and printer-offline post titles alone until late January 2027.

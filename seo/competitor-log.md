@@ -68,3 +68,44 @@ Owner confirmed: data is stored in Canada; the response targets and the 5-busine
 ## 2026-12-15 (owner keyword requests)
 
 Added five owner-requested keyword groups to `seo/keyword-map.md` (section 4): Business IT support (done on `/business-it-support`), new clinic setup, new office setup, best MSP in Vancouver / Surrey / New Westminster (city pages, under the existing owner decision), and office network design (`services.html#network-support`). Two checklist posts were proposed for clinic and office setup; not written yet.
+
+## 2026-12-28
+
+**Phrases checked (standard web search):** best MSP Lower Mainland; business IT support Lower Mainland; small business IT support Fraser Valley; IT support Langley; Clearpine Technologies Abbotsford managed IT.
+
+**Findings**
+- Clutch lists still fill most "best MSP" results. Clearpine did not appear in any sampled result, including the search for its own name. The live site responds normally, so this points to missing directory listings and links; this search tool is not Google, so it is not proof of a Google problem.
+- Langley results: Clutch, the Langley Chamber directory, Raxxos, Smartt, Cloud9, Coleman, Integrity Tech ($80/user/month, 30-minute response, self-reported) and Katcom (new name).
+- The Langley page led with clinics and law offices and had no section for other small businesses.
+
+**Changes in this run**
+- `/locations/langley`: new title, description, H1 and intro; new "Small business IT support in Langley" and "Choosing an IT company in Langley" sections; worked prices, owner-confirmed response targets, and an FAQ on offices under 5 users (page and JSON-LD).
+- The 2026-12-27 work (`/business-it-support` rewrite, first Surrey rewrite, pillar links on other city pages) was left out when this was merged and is still on `claude/kind-cray-avzcd5`.
+- No new prices, response times or "best" claims.
+
+**Not on the site:** the 2026-12-16 to 2026-12-26 runs only changed log files and sit on separate `claude/kind-cray-*` branches. They are not merged here.
+
+**Owner decisions needed**
+1. Merge this branch, and decide whether this routine may open a pull request each day.
+2. List Clearpine on Clutch and the Langley and Abbotsford chamber directories, and ask clients for reviews.
+
+**Next:** `/locations/vancouver`, then `/locations/burnaby`.
+
+## 2026-12-29
+
+**Phrases checked (standard web search):** best MSP Lower Mainland; small business IT support Surrey / Langley / Abbotsford; business IT support Vancouver / Fraser Valley; managed IT services Surrey; and our own name, "Clearpine Technologies Abbotsford managed IT".
+
+**Findings**
+- Clutch, BBB and Yellow Pages listings still fill most results for "best MSP" and small-business phrases.
+- Clearpine did not appear in the results, including the search for our own name. This is a sampled search tool, not Google rank data.
+- Names not yet in the keyword map: Modality Technology Partners (Abbotsford; construction, manufacturing, professional services), CanComCo (Abbotsford), Technikel Solutions (North Vancouver, serves to the Fraser Valley), Happier IT (Surrey, co-managed), Transparent (Surrey landing page, flat rate), INFEDO (Vancouver and Fraser Valley).
+
+**Changes in this run**
+- `/locations/surrey`: new title, description, H1 and intro; new sections on small business IT support and comparing Surrey MSPs; price examples for 8 and 20 users; two FAQs, also in the schema. Uses only prices and response targets the owner already confirmed. No "best" claim about Clearpine.
+- `/business-it-support`: link to the Surrey page.
+
+**Next:** `/locations/burnaby` (Langley was done on 2026-12-28).
+
+**Owner:** claim or create listings on Clutch, BBB and Yellow Pages, and ask clients for reviews. These sites own the "best MSP" results.
+
+**Limits:** Clutch could not be opened directly (blocked by the session's network settings), so whether Clearpine has a listing there is unconfirmed.

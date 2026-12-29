@@ -108,7 +108,15 @@
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu">☰</button>
     <nav class="site-nav" id="site-nav" aria-label="Primary">
       <ul>
-        <li><a href="/services">Services</a></li>
+        <li class="has-dropdown">
+          <a href="/services">Services</a>
+          <ul class="submenu">
+            <li><a href="/services">All services</a></li>
+            <li><a href="/managed-it-services">Managed IT services</a></li>
+            <li><a href="/business-it-support">Business IT support</a></li>
+            <li><a href="/blog/how-to-choose-managed-it-provider-bc">How to choose a provider</a></li>
+          </ul>
+        </li>
         <li><a href="/home-support/">Home support</a></li>
         <li><a href="/industries">Industries</a></li>
         <li><a href="/projects">Case studies</a></li>
@@ -155,7 +163,7 @@
       </div>
       <div class="grid grid-3">
         <article class="card"><h3>New router setup</h3><p>Connecting a new router or modem, naming your network, setting a strong password and reconnecting your devices.</p></article>
-        <article class="card"><h3>Weak or slow Wi-Fi</h3><p>Dead spots, slow speeds in some rooms and drops in the evening. We check placement, channels and settings.</p></article>
+        <article class="card"><h3>Weak or slow Wi-Fi</h3><p>Dead spots, slow speeds in some rooms and drops in the evening. We check placement, channels and settings. Read <a href="/blog/why-does-my-wifi-keep-dropping">Why Does My Wi-Fi Keep Dropping?</a></p></article>
         <article class="card"><h3>Mesh and extenders</h3><p>Setting up mesh systems and range extenders, and fixing ones that lose their link or won't pair. See <a href="/home-support/wifi-extender-setup/">Wi-Fi extender and mesh setup</a>.</p></article>
         <article class="card"><h3>Is my router out of date?</h3><p>How to check whether your router still gets security updates, and what to change today. Read <a href="/blog/is-my-old-router-still-safe">Is My Old Router Still Safe?</a></p></article>
         <article class="card"><h3>Passwords and names</h3><p>Changing your Wi-Fi name and password, and reconnecting TVs, phones, printers and smart devices afterwards.</p></article>
@@ -180,7 +188,7 @@
         <article class="card"><h3>Linksys</h3><p>Velop mesh and classic routers, including red or yellow node lights and Linksys app sign-in problems. <a href="/home-support/wifi-router-help/linksys/">Independent help with your Linksys</a>.</p></article>
         <article class="card"><h3>Eero</h3><p>Eero mesh, set up and managed only in the eero app, with sign-in codes by text or email. <a href="/home-support/wifi-router-help/eero/">Independent help with your eero</a>.</p></article>
         <article class="card"><h3>Google Nest Wifi</h3><p>Nest Wifi, Nest Wifi Pro and Google Wifi, set up and managed in the Google Home app, including yellow lights and weak rooms. <a href="/home-support/wifi-router-help/google-nest-wifi/">Independent help with your Google Nest Wifi</a>.</p></article>
-        <article class="card"><h3>Rogers, Bell, Telus, Shaw, Videotron (Canada)</h3><p>Provider-supplied modem/router combinations: Wi-Fi name, password, and bridging to your own router. <a href="/home-support/wifi-router-help/rogers/">Independent help with Rogers Wi-Fi</a> <a href="/home-support/wifi-router-help/telus/">Independent help with Telus Wi-Fi</a> <a href="/home-support/wifi-router-help/bell/">Independent help with Bell Wi-Fi</a> <a href="/home-support/wifi-router-help/videotron/">Independent help with Videotron Wi-Fi</a>.</p></article>
+        <article class="card"><h3>Rogers, Bell, Telus, Shaw, Videotron (Canada)</h3><p>Provider-supplied modem/router combinations: Wi-Fi name, password, and bridging to your own router. <a href="/home-support/wifi-router-help/rogers/">Independent help with Rogers Wi-Fi</a> <a href="/home-support/wifi-router-help/telus/">Independent help with Telus Wi-Fi</a> <a href="/home-support/wifi-router-help/bell/">Independent help with Bell Wi-Fi</a> <a href="/home-support/wifi-router-help/videotron/">Independent help with Videotron Wi-Fi</a> <a href="/home-support/wifi-router-help/shaw/">Independent help with Shaw Wi-Fi</a>.</p></article>
         <article class="card"><h3>Xfinity, Spectrum, AT&amp;T, Verizon Fios, Cox (USA)</h3><p>Provider-supplied modem/router combinations: Wi-Fi name, password, and using your own router or mesh system with them. <a href="/home-support/wifi-router-help/xfinity/">Independent help with Xfinity Wi-Fi</a> <a href="/home-support/wifi-router-help/spectrum/">Independent help with Spectrum Wi-Fi</a> <a href="/home-support/wifi-router-help/att/">Independent help with AT&amp;T Wi-Fi</a> <a href="/home-support/wifi-router-help/verizon-fios/">Independent help with Verizon Fios Wi-Fi</a> <a href="/home-support/wifi-router-help/cox/">Independent help with Cox Wi-Fi</a>.</p></article>
       </div>
     </div>
@@ -193,6 +201,7 @@
         <h2>Fixing slow or weak Wi-Fi at home</h2>
         <p>These steps solve many cases at no cost. If they do not, call us.</p>
         <p>Prefer a plain step-by-step guide? Read <a href="/blog/why-is-my-wifi-slow-upstairs">why your Wi-Fi is slow upstairs</a>.</p>
+        <p>Setting rules for children or a shared home? Read <a href="/blog/how-to-set-up-wifi-parental-controls">Wi-Fi parental controls at home</a>.</p>
       </div>
       <ol class="checklist">
         <li><strong>Restart in order.</strong> Unplug the modem and router for 30 seconds. Plug in the modem first, wait two to three minutes until its lights settle, then plug in the router.</li>
@@ -282,7 +291,7 @@
           <p>Prices are in Canadian dollars; your card company converts the amount to US dollars at its exchange rate. No charge if we can't fix the problem remotely.</p>
           <p><strong>Support hours:</strong> Monday – Friday, 8 am – 8 pm Pacific Time (Mountain 9 am – 9 pm, Central 10 am – 10 pm, Eastern 11 am – 11 pm, Atlantic 12 pm – 12 am). Closed Saturday and Sunday.</p>
           <p>Our number is in British Columbia, Canada. Calls from the US are dialed like any US number; check with your phone provider about long-distance charges.</p>
-          <p><strong>How we connect:</strong> with Quick Assist (built into Windows) on a Windows computer, or LogMeIn on a Mac. You start it, you see everything we do, and you can end it at any time.</p>
+          <p><strong>How we connect:</strong> with Quick Assist (built into Windows), AnyDesk or LogMeIn. You start it, you see everything we do, and you can end it at any time.</p>
           <p><strong>Payment and sessions:</strong> we accept all major credit and debit cards. The $100 CAD fee covers up to two remote sessions for the same problem.</p>
         </div>
         <div class="panel">

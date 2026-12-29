@@ -983,3 +983,8 @@ Separate from the business/MSP SEO work. Scope: `/home-support/` URLs only.
 2. Link the new page from the Mac, ASUS, Acer and Surface pages when they are next edited.
 3. Blog idea: "Why won't my computer connect to my Bluetooth headphones or speaker?" (link the no-sound post once PR 189 lands).
 4. Leave the iPhone and printer-offline post titles alone until late January 2027.
+
+## 2026-12-29 (owner request: remote tools FAQ)
+- Added two FAQs to the home-support hub, visible and in the FAQPage JSON-LD: "What remote tools do you use?" (Quick Assist, AnyDesk or LogMeIn, as the owner confirmed on 2026-12-22) and "What if you cannot fix my problem?" (no charge if it can't be fixed remotely).
+- These two questions came from PRs #3 and #138. The owner asked to close both, plus #140 (duplicate of the live old-router post), without merging. Do not reuse those branches: their tool lists are out of date.
+- PRs #144, #146, #156, #162, #180, #189, #190 and #192 are merged, so the "merge open home-support PRs" step in earlier entries is done.

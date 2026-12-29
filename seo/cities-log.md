@@ -145,7 +145,54 @@ Business page:
 
 ---
 
+## 2026-12-25: US queue: Bergen County NJ
+
+**URL**
+- Home users: `/home-support/bergen-county/` (US area; no business page for the US)
+- Branch `seo/cities-2026-12-25`, from `main` (Manhattan PR already merged, no stacking needed).
+- Added to `sitemap.xml` and the `/home-support/index.html` city list (alphabetical, between Calgary and Manhattan).
+- Audit: `python3 scripts/seo_audit.py` reports 0 errors. No warnings mention the new page.
+
+**Sandbox limit (important)**
+- `www.njconsumeraffairs.gov` and `www.bergencountynj.gov` did not resolve from this session (DNS blocked by the session's network settings). Neither official site could be opened.
+- So no fraud phone numbers are printed on the page. The page names the NJ Division of Consumer Affairs, the local police department, ReportFraud.ftc.gov and IC3.gov, and links the NJ site. Owner TODO covers the numbers.
+- Numbers seen only in search results, not verified on official sites: NJ Consumer Affairs 1-800-242-5846 (several aggregators agree; the state's in-state line is also listed as 973-504-6200), Bergen County Prosecutor's tip line 201-226-5532 (BCPO senior-outreach release, via search), Bergen County Sheriff 201-646-2222 (search result).
+
+**Local facts used, with sources**
+
+- **Providers:** Verizon Fios, Optimum, Spectrum and Xfinity. Availability is uneven and depends on the address. Coverage figures came from aggregators (bestneighborhood.org, cabletv.com, highspeedinternet.com) and disagree with each other, so the page gives no percentages and tells readers to check each provider's address tool. Verizon's own pages (verizon.com/about, press releases) name early Fios towns in Bergen County. Optimum has no ISP page on our site, so none is linked. Existing ISP pages linked: Verizon Fios, Spectrum, Xfinity.
+- **Flooding:** Hurricane Ida (September 2021). Bergen County declared a local state of emergency. Towns on the Hackensack and Saddle rivers were hit hardest: Lodi, Wallington, Hackensack, Rochelle Park and Saddle Brook (Wikipedia "Effects of Hurricane Ida in the Northeastern United States" summary; CBS New York coverage of Hackensack). Apartments at the Madison Arms in Hackensack took up to five feet of water (same sources). The NJ statewide toll is reported as 23 (Gov. Murphy, via search) or 30 (another summary), so the page gives no toll.
+- **Power:** PSE&G reported about 25,000 of its 2.3 million customers out statewide on 2 September 2021, with most outages in Bergen and five other counties (PSE&G Ida news releases, via search). Also Isaias (August 2020), with over 100,000 out in Bergen County (Patch). Figures were not mixed on the page.
+- **Electric utility:** PSE&G serves most of Bergen County. This is general knowledge, not checked in this run; the page says "most of Bergen County".
+- **Police:** Bergen County has no county police force; each town has its own police department. Page advises local police for non-emergency reports. General knowledge plus BCPO advisories (search results) that say to contact local police.
+- **Weather:** nor'easters, ice storms and summer thunderstorms are general knowledge, not sourced in this run.
+- **Time zone:** Eastern. 11 am – 11 pm local, matching the Manhattan and Miami pages.
+- **Scam advisories:** BCPO and Bergen County Sheriff warnings about jury-duty, phantom-debt and fake-police calls (search results: Patch, ABC7, CBS New York). Not quoted on the page.
+
+**Target keywords**
+- remote computer help Bergen County, tech support Bergen County home, mesh Wi-Fi help Bergen County, Verizon Fios Wi-Fi help Bergen County, Optimum Wi-Fi help NJ, senior computer help Bergen County
+
+**Differences from Manhattan and Miami (not a doorway page)**
+- Housing: single-family houses, split-levels and finished basements, not prewar apartments (Manhattan) or Miami homes.
+- Police: town police departments, since Bergen County has no county police. Manhattan uses NYPD via 311.
+- State: New Jersey Division of Consumer Affairs, not the NY AG or the Florida AG.
+- Providers: Verizon Fios, Optimum, Spectrum and Xfinity. No Manhattan building-wide contract section.
+- Flooding: river flooding in towns on the Hackensack and Saddle rivers (Ida), not Manhattan basement and co-op storm content.
+- Seasonal: "winters away" section for families who spend winters in Florida. It is shorter than Miami's snowbird content and focused on cameras and the house.
+
+**Skipped / not done**
+- Morris County and Short Hills NJ will need its own page, and it must differ from Bergen (different towns, providers, and a county with its own sheriff/police-department mix). Note for that run.
+- No Ida death tolls or home counts quoted (sources disagree).
+
+**Owner TODOs**
+1. Confirm the NJ Division of Consumer Affairs consumer complaint number and route on njconsumeraffairs.gov, then add it to the scam section (HTML comment in `home-support/bergen-county/index.html`).
+2. Confirm the Bergen County Prosecutor's Office tip line (201-226-5532 from a BCPO release) and whether the BCPO has a fraud reporting route, on bergencountynj.gov (HTML comment in the same file).
+3. Confirm current Verizon Fios, Optimum and Spectrum coverage through each provider's address lookup before relying on the "Bergen County specifics" paragraph (HTML comment in the same file).
+4. Confirm the remote-access tool and accepted payment methods (inherited TODO from the other pages).
+
+---
+
 ## Queue status
 
 - **Canada:** Toronto done (2026-12-21 and earlier). Montreal done (2026-12-22). Calgary done (2026-12-24). Next: Ottawa.
-- **US:** Miami done (PR #167). Manhattan done (2026-12-23). Next: Bergen County NJ.
+- **US:** Miami done (PR #167). Manhattan done (2026-12-23). Bergen County NJ done (2026-12-25). Next: Morris County & Short Hills NJ.

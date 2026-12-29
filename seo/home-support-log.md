@@ -713,6 +713,31 @@ Separate from the business/MSP SEO work. Scope: `/home-support/` URLs only.
 2. Brand pages still open in the printer and router lists: Shaw (ISP-supplied, Canada) and a Ring/Arlo/Nest cross-link on the Netgear page.
 3. Housekeeping: add Acer to HP and Lenovo related links; add ASUS to TP-Link and Netgear related links; resolve remaining stale lastmod warnings on home-support pages when those pages next change.
 
+## 2026-12-12
+- Added `/home-support/wifi-router-help/shaw/` ("Independent Help with Your Shaw Wi-Fi, $100 CAD Flat"), the Shaw page from the brand list. It is written for homes that still have a Shaw gateway or have moved to Rogers equipment, with a focus on Western Canada (BC, Alberta, Saskatchewan, Manitoba). Large call buttons with hours, six problem cards (old gateway, new box with old Wi-Fi name, password, devices that stopped after the change, slow Wi-Fi, own router), a "try it yourself first" checklist, Shaw-specific notes, what remote support cannot do, FAQ, price/CAD note, US phone note, brand disclaimer top and bottom, Service + Offer + FAQPage + Breadcrumb JSON-LD.
+- Linked from the router hub ISP card and the Rogers page ("Still have a Shaw box?"); added to `sitemap.xml`; bumped lastmod for the router hub and Rogers page.
+- `scripts/seo_audit.py`: 0 errors (31 pre-existing lastmod/length warnings on other pages).
+- Target keywords (CA, mainly Western Canada): Shaw Wi-Fi help, Shaw gateway help, Shaw to Rogers Wi-Fi help, Shaw router password. US searches are not a target for this page.
+- Owner TODO: the Shaw-specific steps (sticker location, app or account screens after the Rogers move) are from general knowledge, not a hands-on check. Confirm against a current Shaw-era gateway before promoting the page.
+
+### Next steps
+1. Blog: "Why does my printer go offline overnight?" (link Lexmark, Xerox and Brother pages; do not repeat the general offline checklist in the existing printer post), "Do I have to pay to activate my Roku?", "Why is my TV talking to me?".
+2. `ring` / `arlo` / `google-nest` cross-link on the Netgear page (Smart home and cameras).
+3. Housekeeping: add Acer to HP and Lenovo related links; add ASUS to TP-Link and Netgear related links; clear remaining stale lastmod warnings when those pages next change.
+
+## 2026-12-13
+- Added home-user blog post `/blog/why-does-my-printer-go-offline-overnight` ("Why Does My Printer Go Offline Overnight?", about 1,100 words, BlogPosting + Breadcrumb JSON-LD). It covers the overnight pattern: printer power-saving or Hibernate/Energy Saver modes, changing network addresses (reserved address / DHCP reservation, flagged as a remote-session job), overnight router restarts or power cuts, sleeping computers, weak signal, a three-night timer test and a morning checklist. It links to the general offline post and to the Lexmark, Xerox and Brother pages; it deliberately avoids model-specific menu paths.
+- Brand disclaimer (Lexmark, Xerox, Brother, Microsoft, Apple) at top and bottom; never-call-first statement, CAD price note, US phone note and hours included.
+- Wired in: blog index (list and JSON-LD), `sitemap.xml`, and a new "if it goes offline only overnight" link on the printer hub.
+- `scripts/seo_audit.py`: 0 errors (31 warnings, all pre-existing).
+- Target keywords (CA + US): printer offline overnight, printer goes offline at night, printer offline every morning, printer sleep mode offline, printer address changed after restart, printer reserved IP help.
+
+### Next steps
+1. Merge the open branches (#126 Samsung TV, #130 Sony TV, #132 D-Link) when the owner reviews them; keep all log entries on merge.
+2. Blog: "Do I have to pay to activate my Roku?", "Why is my TV talking to me?" (Samsung/LG/Sony/Roku audio guides; link the TV brand pages).
+3. Housekeeping: add Acer to HP and Lenovo related links; add ASUS to TP-Link and Netgear related links; consider an Arlo link on the Netgear page; Shaw brand page is still missing (hub only).
+4. Owner TODOs still open site-wide: remote tool names for phones and TVs, French support and Chromebook support, two-session wording.
+
 ## 2026-12-14
 - Added home-user blog post `/blog/why-is-my-tv-talking-to-me` ("Why Is My TV Talking to Me? How to Turn It Off", about 1,000 words, BlogPosting + Breadcrumb JSON-LD). It explains the two spoken features that cause the problem and how they differ: the menu voice (screen reader: Samsung Voice Guide, LG Audio Guidance, Sony TalkBack or Screen reader, Roku's spoken-menu setting) and audio description (a separate setting, also inside some apps). It gives six plain steps to turn them off, says a cable or satellite box has its own talking setting, explains that a talking menu is not a virus, and warns about "your TV is hacked" scam calls with CAFC and FTC links. Brand names are named in a disclaimer at top and bottom, with the never-call-first statement, CAD price note, US phone note and hours.
 - Linked from the smart TV hub (new "Is your TV reading the menus out loud?" line above "By brand"), and the post links to the Samsung, LG, Sony and Roku pages. Added to the blog index (list and JSON-LD) and `sitemap.xml`. Bumped lastmod for the blog index and the smart TV hub (clears a stale-lastmod warning on the hub).
@@ -758,6 +783,22 @@ Separate from the business/MSP SEO work. Scope: `/home-support/` URLs only.
 4. Housekeeping: add Acer to the HP and Lenovo related links; add ASUS to the TP-Link and Netgear related links.
 5. Owner TODOs still open site-wide: remote tool names for phones and TVs, French support and Chromebook support, two-session wording.
 
+## 2026-12-17
+- Added home-user blog post `/blog/how-to-move-everything-to-a-new-android-phone` ("How to Move Everything to a New Android Phone", about 970 words, BlogPosting + Breadcrumb JSON-LD). It covers three plain routes: Samsung Smart Switch (Galaxy, Android or iPhone sources), the copy-during-setup option on a Google Pixel, and a Google account backup restore (15 GB free shared across Gmail, Drive and Photos, so copy large photo libraries first). It adds a "what to check after the move" list (two-factor apps do not always move), common snags (iMessage off before leaving an iPhone, iCloud-only photos do not move), honest limits (we cannot reset Google accounts; damaged phones need a repair shop), and when to ask for help. Brand names (Samsung, Google) are named in a disclaimer at top and bottom, with the never-call-first statement, CAD price note, US phone note and hours.
+- Linked from the Samsung Galaxy and Google Pixel pages (one sentence each, after the iPhone guide link), from the blog index (list and JSON-LD) and `sitemap.xml`.
+- The Android post is the companion to the iPhone guide, so the Android-to-iPhone case is covered in both directions.
+- `scripts/seo_audit.py`: 0 errors. The new page gives no warnings.
+- Target keywords (CA + US): move to new Android phone, Samsung Smart Switch help, Google Pixel setup help, transfer photos to new Android phone, Google backup restore help.
+- Still on unmerged branches, so not re-created here: the Shaw (Canada) router page (`seo/home-2026-12-12`) and the "Why does my printer go offline overnight?" post (`seo/home-2026-12-13`). Merge those first, then cross-link.
+- Owner TODO on the new page: remote tool for Android phones and accepted payment methods (same as the other phone pages).
+
+### Next steps
+1. Once the Shaw (12-12) and printer-overnight (12-13) PRs land, cross-link the Shaw page from the router page's ISP list if it is not already there.
+2. Netgear page: add a Ring/Arlo/Google Nest cross-link (smart home and cameras).
+3. Cross-link the Samsung, LG and Sony TV pages to the TV-talking post (one line each in the "More" area), if not done yet.
+4. Housekeeping: add Acer to the HP and Lenovo related links; add ASUS to the TP-Link and Netgear related links.
+5. Owner TODOs still open site-wide: remote tool names for phones and TVs, French support and Chromebook support, two-session wording.
+
 ## 2026-12-18
 - Cross-linked the Samsung, LG and Sony TV pages to the TV-talking post `/blog/why-is-my-tv-talking-to-me` with one line each in the "More" paragraph under the scam area. Bumped their `sitemap.xml` lastmod values to 2026-12-18.
 - `scripts/seo_audit.py`: 0 errors (warnings down from 122 to 119, from the lastmod bumps).
@@ -788,6 +829,23 @@ Separate from the business/MSP SEO work. Scope: `/home-support/` URLs only.
 2. Once the Shaw page lands, link it from the router hub's ISP list if not already there.
 3. Blog idea: "Why does my printer go offline overnight?" once the 12-13 branch lands (avoid repeating the general offline checklist in the existing printer post).
 4. Add a Ring / Arlo / Google Nest cross-link on the TP-Link and Eero router pages if those pages gain a cameras section.
+
+## 2026-12-20
+- Added `/home-support/data-recovery/` ("Deleted Files and Lost Photos: Help Finding Them", title "Deleted Files and Lost Photos Help | $100 CAD", 45 chars; meta description 150 chars). This is the data-recovery basics item from the priority list, and no page on `main` or on an open PR covered it.
+- Page content: large call buttons with hours; a "do this first" checklist (stop saving to the drive, check Recycle Bin or Trash, cloud photo libraries such as iCloud Recently Deleted and Google Photos Trash, Windows Previous Versions and Time Machine, no recovery software from ads); six problem cards; an honest limits list (physical drive failure needs a recovery lab, no guarantees, no passcode or encryption bypass); a FAQ that warns about recovery-fee calls, with CAFC and FTC reporting; price with the CAD note and no-fix-no-charge; family-member note; brand disclaimer (Microsoft, Apple, Google) at top and bottom; never-call-first statement; Service + Offer + FAQPage + Breadcrumb JSON-LD.
+- Internal links: one line on the hub services paragraph, one line on `/home-support/computer-help/` and one on `/home-support/virus-removal/`. Added the URL to `sitemap.xml`.
+- Checked on `main`: the three original pages (hub, printer help, Wi-Fi router help) already read "Canada and the USA" with the CAD price note, hours and phone note, so no conversion work was needed this run.
+- Not touched: the Shaw page, the printer-overnight post and the Android phone pages. They are on open PRs (#144, #146, #156), so they were not recreated.
+- `scripts/seo_audit.py`: 0 errors (116 warnings, all pre-existing lastmod or title notes on other pages).
+- Target keywords (CA + US): deleted photos recovery, recover deleted files Windows, recover deleted photos iPhone, Recycle Bin recovery, lost photos help for seniors, data recovery lab (honest referral).
+- Owner TODOs on the new page (HTML comments): confirm the remote tool used for this service, and confirm whether the $100 CAD fee covers any follow-up sessions for file recovery.
+
+### Next steps
+1. Owner to merge the open home-support PRs (#138, #140, #144, #146, #156), oldest first, keeping all log entries and sitemap URLs.
+2. Blog post: "What to do if you accidentally emptied the Recycle Bin" (links to the new data-recovery page; avoid overlap with the existing scam and router posts).
+3. Once the Shaw page lands, link it from the router hub's ISP list if not already there.
+4. Housekeeping: add a data-recovery link to the phone and iPhone pages (photos vanished after a phone move) once they are on `main`.
+5. Owner TODOs still open site-wide: remote tool names for phones and TVs, French support and Chromebook support, two-session wording.
 
 ## 2026-12-21
 - Added home-user blog post `/blog/why-is-my-computer-suddenly-slow` ("Why Is My Computer Suddenly Slow? Simple Checks", about 1,300 words, BlogPosting + Breadcrumb JSON-LD). Six checks in order: full restart, pending updates, drive nearly full (about 80 percent), start-up programs, the program using the most power (Task Manager / Activity Monitor), and the browser (tabs, extensions). It also covers warning signs (pop-ups and "speed-up" callers as scams), when an upgrade (SSD, memory) is worth asking about, and what a remote session can and cannot do. Covers the services list item "slow computers".
@@ -863,3 +921,34 @@ Separate from the business/MSP SEO work. Scope: `/home-support/` URLs only.
 2. Once the data-recovery page is on `main`, link it from the Recycle Bin post and the backup page's limits list.
 3. Once the Shaw page lands, link it from the router hub's ISP list if not already there.
 4. Once the printer-overnight post lands, cross-link it from the printer hub and the offline post (avoid repeating its checklist).
+
+## 2026-12-26
+- Checked the backlog first. Priority items 1–6 are on `main` (hub, printer, Wi-Fi, seniors, computer, virus, email, phone/TV/extender/camera, brand pages, most blog posts). Open unmerged home-support branches already cover: Shaw Wi-Fi page, data recovery page, Android phone and Samsung/Pixel pages, printer-overnight post, evening Wi-Fi post and a backup/router-safety set. I did not repeat any of them. The iPhone page already covers iPad, so no separate iPad page was added.
+- Gap found: Wi-Fi parental controls is in the service list but had no answer page. Added `/blog/how-to-set-up-wifi-parental-controls` ("Wi-Fi Parental Controls at Home: Simple Setup"). It explains the three places the settings can live (device, internet company account, router), which to pick, a five-step setup, gaps to watch (mobile data bypasses Wi-Fi rules, guest networks, browsers/VPNs, settings lost on router replacement), and a warning about calls and pop-ups claiming to be from the internet company.
+- Brand notice: names Apple, Google and Microsoft (Screen Time, Family Link, Family Safety) and carries the disclaimer at top and bottom. Internet companies are named only generically ("your internet company"). Never-call-first statement, $100 CAD note, US price and phone notes, hours with Pacific Time wording and the Canada and US footer all carried over from the Wi-Fi-upstairs post.
+- Linked from the blog index (top of list), the Wi-Fi & router hub (after the slow-Wi-Fi paragraph) and `sitemap.xml`.
+- No city pages, no PR-backlog files and no `main` changes were touched beyond the three link edits above.
+- Target keywords (CA + US): Wi-Fi parental controls, how to set up parental controls on Wi-Fi, pause internet at bedtime, block websites home router, Screen Time / Family Link help.
+- `scripts/seo_audit.py`: 0 errors.
+- Owner confirmed 2026-12-26: setting up parental controls is included in the flat $100 CAD remote session. The page now says so. No TODO remains.
+
+### Next steps
+1. Owner to merge the open home-support PRs, oldest first (`seo/home-2026-10-07-no-fix`, `remote-tools`, then the 12-10 to 12-25 branches), keeping all log entries and sitemap URLs. Expect a `sitemap.xml` conflict; keep every URL.
+2. Once the Shaw and Samsung/Pixel pages are on `main`, link them from the phone and Wi-Fi hubs.
+3. Once the data-recovery page is on `main`, link it from the backup page and the Recycle Bin post.
+4. Blog idea that does not repeat existing posts: "Why does my computer restart by itself?" (link virus and slow-computer pages; include a Windows update check and a power-supply caution for laptops).
+
+## 2026-12-27
+- Priority items 1–6 are on `main` or in open PRs (Shaw, data recovery, Android phone, printer-overnight, evening Wi-Fi), so this run took the next blog idea from the 12-26 list and repeated none of them.
+- Added `/blog/why-does-my-computer-restart-by-itself` ("Why Does My Computer Restart by Itself? Simple Checks", BlogPosting + Breadcrumb JSON-LD). It starts from what the reader saw before the restart, then covers updates and active hours, heat, power, recent changes, and Reliability history or the Mac problem report. It includes safety advice (swollen battery, burning smell, never open a power supply) and says which cases need a local repair shop instead of a remote session.
+- Sources checked by search: Apple's article on Macs that restarted because of a problem (linked from the post). Windows menu names come from search results and general knowledge, not a live check on a Windows PC; the post says wording can differ.
+- Brand notice (Microsoft, Apple) at top and bottom. Carries the never-call-first statement, $100 CAD, no-fix-no-charge, US price and phone notes, and hours.
+- Linked from the computer-help hub, the slow-computer post and the blog index (list and JSON-LD). Added to `sitemap.xml`; bumped lastmod for those three pages.
+- Target keywords (CA + US): why does my computer restart by itself, computer keeps restarting, laptop restarts on its own, PC randomly restarts, Mac restarted because of a problem.
+- `scripts/seo_audit.py`: 0 errors. No new owner TODOs.
+
+### Next steps
+1. Owner to merge or close the open home-support PRs, oldest first, keeping all log entries and sitemap URLs.
+2. Once the data-recovery page is on `main`, link it from the backup page, the Recycle Bin post and this post.
+3. Blog idea that does not repeat existing posts: "Why is there no sound on my computer?" (check open PRs first).
+4. The iPhone and printer-offline posts were retitled on 2026-12-26; leave those titles alone until late January 2027.

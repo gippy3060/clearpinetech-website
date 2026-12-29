@@ -192,7 +192,51 @@ Business page:
 
 ---
 
+## 2026-12-28: Canada queue: Ottawa
+
+**URLs**
+- Home users: `/home-support/ottawa/`
+- Businesses: `/remote-it-support/ottawa/`
+- Branch `seo/cities-2026-12-28`, from `main`. Added to `sitemap.xml` and to both `#city-list` hub lists. The two pages link to each other.
+- Audit: 0 errors and no warnings on the Ottawa pages.
+
+**Source limit (important)**
+- ottawapolice.ca, hydroottawa.com, priv.gc.ca and canada.ca were blocked by this session's network settings. All facts below come from search results, most of them restricted to the official site. No source page was opened in full.
+
+**Local facts used, with sources**
+- **Police and fraud:** Police Reporting Unit 613-236-1222 ext. 7300; online fraud reports only if you lost money (ottawapolice.ca/report, /onlinereporting, /en/contact-us/). Two versions of the unit's hours appear (10 am - 8:30 pm and 8 am - 6:30 pm), so the page gives none. Bank-investigator scam (2025) and spoofing of the main police number (2019 and later): ottawapolice.ca news releases.
+- **Providers:** Bell, Rogers, TekSavvy, and Xplore in rural areas; "Fibe" can be fibre or copper by address (whistleout.ca, wrswebsolutions.ca; secondary). Vidéotron in Gatineau is general knowledge.
+- **Rural internet:** more than 16,000 rural-ward homes without high-speed internet, from a 2022 City committee report (CTV News Ottawa). Funded projects since: canada.ca releases (Navan, Vars, Carp).
+- **Storms:** May 21, 2022 derecho, about 180,000 Hydro Ottawa customers, about 10,000 still out after eight days (CBC, hydroottawa.com). April 5, 2023 ice storm (CBC, hydroottawa.com); totals conflict, so no figure is used.
+- **Non-profits and PIPEDA:** OPC guidance on charitable and non-profit organizations (priv.gc.ca).
+- **Federal suppliers:** Canadian Program for Cyber Security Certification, Level 1, April 2026, 13 controls, annual self-assessment, select defence contracts (canada.ca).
+- **PHIPA:** administrative penalties since January 1, 2024, up to $50,000 / $500,000; custodians stay responsible when using outside vendors (ipc.on.ca).
+- **Law firms:** Law Society of Ontario technology guideline (lso.ca).
+- **Law 25 reach outside Quebec:** BCLP and other legal commentary (secondary); worded as "can apply".
+- **Time zone:** Eastern, 11 am - 11 pm as set in the task. See owner TODO 1.
+
+**Target keywords**
+- Home: remote computer help Ottawa, tech support Ottawa home, Bell Fibe Wi-Fi help Ottawa, rural Ottawa internet help, senior computer help Ottawa
+- Business: managed IT Ottawa, IT support Ottawa small business, association IT support Ottawa, CPCSC Level 1 IT help, PHIPA clinic IT Ottawa
+
+**Differences from Toronto (same province) and Montreal**
+- Home: rural villages, government work laptops, the 2022 derecho and Ottawa Police, not condo Wi-Fi and Toronto Police.
+- Business: associations, federal defence suppliers, teams split between Ontario and Quebec, and outage planning.
+- For the later Gatineau page: use Gatineau's police, Vidéotron, Hydro-Québec and Law 25 as the main law. Don't repeat the work-laptop or derecho sections.
+
+**Skipped / not done**
+- No security-clearance claim. The inherited remote-tool/payment TODO was dropped because the owner has already confirmed both on the home-support hub.
+
+**Owner TODOs**
+1. **Winter hours on every Eastern, Central, Mountain and Atlantic page.** BC moved to permanent daylight time in 2026 (news.gov.bc.ca, 2026AG0013-000209), so BC no longer changes its clocks. From November to March, 8 am - 8 pm in Abbotsford is 10 am - 10 pm Eastern, 9 - 9 Central, 8 - 8 Mountain and 11 - 11 Atlantic. The published hours are one hour later than that. Decide whether to keep the published local hours all year or show winter hours.
+2. Confirm the Ottawa Police number and online rule on ottawapolice.ca.
+3. Confirm whether Clearpine or its staff hold any federal security screening.
+4. Re-check the CPCSC and PHIPA penalty wording on canada.ca and ipc.on.ca.
+5. The live Toronto business page says PIPEDA covers employee information for most Toronto businesses. PIPEDA's employee coverage is generally limited to federally regulated employers, so that line should be checked. Not changed in this run.
+
+---
+
 ## Queue status
 
-- **Canada:** Toronto done (2026-12-21 and earlier). Montreal done (2026-12-22). Calgary done (2026-12-24). Next: Ottawa.
+- **Canada:** Toronto done (2026-12-21 and earlier). Montreal done (2026-12-22). Calgary done (2026-12-24). Ottawa done (2026-12-28). Next: Edmonton.
 - **US:** Miami done (PR #167). Manhattan done (2026-12-23). Bergen County NJ done (2026-12-25). Next: Morris County & Short Hills NJ.

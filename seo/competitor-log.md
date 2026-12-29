@@ -90,3 +90,22 @@ Added five owner-requested keyword groups to `seo/keyword-map.md` (section 4): B
 2. List Clearpine on Clutch and the Langley and Abbotsford chamber directories, and ask clients for reviews.
 
 **Next:** `/locations/vancouver`, then `/locations/burnaby`.
+
+## 2026-12-29
+
+**Phrases checked (standard web search):** best MSP Lower Mainland; small business IT support Surrey / Langley / Abbotsford; business IT support Vancouver / Fraser Valley; managed IT services Surrey; and our own name, "Clearpine Technologies Abbotsford managed IT".
+
+**Findings**
+- Clutch, BBB and Yellow Pages listings still fill most results for "best MSP" and small-business phrases.
+- Clearpine did not appear in the results, including the search for our own name. This is a sampled search tool, not Google rank data.
+- Names not yet in the keyword map: Modality Technology Partners (Abbotsford; construction, manufacturing, professional services), CanComCo (Abbotsford), Technikel Solutions (North Vancouver, serves to the Fraser Valley), Happier IT (Surrey, co-managed), Transparent (Surrey landing page, flat rate), INFEDO (Vancouver and Fraser Valley).
+
+**Changes in this run**
+- `/locations/surrey`: new title, description, H1 and intro; new sections on small business IT support and comparing Surrey MSPs; price examples for 8 and 20 users; two FAQs, also in the schema. Uses only prices and response targets the owner already confirmed. No "best" claim about Clearpine.
+- `/business-it-support`: link to the Surrey page.
+
+**Next:** `/locations/burnaby` (Langley was done on 2026-12-28).
+
+**Owner:** claim or create listings on Clutch, BBB and Yellow Pages, and ask clients for reviews. These sites own the "best MSP" results.
+
+**Limits:** Clutch could not be opened directly (blocked by the session's network settings), so whether Clearpine has a listing there is unconfirmed.

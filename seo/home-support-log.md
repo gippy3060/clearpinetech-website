@@ -713,6 +713,18 @@ Separate from the business/MSP SEO work. Scope: `/home-support/` URLs only.
 2. Brand pages still open in the printer and router lists: Shaw (ISP-supplied, Canada) and a Ring/Arlo/Nest cross-link on the Netgear page.
 3. Housekeeping: add Acer to HP and Lenovo related links; add ASUS to TP-Link and Netgear related links; resolve remaining stale lastmod warnings on home-support pages when those pages next change.
 
+## 2026-12-12
+- Added `/home-support/wifi-router-help/shaw/` ("Independent Help with Your Shaw Wi-Fi, $100 CAD Flat"), the Shaw page from the brand list. It is written for homes that still have a Shaw gateway or have moved to Rogers equipment, with a focus on Western Canada (BC, Alberta, Saskatchewan, Manitoba). Large call buttons with hours, six problem cards (old gateway, new box with old Wi-Fi name, password, devices that stopped after the change, slow Wi-Fi, own router), a "try it yourself first" checklist, Shaw-specific notes, what remote support cannot do, FAQ, price/CAD note, US phone note, brand disclaimer top and bottom, Service + Offer + FAQPage + Breadcrumb JSON-LD.
+- Linked from the router hub ISP card and the Rogers page ("Still have a Shaw box?"); added to `sitemap.xml`; bumped lastmod for the router hub and Rogers page.
+- `scripts/seo_audit.py`: 0 errors (31 pre-existing lastmod/length warnings on other pages).
+- Target keywords (CA, mainly Western Canada): Shaw Wi-Fi help, Shaw gateway help, Shaw to Rogers Wi-Fi help, Shaw router password. US searches are not a target for this page.
+- Owner TODO: the Shaw-specific steps (sticker location, app or account screens after the Rogers move) are from general knowledge, not a hands-on check. Confirm against a current Shaw-era gateway before promoting the page.
+
+### Next steps
+1. Blog: "Why does my printer go offline overnight?" (link Lexmark, Xerox and Brother pages; do not repeat the general offline checklist in the existing printer post), "Do I have to pay to activate my Roku?", "Why is my TV talking to me?".
+2. `ring` / `arlo` / `google-nest` cross-link on the Netgear page (Smart home and cameras).
+3. Housekeeping: add Acer to HP and Lenovo related links; add ASUS to TP-Link and Netgear related links; clear remaining stale lastmod warnings when those pages next change.
+
 ## 2026-12-14
 - Added home-user blog post `/blog/why-is-my-tv-talking-to-me` ("Why Is My TV Talking to Me? How to Turn It Off", about 1,000 words, BlogPosting + Breadcrumb JSON-LD). It explains the two spoken features that cause the problem and how they differ: the menu voice (screen reader: Samsung Voice Guide, LG Audio Guidance, Sony TalkBack or Screen reader, Roku's spoken-menu setting) and audio description (a separate setting, also inside some apps). It gives six plain steps to turn them off, says a cable or satellite box has its own talking setting, explains that a talking menu is not a virus, and warns about "your TV is hacked" scam calls with CAFC and FTC links. Brand names are named in a disclaimer at top and bottom, with the never-call-first statement, CAD price note, US phone note and hours.
 - Linked from the smart TV hub (new "Is your TV reading the menus out loud?" line above "By brand"), and the post links to the Samsung, LG, Sony and Roku pages. Added to the blog index (list and JSON-LD) and `sitemap.xml`. Bumped lastmod for the blog index and the smart TV hub (clears a stale-lastmod warning on the hub).

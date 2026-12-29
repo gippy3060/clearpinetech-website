@@ -63,25 +63,39 @@ Phrases checked: *best MSP Lower Mainland*, *business IT support Vancouver / Low
 
 **Owner to confirm before anything is published:** whether Clearpine is listed on Clutch, Google Business Profile or DesignRush (review requests are the fastest way into those lists); the case-study or reference clients we can name; the response-time commitment, which the map says must not be claimed until confirmed.
 
-## Search Console signals (owner screenshot, 2026-10-13, last 3 months)
+## Search Console signals (owner export, 2026-09-25 to 2026-12-24)
 
-**STALE as of 2026-12-15:** this data is about two months old. The owner needs to export a fresh 3-month Search Console view before these rows drive any priority decision.
+Replaces the 2026-10-13 screenshot. Web search, all countries. Re-check monthly and replace this section.
 
-Google is already showing the site for these searches; no position data yet. These are the
-fastest wins, so they come first among the A rows. Re-check monthly and replace this table.
+**Totals:** 65 clicks, 26,744 impressions (0.24% CTR). Last 28 days: 36 clicks / 20,336 impressions; the 28 days before: 18 / 4,421.
+Query rows cover only part of the total, because Google hides rare queries.
 
-| Query | Impressions | Clicks | Target page | Action |
-|---|---|---|---|---|
-| it provider near me | 26 | 0 | Google Business Profile + home page | "near me" is won by the Maps listing: reviews, hours, services |
-| it managed services chilliwack | 18 | 0 | `/locations/chilliwack` | Strengthen first (priority raised to A) |
-| managed service provider chilliwack | 16 | 0 | `/locations/chilliwack` | Same page; use "managed service provider" wording |
-| managed it company near me | 15 | 0 | Google Business Profile | Same as above |
-| managed it services surrey | 15 | 0 | `/locations/surrey` | Strengthen second |
-| in-house it vs managed services | 13 | 0 | `/blog/managed-it-vs-inhouse-smb` | Improve title/description to earn the click; add pricing comparison and link to `/free-it-assessment` |
-| managed it services abbotsford | 13 | 0 | `/locations/abbotsford` | Strengthen third |
-| home computer support near me | 2 | 1 | `/home-support/` | Home-support routine's area |
+| Section | Clicks | Impressions | Avg position (impression-weighted) |
+|---|---|---|---|
+| `/blog` | 45 | 18,964 | 9.1 |
+| Home page, about, contact and other | 16 | 619 | 19.2 |
+| `/locations` | 4 | 6,503 | 32.3 |
+| `/home-support` | 0 | 892 | 16.1 |
+| `/industries` | 1 | 121 | 33.5 |
+| `/remote-it-support` | 0 | 7 | 29.6 |
 
-Impressions rose from near zero to roughly 40–110 a day from 30 Sep 2026.
+| Query group | Clicks | Impressions | Avg position | Target page | Action |
+|---|---|---|---|---|---|
+| "... near me" (IT / managed IT / cybersecurity) | 1 | 3,656 | 11.1 | Google Business Profile + home page | Probably landing on `/locations/whistler` (3,673 impressions, position 11.0, 0 clicks); confirm in Search Console by filtering on that page |
+| chilliwack | 1 | 726 | 46.4 | `/locations/chilliwack` | First location page to strengthen |
+| north vancouver | 0 | 735 | 69.5 | `/locations/north-vancouver` | Far from page 1 |
+| burnaby | 0 | 409 | 79.5 | `/locations/burnaby` | Far from page 1 |
+| surrey | 0 | 261 | 81.3 | `/locations/surrey` | Far from page 1 |
+| langley | 0 | 176 | 68.3 | `/locations/langley` | Far from page 1 |
+| abbotsford | 0 | 103 | 42.2 | `/locations/abbotsford` | Home base; strengthen second |
+| iphone transfer | 4 | 3,514 | 10.3 | `/blog/how-to-move-everything-to-a-new-iphone` | Page: 7,976 impressions, 11 clicks. Improve title/description and link to phone help |
+| word / excel unlicensed product | 2 | 639 | 8.9 | `/blog/microsoft-365-unlicensed-product` | Page: 3,904 impressions, 12 clicks. Improve title/description |
+| printer offline | 1 | 715 | 17.8 | `/blog/why-does-my-printer-say-offline` | Page: 1,801 impressions, 1 click |
+
+**Changed 2026-12-26 (measure from late January 2027, compare CTR and position with the rows above):**
+- `/locations/chilliwack` and `/locations/abbotsford`: titles, H1s and intros now lead with "IT services"; new sections for network support, choosing an MSP, and businesses other than clinics and law firms.
+- The iPhone, unlicensed product and printer offline posts: new titles and descriptions, and an early link to home support. The iPhone post also has a new section on transferring after setup.
+- Do not rewrite these five titles again before there are at least 28 days of data.
 
 ## Keyword clusters → target page
 

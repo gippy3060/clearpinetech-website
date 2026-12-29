@@ -45,7 +45,7 @@
       "url": "https://clearpinetech.ca/blog/dental-imaging-backup-bc",
       "mainEntityOfPage": { "@type": "WebPage", "@id": "https://clearpinetech.ca/blog/dental-imaging-backup-bc" },
       "datePublished": "2026-11-24",
-      "dateModified": "2026-11-24",
+      "dateModified": "2026-12-28",
       "inLanguage": "en-CA",
       "image": "https://clearpinetech.ca/img/og-clearpine.png",
       "author": { "@id": "https://clearpinetech.ca/#organization" },
@@ -74,7 +74,15 @@
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu">☰</button>
     <nav class="site-nav" id="site-nav" aria-label="Primary">
       <ul>
-        <li><a href="/services">Services</a></li>
+        <li class="has-dropdown">
+          <a href="/services">Services</a>
+          <ul class="submenu">
+            <li><a href="/services">All services</a></li>
+            <li><a href="/managed-it-services">Managed IT services</a></li>
+            <li><a href="/business-it-support">Business IT support</a></li>
+            <li><a href="/blog/how-to-choose-managed-it-provider-bc">How to choose a provider</a></li>
+          </ul>
+        </li>
         <li><a href="/industries">Industries</a></li>
         <li><a href="/projects">Case studies</a></li>
         <li><a href="/capabilities">Capabilities</a></li>
@@ -106,7 +114,7 @@
     <div class="container">
       <article class="post-content">
 
-<p>In most dental offices the practice-management database gets backed up every night and someone gets an email saying it worked. The images are another story. Bitewings and periapicals may sit in an imaging program's own database. The pan may save to the computer bolted to the wall beside it. CBCT volumes may live on a separate drive because they filled the server. Intraoral scans may exist only in a scanner vendor's cloud and on the scanner's laptop. When a server fails or ransomware hits, the chart often comes back long before the X-rays do, and sometimes the X-rays don't come back at all. This guide explains how to find every place your dental images are stored and how to back them up so you could actually restore them. It is general technical information, not legal or clinical advice; the College of Dental Surgeons of BC, your association and your own advisors can confirm what applies to your records.</p>
+<p>In most dental offices the practice-management database gets backed up every night and someone gets an email saying it worked. The images are another story. Bitewings and periapicals may sit in an imaging program's own database. The pan may save to the computer bolted to the wall beside it. CBCT volumes may live on a separate drive because they filled the server. Intraoral scans may exist only in a scanner vendor's cloud and on the scanner's laptop. When a server fails or ransomware hits, the chart often comes back long before the X-rays do, and sometimes the X-rays don't come back at all. This guide explains how to find every place your dental images are stored and how to back them up so you could actually restore them. It is general technical information, not legal or clinical advice; the BC College of Oral Health Professionals, your association and your own advisors can confirm what applies to your records.</p>
 
 <h2>Why dental images need their own backup plan</h2>
 <p>Dental imaging has a few traits that make it easy to under-protect:</p>
@@ -116,7 +124,7 @@
   <li><strong>CBCT changes the scale.</strong> A single CBCT volume is far larger than a set of two-dimensional X-rays. An office that adds a CBCT unit can outgrow a backup plan that worked fine for years, and the off-site copy is usually the first thing to fall behind.</li>
   <li><strong>Images can't be retaken after the fact.</strong> The radiograph that documented a condition before treatment is evidence of what was there. Retaking it later isn't the same record, and taking extra radiographs just to replace lost ones is not something you want to explain to a patient.</li>
 </ul>
-<p>Private dental practices in BC are generally subject to the Personal Information Protection Act (PIPA), which expects reasonable security arrangements for personal information, and the College sets record-keeping expectations. Radiographs and scans are part of the dental record, so they need the same protection as the chart. <!-- TODO owner: confirm whether to cite the College of Dental Surgeons of BC's current record-keeping or retention guidance here, and its exact wording. --></p>
+<p>Private dental practices in BC are generally subject to the Personal Information Protection Act (PIPA), which expects reasonable security arrangements for personal information, and the College sets record-keeping expectations. Radiographs and scans are part of the dental record, so they need the same protection as the chart. <!-- TODO owner: confirm whether to cite the BC College of Oral Health Professionals' current record-keeping or retention guidance here, and its exact wording. --></p>
 
 <h2>Step 1: map every image source in the office</h2>
 <p>Walk the office, operatory by operatory, and list every device that produces an image. For each one, write down:</p>
@@ -253,6 +261,8 @@
         <h4>Services</h4>
         <ul>
           <li><a href="/services#managed-it">Managed IT support</a></li>
+          <li><a href="/managed-it-services">Managed IT services</a></li>
+          <li><a href="/business-it-support">Business IT support</a></li>
           <li><a href="/free-it-assessment">Free IT assessment</a></li>
           <li><a href="/services#cybersecurity">Cybersecurity</a></li>
           <li><a href="/services#deployment">Hardware deployment</a></li>

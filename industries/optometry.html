@@ -93,10 +93,26 @@
         },
         {
           "@type": "Question",
+          "name": "How long do optometry records and images need to be kept in BC?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The College of Health and Care Professionals of BC practice standard on records calls for a complete patient record to be kept for at least 16 years from the last encounter, or 16 years from the patient reaching the age of majority, whichever is later. Confirm with the college how it applies to your charts and images. On the IT side, that means planning for records to stay readable through several changes of software and equipment."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Our OCT computer still runs Windows 10. Do we have to replace it?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not necessarily straight away, but it needs a plan. Microsoft ended support for Windows 10 on October 14, 2025. Ask the equipment vendor which versions they support before changing anything. Until it is upgraded or replaced, keep it on its own network segment, block web browsing and email on it, and make sure its scans are stored and backed up somewhere else."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "How much does managed IT support cost for an optometry clinic?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Our managed IT support is $95 per user per month, with a minimum of 5 users and a 1-year agreement. It is delivered remotely during business hours. Microsoft 365 licences, after-hours support and on-site visits are billed separately, although on-site visits are free if the problem cannot be fixed remotely. One-time costs for a new clinic build are covered in our optometry clinic setup cost guide."
+            "text": "Our managed IT support is $95 per user per month, with a minimum of 5 users and a 1-year agreement. It is delivered remotely during business hours. Microsoft 365 licences, after-hours support and on-site visits are billed separately, although on-site visits are free if the problem cannot be fixed remotely. Custom billing is available for fewer than 5 users. One-time costs for a new clinic build are covered in our optometry clinic setup cost guide."
           }
         },
         {
@@ -104,7 +120,7 @@
           "name": "What privacy rules apply to an optometry clinic's IT in BC?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Private optometry practices in BC are generally subject to the Personal Information Protection Act (PIPA), and the College of Optometrists of BC sets professional expectations for patient records. Your college, professional association and counsel can confirm what applies to you. We help put technical safeguards in place and document them."
+            "text": "Private optometry practices in BC are generally subject to the Personal Information Protection Act (PIPA), and the College of Health and Care Professionals of BC (CHCPBC), which replaced the College of Optometrists of BC in June 2024, sets professional expectations for patient records. Your college, professional association and counsel can confirm what applies to you. We help put technical safeguards in place and document them."
           }
         },
         {
@@ -140,7 +156,15 @@
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu">☰</button>
     <nav class="site-nav" id="site-nav" aria-label="Primary">
       <ul>
-        <li><a href="/services">Services</a></li>
+        <li class="has-dropdown">
+          <a href="/services">Services</a>
+          <ul class="submenu">
+            <li><a href="/services">All services</a></li>
+            <li><a href="/managed-it-services">Managed IT services</a></li>
+            <li><a href="/business-it-support">Business IT support</a></li>
+            <li><a href="/blog/how-to-choose-managed-it-provider-bc">How to choose a provider</a></li>
+          </ul>
+        </li>
         <li><a href="/industries" aria-current="page">Industries</a></li>
         <li><a href="/projects">Case studies</a></li>
         <li><a href="/capabilities">Capabilities</a></li>
@@ -219,12 +243,77 @@
             <li><strong>New builds, moves and expansions.</strong> Cabling for every lane, pretest station and dispensary position, an equipment list, imaging integration and a cut-over schedule. Our guide to <a href="/blog/optometry-clinic-it-setup-cost">what it costs to set up IT for a new optometry clinic</a> walks through a line-item budget.</li>
           </ul>
 
+          <h3 id="records">Keeping patient records readable for 16 years</h3>
+          <!-- TODO owner: chcpbc.org could not be opened when this was written (read as search excerpts only). Open the linked standard and confirm the 16-year wording, and that it applies to optometrists, before merging. -->
+          <p>
+            Since June 2024, BC optometrists and opticians have been regulated by the College of Health and Care Professionals of BC (CHCPBC). Its
+            <a href="https://chcpbc.org/wp-content/uploads/2026/05/Practice-Standard-Records.pdf" rel="noopener">practice standard on records</a>
+            calls for a complete patient record to be kept for at least 16 years from the last encounter,
+            or 16 years from the patient reaching the age of majority, whichever is later. For a child,
+            that can mean well over 20 years. Confirm with the college how it applies to your practice.
+          </p>
+          <p>
+            Few computers, imaging devices or software subscriptions last that long, so the IT question
+            is less "do we have a backup?" and more "will we still be able to open it?"
+          </p>
+          <ul class="checklist">
+            <li><strong>Plan for the software to change.</strong> Before you move to a new EMR or retire an imaging device, find out what comes across in full, what becomes a PDF, and how you will open the rest. Our guide to <a href="/blog/switching-practice-software-bc">switching practice software</a> covers the export and testing steps.</li>
+            <li><strong>Keep a way to view old scans.</strong> Files in a manufacturer's own format may need that manufacturer's viewer. Keep the installer, licence details and version number with the archive, or ask the vendor for an export in a standard format such as DICOM.</li>
+            <li><strong>Do not let backup settings decide retention.</strong> A backup that keeps 30 or 90 days of history protects you from a bad week. It is not a records archive, so the two need separate settings.</li>
+            <li><strong>Agree who holds the records.</strong> When an associate leaves or a practice is sold, the agreement should say who keeps the charts and images, and who can still get to them.</li>
+          </ul>
+
+          <h3 id="capture-computers">Older computers attached to diagnostic equipment</h3>
+          <p>
+            A good OCT or visual field analyser can outlast the computer that came with it. Microsoft
+            <a href="https://support.microsoft.com/en-us/help/5126256" rel="noopener">ended support for Windows 10</a>
+            on October 14, 2025, and some capture stations cannot simply be upgraded, because the
+            equipment vendor has to support the newer version first. For each one:
+          </p>
+          <ul class="checklist">
+            <li>Write down the device, its computer, the Windows version and the capture software version</li>
+            <li>Ask the vendor, in writing, which Windows versions, updates and security software they support, and what an upgrade costs</li>
+            <li>If it has to stay as it is for now, put it on its own network segment, allow only the connections it needs to save images, and block web browsing and email</li>
+            <li>Make sure scans do not live only on that computer; see <a href="/blog/optometry-image-backup-bc">how to back up OCT and retinal images</a></li>
+            <li>Set a replacement date and put it in the budget</li>
+          </ul>
+
+          <h3 id="dispensary">The dispensary, contact lens orders and online stores</h3>
+          <p>
+            The optical side of the clinic has its own logins: frame and lens suppliers, labs, insurer
+            portals, the point-of-sale system and sometimes an online store. They are often shared
+            between staff and forgotten when someone leaves.
+          </p>
+          <ul class="checklist">
+            <li><strong>One login per person where the supplier allows it,</strong> and a business password manager where it does not. See <a href="/blog/password-manager-clinic-law-firm-bc">password managers for clinics and law firms</a>.</li>
+            <li><strong>Opticians see what their work needs.</strong> A dispensing role usually needs the prescription and order history, not every clinical note and scan.</li>
+            <li><strong>Payment terminals on their own network segment,</strong> set up to your payment provider's rules.</li>
+            <li><strong>A phone call before changing banking details.</strong> If a supplier or lab emails new payment instructions, confirm on a number you already have.</li>
+          </ul>
+
+          <h3 id="downtime">When the system goes down with patients in the pretest room</h3>
+          <p>
+            A one-page plan at the front desk helps more than a binder nobody opens. For an optometry
+            clinic it should cover:
+          </p>
+          <ul class="checklist">
+            <li>Where to find today's schedule if the EMR or internet is unavailable, such as a copy printed or saved securely each morning</li>
+            <li>Paper forms for pretest results, refraction and prescriptions, and who enters them afterwards</li>
+            <li>Which devices can still capture without the network, and how those scans are matched to the right patient later</li>
+            <li>Which visits can go ahead without earlier scans on screen, which is the optometrist's decision</li>
+            <li>Who to call, in order: IT support, the EMR vendor, the equipment vendor and the internet provider</li>
+          </ul>
+          <p>
+            If the cause might be an attack rather than a fault, follow our
+            <a href="/blog/clinic-cyber-incident-response-bc">cyber incident response guide for BC clinics</a> instead of restarting things.
+          </p>
+
           <h3>What managed IT costs</h3>
           <p>
             Managed IT support is <strong>$95 per user per month</strong>, with a minimum of 5 users and
             a 1-year agreement, delivered remotely during business hours. Microsoft 365 licences,
             after-hours support and on-site visits are billed separately. On-site visits are free if
-            the problem cannot be fixed remotely. New-clinic builds and equipment projects are quoted
+            the problem cannot be fixed remotely. Custom billing is available for fewer than 5 users. New-clinic builds and equipment projects are quoted
             separately. <!-- TODO owner: confirm how shared pretest/dispensary logins and part-time optometrists are counted as "users". -->
           </p>
 
@@ -238,7 +327,7 @@
 
           <p>
             We are not a law firm or a regulator and do not give legal advice. What applies to your
-            practice is a question for the College of Optometrists of BC, your professional
+            practice is a question for the College of Health and Care Professionals of BC, your professional
             association and your own counsel. We help implement and document the technical safeguards.
           </p>
 
@@ -261,10 +350,14 @@
 <p>We support the server or workstations, network, backups, security and user accounts around your practice-management or EMR software, whether it is hosted in the clinic or in the cloud, and we coordinate with the software vendor on application-level issues. We do not replace the vendor's own support, and we work within their system requirements.</p>
 <h3>Can you connect our OCT, fundus camera and other diagnostic equipment to our EMR?</h3>
 <p>Yes, that is a core part of clinic work for us. We handle the capture computers, network, storage and permissions that diagnostic devices depend on, and work with the equipment and software vendors on the export or integration method they support. Diagnostic equipment often has strict vendor requirements, so we review them before changing anything.</p>
+<h3>How long do optometry records and images need to be kept in BC?</h3>
+<p>The College of Health and Care Professionals of BC practice standard on records calls for a complete patient record to be kept for at least 16 years from the last encounter, or 16 years from the patient reaching the age of majority, whichever is later. Confirm with the college how it applies to your charts and images. On the IT side, that means planning for records to stay readable through several changes of software and equipment.</p>
+<h3>Our OCT computer still runs Windows 10. Do we have to replace it?</h3>
+<p>Not necessarily straight away, but it needs a plan. Microsoft ended support for Windows 10 on October 14, 2025. Ask the equipment vendor which versions they support before changing anything. Until it is upgraded or replaced, keep it on its own network segment, block web browsing and email on it, and make sure its scans are stored and backed up somewhere else.</p>
 <h3>How much does managed IT support cost for an optometry clinic?</h3>
-<p>Our managed IT support is $95 per user per month, with a minimum of 5 users and a 1-year agreement. It is delivered remotely during business hours. Microsoft 365 licences, after-hours support and on-site visits are billed separately, although on-site visits are free if the problem cannot be fixed remotely. One-time costs for a new clinic build are covered in our optometry clinic setup cost guide.</p>
+<p>Our managed IT support is $95 per user per month, with a minimum of 5 users and a 1-year agreement. It is delivered remotely during business hours. Microsoft 365 licences, after-hours support and on-site visits are billed separately, although on-site visits are free if the problem cannot be fixed remotely. Custom billing is available for fewer than 5 users. One-time costs for a new clinic build are covered in our optometry clinic setup cost guide.</p>
 <h3>What privacy rules apply to an optometry clinic's IT in BC?</h3>
-<p>Private optometry practices in BC are generally subject to the Personal Information Protection Act (PIPA), and the College of Optometrists of BC sets professional expectations for patient records. Your college, professional association and counsel can confirm what applies to you. We help put technical safeguards in place and document them.</p>
+<p>Private optometry practices in BC are generally subject to the Personal Information Protection Act (PIPA), and the College of Health and Care Professionals of BC (CHCPBC), which replaced the College of Optometrists of BC in June 2024, sets professional expectations for patient records. Your college, professional association and counsel can confirm what applies to you. We help put technical safeguards in place and document them.</p>
 <h3>Can you assess our clinic on site?</h3>
 <p>Yes. Our free IT assessment is free with no obligation, and can be done on site at any location within 300 km of Abbotsford, or remotely.</p>
     </div>
@@ -315,6 +408,8 @@
         <h4>Services</h4>
         <ul>
           <li><a href="/services#managed-it">Managed IT support</a></li>
+          <li><a href="/managed-it-services">Managed IT services</a></li>
+          <li><a href="/business-it-support">Business IT support</a></li>
           <li><a href="/free-it-assessment">Free IT assessment</a></li>
           <li><a href="/services#cybersecurity">Cybersecurity</a></li>
           <li><a href="/services#deployment">Hardware deployment</a></li>

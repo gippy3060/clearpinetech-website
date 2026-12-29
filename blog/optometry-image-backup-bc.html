@@ -45,7 +45,7 @@
       "url": "https://clearpinetech.ca/blog/optometry-image-backup-bc",
       "mainEntityOfPage": { "@type": "WebPage", "@id": "https://clearpinetech.ca/blog/optometry-image-backup-bc" },
       "datePublished": "2026-11-15",
-      "dateModified": "2026-11-24",
+      "dateModified": "2026-12-28",
       "inLanguage": "en-CA",
       "image": "https://clearpinetech.ca/img/og-clearpine.png",
       "author": { "@id": "https://clearpinetech.ca/#organization" },
@@ -74,7 +74,15 @@
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu">☰</button>
     <nav class="site-nav" id="site-nav" aria-label="Primary">
       <ul>
-        <li><a href="/services">Services</a></li>
+        <li class="has-dropdown">
+          <a href="/services">Services</a>
+          <ul class="submenu">
+            <li><a href="/services">All services</a></li>
+            <li><a href="/managed-it-services">Managed IT services</a></li>
+            <li><a href="/business-it-support">Business IT support</a></li>
+            <li><a href="/blog/how-to-choose-managed-it-provider-bc">How to choose a provider</a></li>
+          </ul>
+        </li>
         <li><a href="/industries">Industries</a></li>
         <li><a href="/projects">Case studies</a></li>
         <li><a href="/capabilities">Capabilities</a></li>
@@ -106,7 +114,7 @@
     <div class="container">
       <article class="post-content">
 
-<p>Ask an optometry clinic where last year's OCT scans are stored and you will often get a pause. Some images are in the EMR. Some are on the capture computer attached to the OCT. Some are in the equipment vendor's review software on a server in the back room, and a few are in a folder someone set up years ago "temporarily". Each of those places needs a backup, and in many clinics at least one of them has none. This guide explains how to find every place your diagnostic images live and how to back them up so you could actually get them back. It is general technical information, not legal or clinical advice; the College of Optometrists of BC, your professional association and your own counsel can confirm what applies to your records.</p>
+<p>Ask an optometry clinic where last year's OCT scans are stored and you will often get a pause. Some images are in the EMR. Some are on the capture computer attached to the OCT. Some are in the equipment vendor's review software on a server in the back room, and a few are in a folder someone set up years ago "temporarily". Each of those places needs a backup, and in many clinics at least one of them has none. This guide explains how to find every place your diagnostic images live and how to back them up so you could actually get them back. It is general technical information, not legal or clinical advice; the College of Health and Care Professionals of BC, your professional association and your own counsel can confirm what applies to your records.</p>
 
 <h2>Why diagnostic images are the backup most clinics get wrong</h2>
 <p>Text records are small and usually live in one system. Diagnostic images are different in three ways that make them easy to miss:</p>
@@ -115,7 +123,7 @@
   <li><strong>They are large and they keep growing.</strong> Every patient visit with imaging adds to the archive, and images are rarely deleted. A backup that was sized correctly when the clinic opened can quietly run out of room a few years later.</li>
   <li><strong>They are hard to rebuild.</strong> If a progress note is lost, the optometrist can usually reconstruct the gist. A baseline OCT scan from three years ago cannot be retaken. Losing it means losing the comparison that makes the next scan meaningful.</li>
 </ul>
-<p>Private optometry practices in BC are generally subject to the Personal Information Protection Act (PIPA), which expects reasonable security arrangements for personal information, and the College sets expectations for keeping patient records. Diagnostic images are part of the patient record, so the same care applies to them as to the chart. <!-- TODO owner: confirm whether the College of Optometrists of BC's current records-retention guidance should be cited here, and the exact wording. --></p>
+<p>Private optometry practices in BC are generally subject to the Personal Information Protection Act (PIPA), which expects reasonable security arrangements for personal information, and the College sets expectations for keeping patient records. Diagnostic images are part of the patient record, so the same care applies to them as to the chart.</p>
 
 <h2>Step 1: map where every image actually lives</h2>
 <p>You cannot back up what you have not found. Walk through the clinic with a notepad (or ask your IT provider to) and, for each diagnostic device, answer these questions:</p>
@@ -170,7 +178,7 @@
   <li>Watch for backup jobs that start taking longer or failing for lack of space. They often fail quietly; see <a href="/blog/backups-probably-not-working">your backups are probably not working</a>.</li>
   <li>Before adding a new imaging device, estimate how much it will add to the archive and budget for it.</li>
 </ul>
-<p>Retention is a separate question. How long images must be kept, and when they can be deleted, is set by your record-keeping obligations, not by available disk space. Get that answer from the College or your advisors, then make sure your backups keep images at least that long.</p>
+<p>Retention is a separate question. How long images must be kept, and when they can be deleted, is set by your record-keeping obligations, not by available disk space. Our optometry page summarises the <a href="/industries/optometry#records">16-year BC records standard and what it means for IT</a>. Confirm how it applies to you with the College or your advisors, then make sure your image archive, and the backups of it, cover at least that long.</p>
 
 <h2>Step 7: test a restore, with a real scan</h2>
 <p>A backup is only proven when you have restored from it. At least a few times a year, and after any change to servers or imaging software:</p>
@@ -247,6 +255,8 @@
         <h4>Services</h4>
         <ul>
           <li><a href="/services#managed-it">Managed IT support</a></li>
+          <li><a href="/managed-it-services">Managed IT services</a></li>
+          <li><a href="/business-it-support">Business IT support</a></li>
           <li><a href="/free-it-assessment">Free IT assessment</a></li>
           <li><a href="/services#cybersecurity">Cybersecurity</a></li>
           <li><a href="/services#deployment">Hardware deployment</a></li>

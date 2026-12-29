@@ -724,3 +724,170 @@ Separate from the business/MSP SEO work. Scope: `/home-support/` URLs only.
 1. Blog: "Why does my printer go offline overnight?" (link Lexmark, Xerox and Brother pages; do not repeat the general offline checklist in the existing printer post), "Do I have to pay to activate my Roku?", "Why is my TV talking to me?".
 2. `ring` / `arlo` / `google-nest` cross-link on the Netgear page (Smart home and cameras).
 3. Housekeeping: add Acer to HP and Lenovo related links; add ASUS to TP-Link and Netgear related links; clear remaining stale lastmod warnings when those pages next change.
+
+## 2026-12-14
+- Added home-user blog post `/blog/why-is-my-tv-talking-to-me` ("Why Is My TV Talking to Me? How to Turn It Off", about 1,000 words, BlogPosting + Breadcrumb JSON-LD). It explains the two spoken features that cause the problem and how they differ: the menu voice (screen reader: Samsung Voice Guide, LG Audio Guidance, Sony TalkBack or Screen reader, Roku's spoken-menu setting) and audio description (a separate setting, also inside some apps). It gives six plain steps to turn them off, says a cable or satellite box has its own talking setting, explains that a talking menu is not a virus, and warns about "your TV is hacked" scam calls with CAFC and FTC links. Brand names are named in a disclaimer at top and bottom, with the never-call-first statement, CAD price note, US phone note and hours.
+- Linked from the smart TV hub (new "Is your TV reading the menus out loud?" line above "By brand"), and the post links to the Samsung, LG, Sony and Roku pages. Added to the blog index (list and JSON-LD) and `sitemap.xml`. Bumped lastmod for the blog index and the smart TV hub (clears a stale-lastmod warning on the hub).
+- Deliberately left out: model names and years, exact menu paths beyond "names differ by model", the Roku setting's exact name, remote button timings, and any claim about which models have the mute-hold shortcut.
+- `scripts/seo_audit.py`: 0 errors (30 warnings, all pre-existing title-length or lastmod notes on other pages).
+- Target keywords (CA + US): TV talking to me, TV reading menu out loud, turn off TV voice guide, Samsung Voice Guide off, LG audio guidance off, Sony TalkBack off, Roku screen reader off, TV talking help for seniors, audio description on TV.
+- Owner TODOs on the page: remote tool, payment methods, follow-up sessions (same as the other TV pages).
+- Note: the 12-12 (Shaw) and 12-13 (printer overnight) entries live on unmerged branches, so this section may need a trivial merge when they land (keep all entries).
+
+### Next steps
+1. Blog: "Do I have to pay to activate my Roku?" (check the Roku page's free-setup wording first so the two agree).
+2. Cross-link the Samsung, LG and Sony TV pages to the new TV-talking post (one line each in the "More" area).
+3. Netgear page: add a Ring/Arlo/Google Nest cross-link (smart home and cameras).
+4. Housekeeping: add Acer to the HP and Lenovo related links; add ASUS to the TP-Link and Netgear related links; clear remaining stale lastmod warnings on home-support pages when those pages next change.
+5. Owner TODOs still open site-wide: remote tool names for phones and TVs, French support and Chromebook support, two-session wording.
+
+## 2026-12-15
+- Added home-user blog post `/blog/do-i-have-to-pay-to-activate-my-roku` ("Do I Have to Pay to Activate My Roku? What Is Real", about 1,000 words, BlogPosting + Breadcrumb JSON-LD). It states that Roku setup and the Roku account are free, explains that adding a payment method for later purchases is not an activation fee and that a PIN blocks accidental buying, gives the real setup order (roku.com/link typed by hand, never an ad), lists signs of fake activation-fee sites, and sets out what to do after paying or letting someone connect (bank, disconnect, passwords, CAFC / ReportFraud.ftc.gov). Brand names are named in a disclaimer at top and bottom, with the never-call-first statement, CAD price note, US phone note and hours.
+- Consistent with the Roku page's existing free-setup wording (the Roku page is unchanged except for one extra "Read more" link to the post).
+- Linked from the blog index (list and JSON-LD) and `sitemap.xml`.
+- `scripts/seo_audit.py`: 0 errors (30 warnings, all pre-existing title-length or lastmod notes on other pages).
+- Target keywords (CA + US): do I have to pay to activate Roku, Roku activation fee scam, roku.com/link scam, Roku setup free, Roku PIN purchases, Roku help for seniors.
+- Owner TODOs on the Roku page: remote tool, payment methods, follow-up sessions (unchanged).
+
+### Next steps
+1. Cross-link the Samsung, LG and Sony TV pages to the TV-talking post (one line each in the "More" area).
+2. Netgear page: add a Ring/Arlo/Google Nest cross-link (smart home and cameras).
+3. Blog ideas: "Why does my printer go offline overnight?" (link Lexmark, Xerox and Brother pages; avoid repeating the general offline checklist in the existing printer post); "Why is my Wi-Fi slow upstairs?" already exists, so consider a mesh-vs-extender explainer linking the extender page.
+4. Housekeeping: add Acer to the HP and Lenovo related links; add ASUS to the TP-Link and Netgear related links; clear remaining stale lastmod warnings on home-support pages when those pages next change.
+5. Owner TODOs still open site-wide: remote tool names for phones and TVs, French support and Chromebook support, two-session wording.
+
+## 2026-12-16
+- Added home-user blog post `/blog/extender-or-mesh-which-do-you-need` ("Wi-Fi Extender or Mesh? Which One Your Home Needs", about 1,100 words, BlogPosting + Breadcrumb JSON-LD). It explains in plain words what an extender does (repeats the signal, often cuts speed, belongs halfway, not in the weak room) versus a mesh system (one network name, units share the load, placement and wired links matter), gives a simple chooser, a three-spot speed test to run before buying, common money-wasting mistakes, and the honest limits (cannot fix the internet plan or provider faults). Brand-neutral: no brand names, so no brand disclaimer was needed; it carries the never-call-first statement, CAD price note, US phone note and hours.
+- Linked from the blog index (list and JSON-LD), the Wi-Fi extender setup page (one line under the "Try this first" checklist) and `sitemap.xml`. Bumped lastmod on the blog index and the extender page.
+- `scripts/seo_audit.py`: 0 errors.
+- Target keywords (CA + US): wifi extender or mesh, do I need a mesh wifi system, wifi extender vs mesh, weak wifi upstairs, wifi dead spot test.
+- Skipped this run: the Shaw brand page and the "Why does my printer go offline overnight?" post exist only on unmerged branches (`seo/home-2026-12-12`, `seo/home-2026-12-13`), so re-creating them here would conflict. Merge those first, then continue.
+
+### Next steps
+1. Once the Shaw (12-12) and printer-overnight (12-13) PRs land, cross-link the Shaw page from the router page's ISP list if it is not already there.
+2. Cross-link the Samsung, LG and Sony TV pages to the TV-talking post (one line each in the "More" area).
+3. Netgear page: add a Ring/Arlo/Google Nest cross-link (smart home and cameras).
+4. Housekeeping: add Acer to the HP and Lenovo related links; add ASUS to the TP-Link and Netgear related links.
+5. Owner TODOs still open site-wide: remote tool names for phones and TVs, French support and Chromebook support, two-session wording.
+
+## 2026-12-18
+- Cross-linked the Samsung, LG and Sony TV pages to the TV-talking post `/blog/why-is-my-tv-talking-to-me` with one line each in the "More" paragraph under the scam area. Bumped their `sitemap.xml` lastmod values to 2026-12-18.
+- `scripts/seo_audit.py`: 0 errors (warnings down from 122 to 119, from the lastmod bumps).
+- Target keywords (CA + US): TV talking to me, Samsung/LG/Sony TV voice guide off, TV reading menus out loud.
+- No new owner TODOs; the existing TV TODOs (remote tool, payment methods, follow-up sessions) are unchanged.
+- Housekeeping finding: several home-support branches are still unmerged, so their pages are missing from `main`. These include the Xfinity page (`seo/home-2026-10-23`/`10-24`), the Netgear page (`10-28`/`10-29`), the Brother-related printer hub change (`10-31`), the Wi-Fi slow upstairs post and extender link (`11-07`/`11-08`), the old-router post (`12-10`), the Shaw page (`12-12`), the printer-overnight post (`12-13`), the remote-tools reconciliation (`12-09-remote-tools`) and the Android phone pages (`12-17`). Future runs should not recreate these pages. The owner should merge them, in order, before more brand pages are added.
+
+### Next steps
+1. Owner to merge the unmerged home-support branches listed above (the oldest first), resolving the log and sitemap conflicts by keeping all entries and URLs.
+2. Once the Netgear page lands, add a Ring / Arlo / Google Nest cross-link on it (smart home and cameras).
+3. Once the Shaw page lands, link it from the router hub's ISP list if not already there.
+4. Housekeeping: add Acer to the HP and Lenovo related links; add ASUS to the TP-Link and Netgear related links.
+5. Owner TODOs still open site-wide: remote tool names for phones and TVs, French support and Chromebook support, two-session wording.
+
+## 2026-12-19
+- Housekeeping, focused on internal links between brand pages (no new URLs):
+  - `/home-support/wifi-router-help/netgear/`: new "Have a different router?" paragraph (TP-Link, ASUS, Linksys, Eero), a cross-link to the smart home cameras and doorbells hub, and a link to the extender-or-mesh post. Placed between the "What remote support cannot do" panel and the FAQ.
+  - `/home-support/wifi-router-help/tp-link/`: "Have a different router?" line (Netgear, ASUS, Eero).
+  - `/home-support/computer-help/hp/` and `/home-support/computer-help/lenovo/`: "Using an ASUS or an Acer?" line, so both brand pages link to the ASUS and Acer computer pages.
+  - Bumped `sitemap.xml` lastmod to 2026-12-19 for these four pages.
+- Target keywords (CA + US): Netgear router help, TP-Link help, HP laptop help, Lenovo laptop help (internal-link support only; no new keyword pages).
+- `scripts/seo_audit.py`: 0 errors (warnings down from 119 to 115, from the lastmod bumps).
+- Still unmerged on other branches (not recreated here): Shaw page (`seo/home-2026-12-12`) and printer-overnight post (`seo/home-2026-12-13`), plus the earlier branches listed on 2026-12-18.
+- No new owner TODOs. Existing TODOs (remote tool names on phone/TV pages, French and Chromebook support, two-session wording) are unchanged.
+
+### Next steps
+1. Owner to merge the unmerged home-support branches, oldest first, keeping all log entries and sitemap URLs.
+2. Once the Shaw page lands, link it from the router hub's ISP list if not already there.
+3. Blog idea: "Why does my printer go offline overnight?" once the 12-13 branch lands (avoid repeating the general offline checklist in the existing printer post).
+4. Add a Ring / Arlo / Google Nest cross-link on the TP-Link and Eero router pages if those pages gain a cameras section.
+
+## 2026-12-21
+- Added home-user blog post `/blog/why-is-my-computer-suddenly-slow` ("Why Is My Computer Suddenly Slow? Simple Checks", about 1,300 words, BlogPosting + Breadcrumb JSON-LD). Six checks in order: full restart, pending updates, drive nearly full (about 80 percent), start-up programs, the program using the most power (Task Manager / Activity Monitor), and the browser (tabs, extensions). It also covers warning signs (pop-ups and "speed-up" callers as scams), when an upgrade (SSD, memory) is worth asking about, and what a remote session can and cannot do. Covers the services list item "slow computers".
+- Brand notice: the post names Microsoft Windows and Apple Mac, so the disclaimer sits at top and bottom. It carries the never-call-first statement, the $100 CAD note, the US price and phone notes, and the hours.
+- Linked from the blog index (new card at the top of the list and JSON-LD), from `/home-support/computer-help/` (one line under the brand links), and in `sitemap.xml`. Bumped the computer-help sitemap lastmod to 2026-12-21.
+- `scripts/seo_audit.py`: 0 errors (115 warnings, all pre-existing lastmod or title notes on other pages).
+- Target keywords (CA + US): computer suddenly slow, why is my computer so slow, computer running slow fix, slow laptop help, slow computer help for seniors, remote computer help slow.
+- Not recreated this run: data recovery page (on open PR branch `seo/home-2026-12-20`), Shaw ISP page (`seo/home-2026-12-12`), printer-overnight post (`seo/home-2026-12-13`). Those pages stay out of `main` until their PRs land, so this post does not link to them.
+- Owner TODOs: none new. The post names no remote tool, so the open site-wide TODOs (remote tool names, payment methods, follow-up sessions) do not apply here.
+
+### Next steps
+1. Owner to merge the open home-support PRs, oldest first, keeping all log entries and sitemap URLs.
+2. Once the data-recovery page is on `main`, write "What to do if you accidentally emptied the Recycle Bin" and link it to that page (avoid repeating its checklist).
+3. Once the Shaw page lands, link it from the router hub's ISP list if not already there.
+4. Housekeeping: clear the stale lastmod warnings on the computer-help brand pages when they next change.
+
+## 2026-12-22
+- Audited the backlog against `main` first. Priority items 1–6 already have pages on `main` (hub, printer, Wi-Fi, seniors, computer, virus, email, phone, TV, extender, smart home, all listed brand pages, and the existing blog posts). The remaining gaps are either on unmerged PR branches (Shaw page, printer-overnight post, data recovery page, Android phone page, remote-tools reconciliation), which this run does not recreate, or duplicates of existing content.
+- Added blog post `/blog/why-does-my-wifi-keep-dropping` ("Why Does My Wi-Fi Keep Dropping? Simple Checks", about 1,100 words, BlogPosting + Breadcrumb JSON-LD). Nine checks in order: restart the device, forget and rejoin the network, restart router and modem, test with a cable if available, check the internet line (lights and outage notices, which the internet company must fix), keep the router cool, reduce interference, router firmware, device Wi-Fi software. It covers warning signs (booster/speed-up pop-ups, remote-access callers, gift-card payment requests) and what a remote session cannot do.
+- Brand-neutral copy: no brand names, so no brand disclaimer is needed. The post carries the never-call-first statement, the $100 CAD note, the US price and phone notes, the hours, and the CAFC and FTC reporting links.
+- Linked from the Wi-Fi & router hub ("Weak or slow Wi-Fi" card), from the "slow upstairs" post, from the blog index (new top card and JSON-LD), and added to `sitemap.xml`.
+- Target keywords (CA + US): Wi-Fi keeps dropping, Wi-Fi keeps disconnecting, internet keeps dropping, Wi-Fi cuts out, drops in the evening.
+- `scripts/seo_audit.py`: 0 errors.
+- Owner TODOs: the post keeps the existing `TODO owner: confirm remote tool used and accepted payment methods` comment, the same open item as the other posts. No new TODOs.
+
+### Next steps
+1. Owner to merge the open home-support PRs, oldest first, keeping all log entries and sitemap URLs.
+2. Once the data-recovery page is on `main`, write "What to do if you accidentally emptied the Recycle Bin" and link it there.
+3. Once the Shaw page lands, link it from the router hub's ISP list if not already there.
+4. Possible next blog topic that does not duplicate existing posts: "Why does my Wi-Fi slow down only in the evening?" (link to the drops post and the router pages).
+
+## 2026-12-23
+- Audited the backlog against `main`. Priority items 1–6 are on `main`. Data recovery has no page on `main` (it sits on the open `seo/home-2026-12-20` PR, which is based on an old `main`), so this run took the next item from the 12-22 list instead: a blog post for data recovery basics that does not depend on that page.
+- Added blog post `/blog/what-to-do-if-you-emptied-the-recycle-bin` ("I Emptied the Recycle Bin by Mistake? What to Do Next", about 1,270 words, BlogPosting + Breadcrumb JSON-LD). Steps in order: stop using the drive, check the Recycle Bin, Trash, Photos "Recently Deleted" and cloud trash, check File History or Time Machine, then careful use of recovery programs (maker's own site only, run from a different drive). It covers why recovery sometimes fails, the signs of a failing drive (stop, and use a specialist lab), and "recovery" scam calls.
+- Brand notice: the post names Microsoft (Windows, OneDrive), Apple (Mac, iPhone, iCloud) and Google (Google Drive). The disclaimer sits at top and bottom. It carries the never-call-first statement, the $100 CAD note, the US price and phone notes, the hours and the Pacific Time wording.
+- Linked from the blog index (new top card and JSON-LD), from `/home-support/computer-help/` (one line under the slow-computer link), and in `sitemap.xml`. Bumped lastmod for the blog index and the computer-help hub.
+- Target keywords (CA + US): emptied recycle bin by mistake, recover deleted files Windows, undo empty recycle bin, recover deleted files Mac Trash, recover deleted photos iPhone, deleted file recovery help, remote computer help deleted files.
+- `scripts/seo_audit.py`: 0 errors.
+- Owner TODO (in the post as an HTML comment): confirm the scope of recovery checks included in the $100 CAD remote session and whether any recovery work is charged separately. This is not a confirmed fact.
+
+### Next steps
+1. Owner to merge the open home-support PRs, oldest first, keeping all log entries and sitemap URLs. The data-recovery PR branch (`seo/home-2026-12-20`) is out of date with `main`: rebase it, rather than merging, before it lands.
+2. Once the data-recovery page is on `main`, link it from the new Recycle Bin post (Step 4 and the closing "Deleted something" paragraph).
+3. Once the Shaw page lands, link it from the router hub's ISP list if not already there.
+4. Blog idea that does not repeat the existing posts: "Why does my Wi-Fi slow down only in the evening?" (link the drops post and the router pages).
+
+## 2026-12-24
+- Audited the backlog against `main`. Priority items 1–6 are on `main`, and the open-PR items (Shaw page, data recovery, printer-overnight post, Android phone page) were left alone. The service list still had no dedicated page for backups, which is part of "Computers and software" and was only mentioned inside other pages.
+- Added `/home-support/backup-help/` ("Remote Backup Help for Home Computers and Phones", title "Backup Help for Home Computers and Phones | $100 CAD"). Covers setting up automatic backups (File History or cloud on Windows, Time Machine on Mac, iCloud on iPhone, Backup on Android), a "Check your backup today" checklist with a one-file restore test, a second-copy habit, the limits of recovery, ransomware and "backup cleaner" pop-up warnings, and FAQ. Written in plain words for a non-technical reader.
+- Brand notice: names Microsoft (Windows, OneDrive), Apple (Mac, iPhone, iCloud, Time Machine) and Google (Android, Google Photos, Google Drive). Disclaimer sits at top and bottom. Carries the never-call-first statement, $100 CAD note, US price and phone notes, hours with Pacific Time wording, and Service + Offer + FAQPage + Breadcrumb JSON-LD.
+- Linked from the hub's computer card, the computer-help "Backups" card, and `sitemap.xml`. Bumped lastmod for the computer-help and hub entries.
+- Target keywords (CA + US): backup help for seniors, how to back up my computer, Windows backup help, Mac Time Machine help, iPhone backup help, remote backup setup, photos backup help.
+- Deliberately not stated as fact (owner TODO in the page head comment): which remote tool is used, and whether backup setup is included in the $100 CAD session or charged separately.
+- `scripts/seo_audit.py`: 0 errors.
+
+### Next steps
+1. Owner to merge the open home-support PRs, oldest first, keeping all log entries and sitemap URLs.
+2. Once the data-recovery page is on `main`, link it from the backup page's limits list and from the Recycle Bin post.
+3. Add `/home-support/backup-help/` to the footer lists on the hub and computer-help once the owner confirms the remote-tool and backup-fee questions.
+4. Blog idea that does not repeat existing posts: "Why does my Wi-Fi slow down only in the evening?" (link the drops post and the router pages).
+
+## 2026-12-26
+- Checked the backlog first. Priority items 1–6 are on `main` (hub, printer, Wi-Fi, seniors, computer, virus, email, phone/TV/extender/camera, brand pages, most blog posts). Open unmerged home-support branches already cover: Shaw Wi-Fi page, data recovery page, Android phone and Samsung/Pixel pages, printer-overnight post, evening Wi-Fi post and a backup/router-safety set. I did not repeat any of them. The iPhone page already covers iPad, so no separate iPad page was added.
+- Gap found: Wi-Fi parental controls is in the service list but had no answer page. Added `/blog/how-to-set-up-wifi-parental-controls` ("Wi-Fi Parental Controls at Home: Simple Setup"). It explains the three places the settings can live (device, internet company account, router), which to pick, a five-step setup, gaps to watch (mobile data bypasses Wi-Fi rules, guest networks, browsers/VPNs, settings lost on router replacement), and a warning about calls and pop-ups claiming to be from the internet company.
+- Brand notice: names Apple, Google and Microsoft (Screen Time, Family Link, Family Safety) and carries the disclaimer at top and bottom. Internet companies are named only generically ("your internet company"). Never-call-first statement, $100 CAD note, US price and phone notes, hours with Pacific Time wording and the Canada and US footer all carried over from the Wi-Fi-upstairs post.
+- Linked from the blog index (top of list), the Wi-Fi & router hub (after the slow-Wi-Fi paragraph) and `sitemap.xml`.
+- No city pages, no PR-backlog files and no `main` changes were touched beyond the three link edits above.
+- Target keywords (CA + US): Wi-Fi parental controls, how to set up parental controls on Wi-Fi, pause internet at bedtime, block websites home router, Screen Time / Family Link help.
+- `scripts/seo_audit.py`: 0 errors.
+- Owner confirmed 2026-12-26: setting up parental controls is included in the flat $100 CAD remote session. The page now says so. No TODO remains.
+
+### Next steps
+1. Owner to merge the open home-support PRs, oldest first (`seo/home-2026-10-07-no-fix`, `remote-tools`, then the 12-10 to 12-25 branches), keeping all log entries and sitemap URLs. Expect a `sitemap.xml` conflict; keep every URL.
+2. Once the Shaw and Samsung/Pixel pages are on `main`, link them from the phone and Wi-Fi hubs.
+3. Once the data-recovery page is on `main`, link it from the backup page and the Recycle Bin post.
+4. Blog idea that does not repeat existing posts: "Why does my computer restart by itself?" (link virus and slow-computer pages; include a Windows update check and a power-supply caution for laptops).
+
+## 2026-12-27
+- Priority items 1–6 are on `main` or in open PRs (Shaw, data recovery, Android phone, printer-overnight, evening Wi-Fi), so this run took the next blog idea from the 12-26 list and repeated none of them.
+- Added `/blog/why-does-my-computer-restart-by-itself` ("Why Does My Computer Restart by Itself? Simple Checks", BlogPosting + Breadcrumb JSON-LD). It starts from what the reader saw before the restart, then covers updates and active hours, heat, power, recent changes, and Reliability history or the Mac problem report. It includes safety advice (swollen battery, burning smell, never open a power supply) and says which cases need a local repair shop instead of a remote session.
+- Sources checked by search: Apple's article on Macs that restarted because of a problem (linked from the post). Windows menu names come from search results and general knowledge, not a live check on a Windows PC; the post says wording can differ.
+- Brand notice (Microsoft, Apple) at top and bottom. Carries the never-call-first statement, $100 CAD, no-fix-no-charge, US price and phone notes, and hours.
+- Linked from the computer-help hub, the slow-computer post and the blog index (list and JSON-LD). Added to `sitemap.xml`; bumped lastmod for those three pages.
+- Target keywords (CA + US): why does my computer restart by itself, computer keeps restarting, laptop restarts on its own, PC randomly restarts, Mac restarted because of a problem.
+- `scripts/seo_audit.py`: 0 errors. No new owner TODOs.
+
+### Next steps
+1. Owner to merge or close the open home-support PRs, oldest first, keeping all log entries and sitemap URLs.
+2. Once the data-recovery page is on `main`, link it from the backup page, the Recycle Bin post and this post.
+3. Blog idea that does not repeat existing posts: "Why is there no sound on my computer?" (check open PRs first).
+4. The iPhone and printer-offline posts were retitled on 2026-12-26; leave those titles alone until late January 2027.

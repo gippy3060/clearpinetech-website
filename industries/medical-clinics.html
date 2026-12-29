@@ -120,7 +120,7 @@
           "name": "How much does managed IT support cost for a medical clinic?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Our managed IT support is $95 per user per month, with a minimum of 5 users and a 1-year agreement. It is delivered remotely during business hours. Microsoft 365 licences, after-hours support and on-site visits are billed separately, although on-site visits are free if the problem cannot be fixed remotely. A free IT assessment will tell you what your clinic needs before you commit."
+            "text": "Our managed IT support is $95 per user per month, with a minimum of 5 users and a 1-year agreement. It is delivered remotely during business hours. Microsoft 365 licences, after-hours support and on-site visits are billed separately, although on-site visits are free if the problem cannot be fixed remotely. Custom billing is available for fewer than 5 users. A free IT assessment will tell you what your clinic needs before you commit."
           }
         },
         {
@@ -164,7 +164,15 @@
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu">☰</button>
     <nav class="site-nav" id="site-nav" aria-label="Primary">
       <ul>
-        <li><a href="/services">Services</a></li>
+        <li class="has-dropdown">
+          <a href="/services">Services</a>
+          <ul class="submenu">
+            <li><a href="/services">All services</a></li>
+            <li><a href="/managed-it-services">Managed IT services</a></li>
+            <li><a href="/business-it-support">Business IT support</a></li>
+            <li><a href="/blog/how-to-choose-managed-it-provider-bc">How to choose a provider</a></li>
+          </ul>
+        </li>
         <li><a href="/industries" aria-current="page">Industries</a></li>
         <li><a href="/projects">Case studies</a></li>
         <li><a href="/capabilities">Capabilities</a></li>
@@ -219,12 +227,13 @@
 
           <h3>What clinics typically need</h3>
           <ul class="checklist">
-            <li><strong>A stable environment for your EMR or practice software.</strong> Whether you run OSCAR Pro, Accuro, TELUS PS Suite, Med Access or dental and optometry practice-management software, the workstations, server (if any), network and permissions around it need to be patched, documented and fast. We work alongside your software vendor rather than replacing their support. See <a href="#emr-hosting">how the hosting model changes what needs looking after</a>.</li>
+            <li><strong>A stable environment for your EMR or practice software.</strong> Whether you run OSCAR Pro, Accuro, TELUS PS Suite, Med Access or dental and optometry practice-management software, the workstations, server (if any), network and permissions around it need to be patched, documented and fast. We work alongside your software vendor rather than replacing their support. See <a href="#emr-hosting">how the hosting model changes what needs looking after</a>. If you are moving to a new system, our guide to <a href="/blog/switching-practice-software-bc">switching practice software without losing records</a> covers the export, reconciliation and cutover steps.</li>
             <li><strong>Privacy safeguards you can show.</strong> Unique user accounts, role-based access, encryption of laptops and servers, screen locks and audit-friendly logging. These are the technical side of your obligations under PIPA; see <a href="/blog/pipeda-compliance-clinic-it">PIPEDA and clinic IT</a> for how we translate them.</li>
             <li><strong>Backups that restore.</strong> Backup to a stated recovery objective, including the EMR database and imaging, with restores tested rather than assumed. See <a href="/blog/emr-backup-best-practices-bc-clinics">EMR backup best practices for BC clinics</a> and <a href="/blog/backups-probably-not-working">why backups quietly fail</a>.</li>
             <li><strong>Ransomware readiness.</strong> Patching, endpoint protection, multi-factor authentication, network segmentation and an offline or immutable backup copy, plus a plain-language plan for the first hour of an incident. See <a href="/blog/five-clinic-security-gaps">five security gaps we see in clinics</a> and <a href="/blog/clinic-cyber-incident-response-bc">cyber incident response for BC clinics</a>.</li>
             <li><strong>Secure fax and referral workflow.</strong> Many clinics still depend on fax. We help review whether e-fax or secure messaging fits your workflow and how those documents are stored and accessed. See <a href="/blog/secure-efax-bc-clinics">secure e-fax for BC clinics</a>.</li>
             <li><strong>Email that protects patient information.</strong> MFA, spoofing protection and clear rules on what should not go by ordinary email. See <a href="/blog/clinic-email-security-bc">email security for BC clinics</a>.</li>
+            <li><strong>Video visits that stay private.</strong> If your physicians or specialists offer virtual follow-ups, they need a platform your clinic has chosen and set up, one private link per appointment and a plan for dropped calls. See <a href="/blog/virtual-care-video-security-bc-clinics">securing virtual care and video visits in a BC clinic</a>.</li>
             <li><strong>Imaging and diagnostic equipment.</strong> Vendor software with specific requirements and long replacement cycles has to integrate cleanly without exposing the rest of your network.</li>
             <li><strong>Front-desk reliability.</strong> Printers, card terminals, phones and Wi-Fi that work, with support that responds in clinic hours so your staff are not troubleshooting between patients.</li>
           </ul>
@@ -311,7 +320,7 @@
             Managed IT support is <strong>$95 per user per month</strong>, with a minimum of 5 users and
             a 1-year agreement, delivered remotely during business hours. Microsoft 365 licences,
             after-hours support and on-site visits are billed separately. On-site visits are free if
-            the problem cannot be fixed remotely.
+            the problem cannot be fixed remotely. Custom billing is available for fewer than 5 users.
             <!-- TODO owner: confirm how part-time physicians, locums and shared front-desk logins count as users. -->
           </p>
           <p>
@@ -350,7 +359,7 @@
 <h3>How should a clinic handle locum and part-time physician access?</h3>
 <p>Give every locum and physician their own named login with the right EMR role and multi-factor authentication, set an end date so access is removed when the locum leaves, and review the list of active accounts every quarter. Shared logins make it impossible to show who accessed a chart.</p>
 <h3>How much does managed IT support cost for a medical clinic?</h3>
-<p>Our managed IT support is $95 per user per month, with a minimum of 5 users and a 1-year agreement. It is delivered remotely during business hours. Microsoft 365 licences, after-hours support and on-site visits are billed separately, although on-site visits are free if the problem cannot be fixed remotely. A free IT assessment will tell you what your clinic needs before you commit.</p>
+<p>Our managed IT support is $95 per user per month, with a minimum of 5 users and a 1-year agreement. It is delivered remotely during business hours. Microsoft 365 licences, after-hours support and on-site visits are billed separately, although on-site visits are free if the problem cannot be fixed remotely. Custom billing is available for fewer than 5 users. A free IT assessment will tell you what your clinic needs before you commit.</p>
 <h3>Can you assess our clinic on site?</h3>
 <p>Yes. Our free IT assessment is free with no obligation, and can be done on site at any location within 300 km of Abbotsford, or remotely.</p>
 <h3>Where do you provide on-site service for clinics?</h3>
@@ -398,6 +407,8 @@
         <h4>Services</h4>
         <ul>
           <li><a href="/services#managed-it">Managed IT support</a></li>
+          <li><a href="/managed-it-services">Managed IT services</a></li>
+          <li><a href="/business-it-support">Business IT support</a></li>
           <li><a href="/free-it-assessment">Free IT assessment</a></li>
           <li><a href="/services#cybersecurity">Cybersecurity</a></li>
           <li><a href="/services#deployment">Hardware deployment</a></li>

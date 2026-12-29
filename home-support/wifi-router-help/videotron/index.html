@@ -94,7 +94,15 @@
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu">☰</button>
     <nav class="site-nav" id="site-nav" aria-label="Primary">
       <ul>
-        <li><a href="/services">Services</a></li>
+        <li class="has-dropdown">
+          <a href="/services">Services</a>
+          <ul class="submenu">
+            <li><a href="/services">All services</a></li>
+            <li><a href="/managed-it-services">Managed IT services</a></li>
+            <li><a href="/business-it-support">Business IT support</a></li>
+            <li><a href="/blog/how-to-choose-managed-it-provider-bc">How to choose a provider</a></li>
+          </ul>
+        </li>
         <li><a href="/home-support/">Home support</a></li>
         <li><a href="/industries">Industries</a></li>
         <li><a href="/projects">Case studies</a></li>
@@ -108,7 +116,7 @@
 </header>
 
 <main id="main">
-  <!-- TODO owner: confirm which remote-access tool is used, accepted payment methods, and whether follow-up sessions are included, before adding them to this page. -->
+  <!-- TODO owner: confirm whether follow-up sessions are included, before adding them to this page. -->
   <!-- TODO owner: confirm whether sessions can be offered in French; the FAQ currently says to ask and suggests a bilingual family member can join. -->
 
   <section class="page-header">

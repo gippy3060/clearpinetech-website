@@ -97,6 +97,7 @@ Query rows cover only part of the total, because Google hides rare queries.
 - The iPhone, unlicensed product and printer offline posts: new titles and descriptions, and an early link to home support. The iPhone post also has a new section on transferring after setup.
 - `/locations/langley` (changed 2026-12-28, measure from late January 2027): title, H1 and intro lead with "IT services"; new small-business and provider-comparison sections, worked prices, and an FAQ on offices under 5 users.
 - `/locations/surrey` (changed 2026-12-29, measure from late January 2027): title, H1 and intro now lead with "IT support"; new sections for small business IT support and comparing MSPs.
+- `/locations/burnaby` (changed 2026-12-30, measure from late January 2027): title, H1 and intro now lead with "IT support"; new sections for small business IT support and comparing MSPs.
 - Do not rewrite these titles again before there are at least 28 days of data.
 
 ## Keyword clusters → target page
@@ -114,7 +115,7 @@ Priority: A = build first, B = next, C = later. Status: `todo` / `done (URL)`.
 | IT support Surrey, managed IT Surrey | `/locations/surrey` | A | strengthened 2026-12-29; measure |
 | IT support Chilliwack, managed IT services Chilliwack, managed service provider Chilliwack | `/locations/chilliwack` (strengthen) | A | todo |
 | IT services Vancouver, managed IT Vancouver | `/locations/vancouver` (strengthen) **— primary for "Vancouver" terms**; the pillars link here | A (raised from B) | todo |
-| IT support Burnaby, managed IT Burnaby | `/locations/burnaby` (page exists; strengthen) | A | todo |
+| IT support Burnaby, managed IT Burnaby | `/locations/burnaby` | A | strengthened 2026-12-30; measure |
 | IT support New Westminster, IT support North Vancouver | `/locations/new-westminster`, `/locations/north-vancouver` (pages exist; strengthen) | B | todo |
 | IT support Richmond / Coquitlam / Delta | no page yet; add only with genuinely local content | C | todo |
 | outsourced IT department, IT outsourcing BC | `/managed-it-services` section + blog (supporting, not primary) | B | todo |

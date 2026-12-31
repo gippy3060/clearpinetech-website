@@ -125,6 +125,22 @@
         },
         {
           "@type": "Question",
+          "name": "How long does an allied health clinic in BC have to keep patient records?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For chiropractors, massage therapists, naturopathic physicians, acupuncturists and traditional Chinese medicine practitioners, the College of Complementary Health Professionals of BC sets a minimum of 16 years from the last entry or from the age of majority, whichever is later, unless other legislation requires something different. The rule also covers appointment logs, billing records and receipts. Physiotherapists and psychologists follow a separate college with its own 16-year standard. Confirm the details with your college before destroying any record."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is our booking software's own backup enough?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It helps, but it usually protects the vendor's service rather than your access to it. Ask how long deleted records can be recovered, what happens to your data when a subscription ends and what an export includes. Then keep a tested export of your own in a secure place, along with a backup of any files stored outside the platform."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "Can you assess our clinic on site?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -205,7 +221,7 @@
           <div class="tags">
             <span class="tag">Physiotherapy</span><span class="tag">Chiropractic</span>
             <span class="tag">Massage therapy</span><span class="tag">Naturopathy</span>
-            <span class="tag">Counselling and psychology</span>
+            <span class="tag">Acupuncture and TCM</span><span class="tag">Counselling and psychology</span>
           </div>
         </div>
         <div>
@@ -235,7 +251,74 @@
             <li><strong>Physiotherapy.</strong> Booking calendars, shared treatment rooms and, often, patient handouts or home exercise programs sent by email or a patient app. Check who can send client files to whom, and that the account doing the sending has multi-factor authentication. For booking and charting set-up, see <a href="/blog/physio-clinic-booking-software-security-bc">how to secure booking and charting software in a physio clinic</a>, and our <a href="/industries/physiotherapy">physiotherapy clinic IT page</a>.</li>
             <li><strong>Chiropractic and massage therapy.</strong> Front desks that handle packages and card payments, and registered massage therapists who rent rooms and bring their own laptops or phones. Separate logins and a written device standard matter most here. See our <a href="/industries/chiropractic">chiropractic and massage clinic IT page</a>.</li>
             <li><strong>Naturopathy.</strong> Some naturopathic clinics also sell products or receive outside lab reports. Card terminals and any online store should be set up and kept updated in line with your payment provider's rules, and lab reports that arrive by fax or e-fax should go to a protected inbox rather than a shared printer. We help with the network, accounts and devices around them.<!-- TODO owner: confirm naturopathic clinics that sell products are a current client type, and whether card terminal set-up is in scope for this offer. --></li>
+            <li><strong>Acupuncture and traditional Chinese medicine.</strong> Often one or two practitioners, sometimes with a dispensary at the front. Notes may include tongue photos or handwritten pages in more than one language. Photos should go straight into the chart rather than a personal camera roll, and scanned pages need file names that staff can search later. If you sell herbal products, keep the store or stock software on a separate login from patient records.</li>
             <li><strong>Counselling and psychology.</strong> Session notes, phone calls, video sessions and referral letters. Notes belong in the clinic's charting software, not on personal phones or in ordinary email. For a home-based practice, see <a href="/blog/counsellor-home-office-security-bc">securing a counsellor's home office</a>, and for referrals, <a href="/blog/secure-efax-bc-clinics">secure e-fax for BC clinics</a>.</li>
+          </ul>
+
+          <h3 id="records">One clinic, more than one regulator: patient records</h3>
+          <!-- TODO owner: cchpbc.ca and chcpbc.org could not be opened when this was written (read as search excerpts only). Open the two linked standards and confirm the 16-year wording, the April 1, 2026 start date and the list of professions before merging. -->
+          <p>
+            Allied health clinics often have several professions under one roof, and they do not all
+            answer to the same college. Two mergers in 2024 changed the names many clinic policies
+            still use:
+          </p>
+          <ul class="checklist">
+            <li><strong>Chiropractors, massage therapists, naturopathic physicians, acupuncturists and traditional Chinese medicine practitioners</strong> are regulated by the College of Complementary Health Professionals of BC (CCHPBC).</li>
+            <li><strong>Physiotherapists and psychologists</strong> are regulated by the College of Health and Care Professionals of BC (CHCPBC).</li>
+            <li><strong>Clinical counsellors</strong> should check with their own association. Our <a href="/industries/counselling#psychotherapy-regulation">counselling page</a> covers the regulation planned for 2027.</li>
+          </ul>
+          <p>
+            CCHPBC's <a href="https://cchpbc.ca/wp-content/uploads/2026/03/Pro.-Standard-Record-Keeping-FINAL-WM.pdf" rel="noopener">professional standard on record-keeping</a>, in force
+            since April 1, 2026, calls for records to be kept for at least 16 years from the last entry
+            or from the age of majority, whichever is later, unless other legislation requires
+            something different. CHCPBC's
+            <a href="https://chcpbc.org/wp-content/uploads/2026/05/Practice-Standard-Records.pdf" rel="noopener">practice standard on records</a>
+            also sets a 16-year minimum. If you hold files from before the new standard, ask your college
+            which period applies before you destroy anything. For your IT, a period that long means:
+          </p>
+          <ul class="checklist">
+            <li><strong>The records will outlive the software.</strong> Few clinics keep one booking or charting product for 16 years. Before you cancel one, export everything and open a sample to prove it is readable. See <a href="/blog/switching-practice-software-bc">switching practice software without losing records</a>.</li>
+            <li><strong>Backup history is not an archive.</strong> Many backup systems delete old versions after weeks or months. Closed files need a place of their own, with restricted access and a copy off site.</li>
+            <li><strong>Paper counts too.</strong> If you scan old charts, check the scans page by page and confirm with your college before shredding the originals.</li>
+            <li><strong>Someone has to know the disposal date.</strong> Keep a simple list of closed files and when each can be securely destroyed, including copies on old laptops and external drives.</li>
+          </ul>
+
+          <h3 id="appointment-logs">Appointment logs and billing records count too</h3>
+          <p>
+            The CCHPBC retention rule is not only about treatment notes. It also names appointment logs,
+            billing records and receipts, and the standard calls for a daily appointment log. These are
+            the records clinics most often lose, because they sit in a different system from the chart.
+          </p>
+          <ul class="checklist">
+            <li><strong>Map where each one lives.</strong> The schedule may be in the booking platform, receipts in the payment system and older invoices in accounting software or a spreadsheet on the front-desk computer.</li>
+            <li><strong>Check what an export includes.</strong> A "patient export" may leave out cancelled visits, past schedules or payment history. Ask the vendor in writing, then test it.</li>
+            <li><strong>Limit who can delete.</strong> Editing or deleting past appointments and invoices should need a manager's login, and the software should record who made the change where it supports that.</li>
+          </ul>
+
+          <h3 id="practitioner-leaves">When a practitioner leaves the clinic</h3>
+          <p>
+            Associates and room renters move on, and each practitioner has record duties to their own
+            college. Settle who will hold the files in the contract, with advice from your college or
+            lawyer, long before anyone gives notice. Then the technical steps are short:
+          </p>
+          <ul class="checklist">
+            <li>Agree in writing which records are transferred, which stay and in what format.</li>
+            <li>Send copies through an encrypted transfer or on an encrypted drive, never as ordinary email attachments, and have the recipient confirm the files open.</li>
+            <li>Check what the software does to a user's notes and calendar before you remove that user.</li>
+            <li>End booking, charting, email, Wi-Fi and billing portal access on the last day. Our <a href="/blog/locum-relief-staff-access-bc-clinics">temporary staff access guide</a> has a checklist you can reuse.</li>
+          </ul>
+
+          <h3 id="downtime">A one-page plan for the day the booking system is down</h3>
+          <p>
+            In a clinic with six treatment rooms, nobody can work from memory. Print a page for the front
+            desk and update it twice a year:
+          </p>
+          <ul class="checklist">
+            <li><strong>Today's schedule.</strong> Who saves or prints the day's list each morning, where it is kept, and when it is shredded.</li>
+            <li><strong>Paper forms.</strong> A small stack of blank intake, treatment note and receipt forms, and who enters them afterwards.</li>
+            <li><strong>Internet fallback.</strong> Which phone or backup connection the front desk can use, tested once with the real booking system.</li>
+            <li><strong>Who to call.</strong> The software vendor, the internet provider, the payment terminal company and your IT provider, with account numbers.</li>
+            <li><strong>When it is more than an outage.</strong> A ransom note, renamed files or a login nobody recognizes means disconnect that computer from the network and Wi-Fi, leave it on and call for help. See <a href="/blog/clinic-cyber-incident-response-bc">incident response for BC clinics</a>.</li>
           </ul>
 
           <h3>What managed IT costs</h3>
@@ -286,6 +369,10 @@
 <p>Private practices in BC are generally subject to the Personal Information Protection Act (PIPA), and each profession's regulatory college sets expectations for client records. Your college, association and counsel can confirm what applies to you. We help put technical safeguards in place and document them.</p>
 <h3>We are a naturopathic clinic that sells products. Does that change our IT?</h3>
 <p>It can. Card terminals and any online store need to follow your payment provider's set-up rules, and the network and accounts around them should be kept separate from clinical records. We help with those parts; your payment provider and your college set the rules for payments and client records.</p>
+<h3>How long does an allied health clinic in BC have to keep patient records?</h3>
+<p>For chiropractors, massage therapists, naturopathic physicians, acupuncturists and traditional Chinese medicine practitioners, the College of Complementary Health Professionals of BC sets a minimum of 16 years from the last entry or from the age of majority, whichever is later, unless other legislation requires something different. The rule also covers appointment logs, billing records and receipts. Physiotherapists and psychologists follow a separate college with its own 16-year standard. Confirm the details with your college before destroying any record.</p>
+<h3>Is our booking software's own backup enough?</h3>
+<p>It helps, but it usually protects the vendor's service rather than your access to it. Ask how long deleted records can be recovered, what happens to your data when a subscription ends and what an export includes. Then keep a tested export of your own in a secure place, along with a backup of any files stored outside the platform.</p>
 <h3>Can you assess our clinic on site?</h3>
 <p>Yes. Our free IT assessment is free with no obligation, and can be done on site at any location within 300 km of Abbotsford, or remotely.</p>
 

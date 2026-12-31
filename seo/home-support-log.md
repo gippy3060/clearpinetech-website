@@ -989,6 +989,25 @@ Separate from the business/MSP SEO work. Scope: `/home-support/` URLs only.
 - These two questions came from PRs #3 and #138. The owner asked to close both, plus #140 (duplicate of the live old-router post), without merging. Do not reuse those branches: their tool lists are out of date.
 - PRs #144, #146, #156, #162, #180, #189, #190 and #192 are merged, so the "merge open home-support PRs" step in earlier entries is done.
 
+## 2026-12-30
+- Priority items 1–6 are on `main`, so this run took the blog idea from the 12-28 and 12-29 lists. No page answered it.
+- Added `/blog/bluetooth-headphones-wont-connect-to-computer` ("Bluetooth Headphones Won't Connect to Computer? Simple Checks", BlogPosting + Breadcrumb JSON-LD). Covers headphones still connected to a phone, charging, Bluetooth missing or off, pairing mode, removing and re-pairing, choosing the sound output, poor call quality, dropouts, and testing with another device. Cautions for hearing aids, medical devices that rely on a phone's Bluetooth, and wireless mice.
+- Sources: search summaries of Microsoft's "Fix Bluetooth problems in Windows" and Apple's Mac accessory and AirPods pages. Pages were not opened and no steps were checked on a live PC or Mac. The phone-conflict, call-quality, dropout and hearing-aid advice is general knowledge.
+- Brand notice (Microsoft, Apple) at top and bottom, plus the never-call-first statement, $100 CAD, no charge if not fixed, and US price and phone notes.
+- **Hours:** this post says "8 am – 8 pm Pacific Time (Vancouver time)" and leaves out the other time zones on purpose. BC stopped changing its clocks in 2026, so the usual equivalents are one hour late from November to March (see "Owner decision" below).
+- Linked from the computer-help hub, the no-sound post and the blog index (list and JSON-LD). Added to `sitemap.xml`; bumped lastmod for those three pages.
+- Target keywords (CA + US): Bluetooth headphones won't connect to computer, headphones not connecting to laptop, pair Bluetooth headphones Windows 11, connect wireless headphones to Mac, Bluetooth speaker won't connect to laptop.
+- `scripts/seo_audit.py`: 0 errors.
+
+### Owner decision
+- **Winter hours in other time zones.** If Clearpine works 8 am – 8 pm on BC clocks, then from November to March that is 7 am – 7 pm in Seattle and Los Angeles, 8 am – 8 pm Mountain, 9 am – 9 pm Central, 10 am – 10 pm Eastern and 11 am – 11 pm Atlantic. Existing home-support pages still show the summer equivalents. They were not changed because the published hours are owner-set. `seo/cities-log.md` raises the same question. Source: https://news.gov.bc.ca/releases/2026AG0013-000209
+
+### Next steps
+1. Once the owner decides on winter hours, update every home-support page in one pass (the wording is nearly identical across them).
+2. Link the new computer setup page from the Mac, ASUS, Acer and Surface pages.
+3. Blog idea: "Why won't my computer turn on?" (safe checks first; be clear that many causes need a local repair shop).
+4. Leave the iPhone and printer-offline post titles alone until late January 2027.
+
 ## 2026-12-31
 - Priority items 1–6 are on `main`. Chose a Gmail post over the "computer won't turn on" idea: email is a core service with no Gmail article, and this problem can be fixed remotely (a dead computer usually can't).
 - Added `/blog/gmail-storage-full` ("Gmail Storage Full and Not Getting Email? How to Fix It", BlogPosting + Breadcrumb JSON-LD). Covers fake storage warnings, storage shared with Drive and Photos, the risk of deleting synced photos, four ways to make room, bounced mail, and Google One as an option.

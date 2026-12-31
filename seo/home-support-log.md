@@ -1004,3 +1004,15 @@ Separate from the business/MSP SEO work. Scope: `/home-support/` URLs only.
 3. Blog ideas: "iCloud storage is full: real message or scam?", "Yahoo Mail not working", "Why won't my computer turn on?".
 4. Link the new computer setup page from the Mac, ASUS, Acer and Surface pages.
 5. Leave the iPhone and printer-offline post titles alone until late January 2027.
+
+## 2026-12-31 (owner decision: winter hours)
+- The owner replied "yes" to the winter-hours question. Read as: show winter hours for other time zones. Updated the visible hours on 76 home-support pages and home-user posts. JSON-LD hours are unchanged.
+- Standard wording for new pages: "Monday – Friday, 8 am – 8 pm Pacific Time (Vancouver time). Winter hours elsewhere: US Pacific 7 am – 7 pm; US Mountain 8 am – 8 pm; Alberta, Saskatchewan and US Central 9 am – 9 pm; Manitoba and Eastern 10 am – 10 pm; Atlantic 11 am – 11 pm. From March 14, add one hour if your clocks go forward. Closed Saturday and Sunday."
+- **Correction to the 12-30 entry:** it gave one figure each for Mountain and Central. Alberta and Manitoba also stopped changing clocks in 2026, so they differ from US Mountain and US Central in winter. Checked against the IANA time-zone database (tzdata 2026.6).
+- Fixed the Arizona sentence on the Cox page: Arizona matches Vancouver all year.
+- City pages were not touched (separate routine). Toronto, Ottawa, Montreal, Manhattan, Bergen County and Miami still show 11 am – 11 pm Eastern and need 10 am – 10 pm. Calgary's 9 am – 9 pm is correct all year.
+- `sitemap.xml` lastmod was left alone: this is a small wording change, not new content.
+
+### Next steps
+1. **March 14, 2027:** switch to summer hours (US Pacific 8–8, US Mountain 9–9, US Central 10–10, Eastern 11–11, Atlantic 12 pm – 12 am; Alberta, Saskatchewan and Manitoba unchanged). Switch back on November 7, 2027.
+2. The routine's stored instructions still list the old equivalents; the owner should update them.

@@ -128,3 +128,24 @@ Added five owner-requested keyword groups to `seo/keyword-map.md` (section 4): B
 **Owner:** claim or create listings on Clutch, BBB and Yellow Pages, and ask clients for reviews.
 
 **Limits:** competitor sites could not be opened (blocked by the session's network settings), so competitor details come from search summaries.
+
+## 2026-12-31
+
+**Phrases checked (standard web search):** best MSP Lower Mainland; best managed IT provider Vancouver small business; small business IT support Vancouver / Abbotsford / Surrey / Langley; business IT support Vancouver pricing; and our own name.
+
+**Findings**
+- Clutch, DesignRush, The Manifest, GoodFirms and BBB listings fill most "best" results. Clearpine did not appear in any sampled result, including the search for our own name. This is a sampled search tool, not Google rank data.
+- Vancouver names not yet in the keyword map: Dyrand Systems, Neish Networks, Purplo Consulting (small-business focus), ITBCPRO Solutions (Burnaby), NYRO Dynamics, CyberITEX (sells single support sessions, $79 per 30 minutes, self-reported).
+- Hexafusion publishes small-business plans by endpoint count ($599 a month for 5 to 7, from a search summary).
+- The Vancouver page led with clinics and law firms and had no section for other small businesses.
+
+**Changes in this run**
+- `/locations/vancouver`: new title, description, H1 and intro; new sections on small business IT support and choosing between a downtown and a remote-first MSP; price examples for 10 and 25 users; two FAQs, also in the schema. Uses only prices and response targets the owner already confirmed. No "best" claim about Clearpine.
+- `/business-it-support`: link to the Vancouver page.
+- The 2026-12-30 Burnaby work was not merged, so it is included in this branch.
+
+**Next:** `/locations/new-westminster`, then `/locations/north-vancouver`.
+
+**Owner:** merge this branch, and say whether this routine may open a pull request each day. Claim or create listings on Clutch, BBB and Yellow Pages, and ask clients for reviews.
+
+**Limits:** competitor details come from search summaries. The one competitor site tried (hexafusion.com) was blocked by the session's network settings.

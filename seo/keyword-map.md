@@ -98,6 +98,7 @@ Query rows cover only part of the total, because Google hides rare queries.
 - `/locations/langley` (changed 2026-12-28, measure from late January 2027): title, H1 and intro lead with "IT services"; new small-business and provider-comparison sections, worked prices, and an FAQ on offices under 5 users.
 - `/locations/surrey` (changed 2026-12-29, measure from late January 2027): title, H1 and intro now lead with "IT support"; new sections for small business IT support and comparing MSPs.
 - `/locations/burnaby` (changed 2026-12-30, measure from late January 2027): title, H1 and intro now lead with "IT support"; new sections for small business IT support and comparing MSPs.
+- `/locations/vancouver` (changed 2026-12-31, measure from late January 2027): title, H1 and intro now lead with "IT support"; new sections for small business IT support and choosing an MSP.
 - Do not rewrite these titles again before there are at least 28 days of data.
 
 ## Keyword clusters → target page
@@ -114,7 +115,7 @@ Priority: A = build first, B = next, C = later. Status: `todo` / `done (URL)`.
 | IT support Langley, managed IT Langley | `/locations/langley` | A | strengthened 2026-12-28; measure |
 | IT support Surrey, managed IT Surrey | `/locations/surrey` | A | strengthened 2026-12-29; measure |
 | IT support Chilliwack, managed IT services Chilliwack, managed service provider Chilliwack | `/locations/chilliwack` (strengthen) | A | todo |
-| IT services Vancouver, managed IT Vancouver | `/locations/vancouver` (strengthen) **— primary for "Vancouver" terms**; the pillars link here | A (raised from B) | todo |
+| IT services Vancouver, managed IT Vancouver | `/locations/vancouver` (strengthen) **— primary for "Vancouver" terms**; the pillars link here | A (raised from B) | strengthened 2026-12-31; measure |
 | IT support Burnaby, managed IT Burnaby | `/locations/burnaby` | A | strengthened 2026-12-30; measure |
 | IT support New Westminster, IT support North Vancouver | `/locations/new-westminster`, `/locations/north-vancouver` (pages exist; strengthen) | B | todo |
 | IT support Richmond / Coquitlam / Delta | no page yet; add only with genuinely local content | C | todo |

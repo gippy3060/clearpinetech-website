@@ -988,3 +988,19 @@ Separate from the business/MSP SEO work. Scope: `/home-support/` URLs only.
 - Added two FAQs to the home-support hub, visible and in the FAQPage JSON-LD: "What remote tools do you use?" (Quick Assist, AnyDesk or LogMeIn, as the owner confirmed on 2026-12-22) and "What if you cannot fix my problem?" (no charge if it can't be fixed remotely).
 - These two questions came from PRs #3 and #138. The owner asked to close both, plus #140 (duplicate of the live old-router post), without merging. Do not reuse those branches: their tool lists are out of date.
 - PRs #144, #146, #156, #162, #180, #189, #190 and #192 are merged, so the "merge open home-support PRs" step in earlier entries is done.
+
+## 2026-12-31
+- Priority items 1–6 are on `main`. Chose a Gmail post over the "computer won't turn on" idea: email is a core service with no Gmail article, and this problem can be fixed remotely (a dead computer usually can't).
+- Added `/blog/gmail-storage-full` ("Gmail Storage Full and Not Getting Email? How to Fix It", BlogPosting + Breadcrumb JSON-LD). Covers fake storage warnings, storage shared with Drive and Photos, the risk of deleting synced photos, four ways to make room, bounced mail, and Google One as an option.
+- Sources: search summaries of Google's Gmail, Google One and Photos help pages, and May 2026 press reports on the 5 GB limit for some new accounts. support.google.com is blocked in this session, so no page was opened and no step was checked on a live account.
+- Brand notice (Google) at top and bottom, never-call-first statement, $100 CAD, no charge if not fixed, US price and phone notes. Hours say "Pacific Time (Vancouver time)" only, as in the 12-30 post (PR #196), while the winter-hours question is open.
+- Linked from the email-help page, the OneDrive storage post and the blog index (list and JSON-LD). Added to `sitemap.xml`; bumped lastmod for those three pages.
+- Target keywords (CA + US): Gmail storage full, Gmail not receiving emails storage full, Google storage full but nothing in Gmail, free up Gmail space, Google storage full email scam.
+- `scripts/seo_audit.py`: 0 errors.
+
+### Next steps
+1. Owner decision still open: winter hours in other time zones (details in PR #196).
+2. Merge PR #196 as well; keep both sets of blog index, sitemap and log entries.
+3. Blog ideas: "iCloud storage is full: real message or scam?", "Yahoo Mail not working", "Why won't my computer turn on?".
+4. Link the new computer setup page from the Mac, ASUS, Acer and Surface pages.
+5. Leave the iPhone and printer-offline post titles alone until late January 2027.

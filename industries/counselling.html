@@ -117,6 +117,22 @@
         },
         {
           "@type": "Question",
+          "name": "How long do BC psychologists and counsellors need to keep client records?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the profession. The College of Health and Care Professionals of BC, which regulates psychologists, calls for records to be kept for at least 16 years from the last encounter or from the client reaching the age of majority, whichever is later. Clinical counsellors and social workers should confirm the period with their own association or college. We help keep records stored securely and readable for the period you need."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can our clinicians use an AI note-taker in sessions?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "That is a decision for your practice, guided by your college or association and your privacy advisor. BC's privacy commissioner has published guidance on AI scribes under PIPA that covers consent, accuracy, security and retention, and the practice stays responsible for the information. On the technical side, we can help you find out which tools are already switched on, turn them off by default and restrict who can use them."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "Can you assess our practice on site?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -238,6 +254,68 @@
             <li><strong>Ransomware and phishing readiness.</strong> Patching, endpoint protection, MFA everywhere it is offered, and an offline or immutable backup copy. See <a href="/blog/five-clinic-security-gaps">five security gaps we see in clinics</a>.</li>
           </ul>
 
+          <h3 id="records">Client records: how long, and who holds them</h3>
+          <!-- TODO owner: chcpbc.org and bcacc.ca could not be opened when this was written (read as search excerpts only). Open the linked CHCPBC standard and confirm the 16-year wording and that it applies to psychologists, before merging. No BCACC retention period is stated because none could be confirmed. -->
+          <p>
+            The rules depend on who the clinician is. Psychologists in BC are regulated by the College
+            of Health and Care Professionals of BC (CHCPBC). Its
+            <a href="https://chcpbc.org/wp-content/uploads/2026/05/Practice-Standard-Records.pdf" rel="noopener">practice standard on records</a>
+            calls for a complete record to be kept for at least 16 years from the last encounter, or 16
+            years from the client reaching the age of majority, whichever is later. Clinical counsellors
+            and social workers should check with their own association or college. In a mixed group
+            practice, write down which rule applies to each clinician's files, then settle these points:
+          </p>
+          <ul class="checklist">
+            <li><strong>An associate leaves.</strong> Your contract should say who keeps the files. Close the login on the last day, but first check that removing the user does not delete or orphan the notes attached to it.</li>
+            <li><strong>A solo clinician retires, falls ill or dies.</strong> Someone needs a lawful, documented way to reach the records. Agree on who that is, and store the recovery details somewhere sealed, not in an email to a spouse.</li>
+            <li><strong>You change platforms.</strong> A cancelled subscription can end your access to old notes. Export everything, open a sample and decide where it will live first. See <a href="/blog/switching-practice-software-bc">switching practice software without losing records</a>.</li>
+            <li><strong>Records reach the end of their period.</strong> Secure disposal has to include exports, old laptops and synced folders, not only the main platform.</li>
+          </ul>
+
+          <h3 id="ai-scribes">AI note-takers and session transcripts</h3>
+          <!-- TODO owner: oipc.bc.ca could not be opened when this was written (read as search excerpts only). Open the linked guidance and confirm the consent, privacy impact assessment and vendor points before merging. -->
+          <p>
+            Tools that listen to a session and draft the note are now easy to switch on, sometimes from
+            inside a video platform you already pay for. In January 2026 BC's privacy commissioner
+            published <a href="https://www.oipc.bc.ca/documents/guidance-documents/3082" rel="noopener">guidance on AI scribes under PIPA</a>
+            for private healthcare organizations. It stresses that the practice stays responsible for
+            personal information when a vendor handles it. It covers consent, accuracy, security and
+            retention, and recommends a privacy impact assessment before you adopt a tool. Ask your
+            college or association whether it has its own position. Before anyone tries one with a client:
+          </p>
+          <ul class="checklist">
+            <li><strong>Find out what is already on.</strong> Check the video platform, the practice software, browser extensions and each clinician's phone. Meeting assistants can join a call because one person connected a calendar.</li>
+            <li><strong>Turn it off by default.</strong> Set it for the whole practice in the admin settings, so that using it is a decision and not an accident.</li>
+            <li><strong>Get vendor answers in writing.</strong> Where are audio and transcripts stored? How long are they kept? Are they used to train a model? Can you delete them, and will you be told when the product changes?</li>
+            <li><strong>Decide what happens to the raw audio.</strong> A recording can hold far more than the note does. Agree on how long it is kept, who can open it and how deletion is checked.</li>
+            <li><strong>Keep a person responsible for the note.</strong> The clinician reads and corrects every draft before it becomes part of the record.</li>
+          </ul>
+
+          <h3 id="testing">Psychological testing and report files</h3>
+          <p>
+            Practices that do assessments have files a talk-therapy practice does not: scoring software,
+            test data, long reports and records sent by schools, lawyers and insurers. These often sit
+            outside the practice platform, on one computer.
+          </p>
+          <ul class="checklist">
+            <li><strong>Know which computer the scoring depends on.</strong> If a program or licence is tied to a single laptop, record the licence details and how to reinstall it, and back up its data folder.</li>
+            <li><strong>Keep drafts in one place.</strong> Use a restricted folder with version history, not copies named "final" and "final 2" in a Downloads folder.</li>
+            <li><strong>Send finished reports by a secure link or portal,</strong> with an expiry date, and confirm the recipient's address before sending. The same care applies to <a href="/blog/secure-efax-bc-clinics">e-fax</a>.</li>
+            <li><strong>Limit psychometrist, student and admin access</strong> to the files they are working on, and end it with the placement. Our guide to <a href="/blog/locum-relief-staff-access-bc-clinics">temporary staff access</a> has a checklist.</li>
+          </ul>
+
+          <h3 id="psychotherapy-regulation">Getting ready for psychotherapy regulation in 2027</h3>
+          <!-- TODO owner: confirm the November 29, 2027 date and the current eligibility status on the linked CHCPBC page before merging (read as search excerpts only). -->
+          <p>
+            CHCPBC says that from November 29, 2027, people who practise psychotherapy in BC will need to
+            be licensed by the college. As of mid-2026, it had not yet set the eligibility requirements.
+            Check its <a href="https://chcpbc.org/legislation/regulating-psychotherapy/" rel="noopener">psychotherapy regulation page</a>
+            for whether and how this affects you. We cannot say what the college will ask of new
+            licensees, but tidy IT is useful either way: individual logins, a list of where client
+            records are kept, a tested backup and a written device standard. Those are easier to put in
+            place now than during a licence application.
+          </p>
+
           <h3>What managed IT costs</h3>
           <p>
             Managed IT support is <strong>$95 per user per month</strong>, with a minimum of 5 users and
@@ -287,6 +365,10 @@
 <p>Our managed IT support is $95 per user per month, with a minimum of 5 users and a 1-year agreement. It is delivered remotely during business hours. Microsoft 365 licences, after-hours support and on-site visits are billed separately, although on-site visits are free if the problem cannot be fixed remotely. Custom billing is available for fewer than 5 users. Our allied health cost guide shows example budgets.</p>
 <h3>What privacy rules apply to a counselling practice's IT in BC?</h3>
 <p>Private practices in BC are generally subject to the Personal Information Protection Act (PIPA), and your regulatory college or professional association sets expectations for client records and virtual practice. Your college, association and counsel can confirm what applies to you. We help put technical safeguards in place and document them.</p>
+<h3>How long do BC psychologists and counsellors need to keep client records?</h3>
+<p>It depends on the profession. The College of Health and Care Professionals of BC, which regulates psychologists, calls for records to be kept for at least 16 years from the last encounter or from the client reaching the age of majority, whichever is later. Clinical counsellors and social workers should confirm the period with their own association or college. We help keep records stored securely and readable for the period you need.</p>
+<h3>Can our clinicians use an AI note-taker in sessions?</h3>
+<p>That is a decision for your practice, guided by your college or association and your privacy advisor. BC's privacy commissioner has published guidance on AI scribes under PIPA that covers consent, accuracy, security and retention, and the practice stays responsible for the information. On the technical side, we can help you find out which tools are already switched on, turn them off by default and restrict who can use them.</p>
 <h3>Can you assess our practice on site?</h3>
 <p>Yes. Our free IT assessment is free with no obligation, and can be done on site at any location within 300 km of Abbotsford, or remotely.</p>
     </div>

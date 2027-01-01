@@ -149,3 +149,26 @@ Added five owner-requested keyword groups to `seo/keyword-map.md` (section 4): B
 **Owner:** merge this branch, and say whether this routine may open a pull request each day. Claim or create listings on Clutch, BBB and Yellow Pages, and ask clients for reviews.
 
 **Limits:** competitor details come from search summaries. The one competitor site tried (hexafusion.com) was blocked by the session's network settings.
+
+## 2027-01-01
+
+**Phrases checked (standard web search):** best MSP Lower Mainland; small business IT support Fraser Valley / Abbotsford / Langley / Surrey; business IT support Vancouver / Lower Mainland pricing; IT support New Westminster; IT support Maple Ridge / Pitt Meadows; and our own name, "Clearpine Technologies Abbotsford managed IT".
+
+**Findings**
+- Clutch and BBB listings still fill most "best MSP" results. Clearpine did not appear in any sampled result, including the search for our own name. This is a sampled search tool, not Google rank data.
+- Hexafusion has three separate pages each for New Westminster and Maple Ridge (IT support, managed IT, IT services). Its New Westminster page advertises a 15-minute first response in business hours.
+- New Westminster results also show NetDigix, ITBCPRO Solutions, Runabout Technology Services and DTM Systems (Clutch). Maple Ridge results show 2Tech Computing, Multitrends ITnet (Pitt Meadows) and Cloud9.
+- WildFrog Systems (Chilliwack, Abbotsford, Langley) appears through its Abbotsford chamber listing, and Integrity Tech through its Langley chamber listing.
+- All competitor details are self-reported or from directories, read as search excerpts only.
+
+**Changes in this run**
+- `/locations/new-westminster`: new title, description, H1 and intro; new small business IT support and choosing-an-MSP sections; worked prices, owner-confirmed response targets, and two FAQs (page and JSON-LD).
+- `/business-it-support`: link to the New Westminster page.
+- Carries the unmerged 2026-12-30 and 2026-12-31 Burnaby and Vancouver work from `claude/kind-cray-p45tyr`.
+- No new prices, response times or "best" claims.
+
+**Owner decisions needed**
+1. Merge this branch, and decide whether this routine may open a pull request each day.
+2. List Clearpine on Clutch and the Abbotsford and Langley chamber directories, and ask clients for reviews.
+
+**Next:** `/locations/north-vancouver`, then `/locations/maple-ridge`.

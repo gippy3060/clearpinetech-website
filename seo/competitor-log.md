@@ -172,3 +172,25 @@ Added five owner-requested keyword groups to `seo/keyword-map.md` (section 4): B
 2. List Clearpine on Clutch and the Abbotsford and Langley chamber directories, and ask clients for reviews.
 
 **Next:** `/locations/north-vancouver`, then `/locations/maple-ridge`.
+
+## 2027-01-02
+
+**Phrases checked (standard web search):** best MSP Lower Mainland; small business IT support Fraser Valley / Abbotsford / Surrey / Langley; business IT support Vancouver pricing; managed IT Burnaby; IT support North Vancouver / North Shore; and our own name, "Clearpine Technologies Abbotsford managed IT".
+
+**Findings**
+- Clutch and BBB listings still fill most "best MSP" results. Clearpine did not appear in any sampled result, including the search for our own name. This is a sampled search tool, not Google rank data.
+- North Vancouver results show local firms (SOS Computer Experts, ExploreIT Network Solutions, Technikel Solutions, HaileTech, IT Ideas), Cloud9 (c9s.ca) with two North Vancouver pages, and Hexafusion with three. Hexafusion advertises a 15-minute first response and no travel surcharge on the North Shore.
+- ExploreIT appears through its North Vancouver chamber listing, the same pattern as Integrity Tech (Langley) and WildFrog (Abbotsford).
+- Competitor details are self-reported or from directories, read as search excerpts only.
+
+**Changes in this run**
+- `/locations/north-vancouver`: new title, description, H1 and intro; new small business IT support and "local or remote-first" sections; worked prices, owner-confirmed response targets, and two FAQs (page and JSON-LD).
+- `/business-it-support`: link to the North Vancouver page.
+- Carries the unmerged 2026-12-30 to 2027-01-01 Burnaby, Vancouver and New Westminster work from `claude/kind-cray-j3v9p4`.
+- No new prices, response times or "best" claims.
+
+**Owner decisions needed**
+1. Merge this branch, and decide whether this routine may open a pull request each day.
+2. List Clearpine on Clutch and the Abbotsford chamber directory, and ask clients for reviews.
+
+**Next:** `/locations/maple-ridge`, then `/locations/mission`. After that, stop rewriting city pages until there are 28 days of Search Console data.

@@ -1,7 +1,7 @@
 # Competitive keyword map: Lower Mainland business IT
 
 Owned by the **Daily SEO, competitive keywords** routine. That routine re-checks
-competitors and updates this file. Last updated: 2027-01-01 (New Westminster page strengthened; see `seo/competitor-log.md`).
+competitors and updates this file. Last updated: 2027-01-02 (North Vancouver page strengthened; see `seo/competitor-log.md`).
 
 ## Who we're competing with (Oct 2026 snapshot)
 
@@ -100,6 +100,7 @@ Query rows cover only part of the total, because Google hides rare queries.
 - `/locations/burnaby` (changed 2026-12-30, measure from late January 2027): title, H1 and intro now lead with "IT support"; new sections for small business IT support and comparing MSPs.
 - `/locations/vancouver` (changed 2026-12-31, measure from late January 2027): title, H1 and intro now lead with "IT support"; new sections for small business IT support and choosing an MSP.
 - `/locations/new-westminster` (changed 2027-01-01, measure from early February 2027): title, H1 and intro now lead with "IT support"; new sections for small business IT support and choosing an MSP.
+- `/locations/north-vancouver` (changed 2027-01-02, measure from early February 2027): title, H1 and intro now lead with "IT support"; new sections for small business IT support and local versus remote-first MSPs.
 - Do not rewrite these titles again before there are at least 28 days of data.
 
 ## Keyword clusters → target page
@@ -118,7 +119,7 @@ Priority: A = build first, B = next, C = later. Status: `todo` / `done (URL)`.
 | IT support Chilliwack, managed IT services Chilliwack, managed service provider Chilliwack | `/locations/chilliwack` (strengthen) | A | todo |
 | IT services Vancouver, managed IT Vancouver | `/locations/vancouver` (strengthen) **— primary for "Vancouver" terms**; the pillars link here | A (raised from B) | strengthened 2026-12-31; measure |
 | IT support Burnaby, managed IT Burnaby | `/locations/burnaby` | A | strengthened 2026-12-30; measure |
-| IT support New Westminster, IT support North Vancouver | `/locations/new-westminster`, `/locations/north-vancouver` (pages exist; strengthen) | B | New Westminster strengthened 2027-01-01, measure; North Vancouver todo |
+| IT support New Westminster, IT support North Vancouver | `/locations/new-westminster`, `/locations/north-vancouver` (pages exist; strengthen) | B | New Westminster strengthened 2027-01-01, North Vancouver 2027-01-02; measure |
 | IT support Richmond / Coquitlam / Delta | no page yet; add only with genuinely local content | C | todo |
 | outsourced IT department, IT outsourcing BC | `/managed-it-services` section + blog (supporting, not primary) | B | todo |
 

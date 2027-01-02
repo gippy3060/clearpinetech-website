@@ -1051,3 +1051,18 @@ Separate from the business/MSP SEO work. Scope: `/home-support/` URLs only.
 2. Link the new computer setup page from the Mac, ASUS, Acer and Surface pages.
 3. Leave the iPhone and printer-offline post titles alone until late January 2027.
 4. March 14, 2027: switch the hours wording to summer (figures in the 12-31 owner-decision entry).
+
+## 2027-01-02
+- Priority items 1–6 are on `main` and no home-support PRs are open. Took the Yahoo Mail idea from the 01-01 list. Yahoo is a core email service and only had passing mentions on the email-help page.
+- Added `/blog/yahoo-mail-not-working` ("Yahoo Mail Not Working or Not Getting Email? What to Check", BlogPosting + Breadcrumb JSON-LD). Starts with one test (does mail.yahoo.com work?) and sends the reader to sign-in, missing email or mail-app steps. Also covers fake Yahoo support numbers, unknown filters or forwarding as a sign of a break-in, app passwords, and the 12-month inactive mailbox rule.
+- Sources: search summaries of Yahoo Help (SLN3517, SLN15241, SLN6349, SLN2090, SLN29338). help.yahoo.com is blocked in this session, so no Yahoo page was opened and no step was checked on a live account. The 20 GB figure comes from third-party reports, which conflict on regional cuts; recheck it when this page is next edited. The lockout, older-Outlook, Rogers/AT&T reset and local-only email advice is general knowledge.
+- Brand notice (Yahoo, Microsoft, Apple, Rogers, AT&T) at top and bottom, never-call-first statement, $100 CAD, no charge if not fixed, US price and phone notes, standard winter hours.
+- Linked from the email-help page, the Gmail storage post and the blog index (list and JSON-LD). Added to `sitemap.xml`; bumped lastmod for those three pages.
+- Target keywords (CA + US): Yahoo Mail not working, Yahoo Mail not receiving emails, can't sign in to Yahoo Mail, Yahoo Mail storage full, Yahoo Mail not working in Outlook. AT&T wording is for US searches, Rogers for Canadian ones.
+- `scripts/seo_audit.py`: 0 errors. No new owner TODOs.
+
+### Next steps
+1. Link the new computer setup page from the Mac, ASUS, Acer and Surface pages.
+2. Blog idea: "Why won't my computer turn on?" (safe checks first; many causes need a local shop).
+3. Leave the iPhone and printer-offline post titles alone until late January 2027.
+4. March 14, 2027: switch the hours wording to summer (figures in the 12-31 owner-decision entry).

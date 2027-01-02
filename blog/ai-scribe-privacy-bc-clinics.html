@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>AI Scribes for BC Clinics: Privacy and Setup | Clearpine</title>
+<meta name="description" content="What BC clinics should settle before using an AI scribe: PIPA consent, vendor questions, recordings, clinic devices, EMR notes and a four-week trial plan.">
+<link rel="canonical" href="https://clearpinetech.ca/blog/ai-scribe-privacy-bc-clinics">
+
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="theme-color" content="#123b2f">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Clearpine Technologies">
+<meta property="og:locale" content="en_CA">
+<meta property="og:url" content="https://clearpinetech.ca/blog/ai-scribe-privacy-bc-clinics">
+<meta property="og:title" content="Can a BC clinic use an AI scribe? Privacy, consent and setup">
+<meta property="og:description" content="What BC clinics should settle before using an AI scribe: PIPA consent, vendor questions, recordings, clinic devices, EMR notes and a four-week trial plan.">
+<meta property="og:image" content="https://clearpinetech.ca/img/og-clearpine.png">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/css/styles.css" as="style">
+<link rel="stylesheet" href="/css/styles.css">
+<script defer src="/js/main.js"></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://clearpinetech.ca/" },
+        { "@type": "ListItem", "position": 2, "name": "Insights", "item": "https://clearpinetech.ca/blog/" },
+        { "@type": "ListItem", "position": 3, "name": "Can a BC clinic use an AI scribe? Privacy, consent and setup", "item": "https://clearpinetech.ca/blog/ai-scribe-privacy-bc-clinics" }
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://clearpinetech.ca/blog/ai-scribe-privacy-bc-clinics#article",
+      "headline": "Can a BC clinic use an AI scribe? Privacy, consent and setup",
+      "description": "What BC clinics should settle before using an AI scribe: PIPA consent, vendor questions, recordings, clinic devices, EMR notes and a four-week trial plan.",
+      "url": "https://clearpinetech.ca/blog/ai-scribe-privacy-bc-clinics",
+      "mainEntityOfPage": { "@type": "WebPage", "@id": "https://clearpinetech.ca/blog/ai-scribe-privacy-bc-clinics" },
+      "datePublished": "2027-01-02",
+      "dateModified": "2027-01-02",
+      "inLanguage": "en-CA",
+      "image": "https://clearpinetech.ca/img/og-clearpine.png",
+      "author": { "@id": "https://clearpinetech.ca/#organization" },
+      "publisher": { "@id": "https://clearpinetech.ca/#organization" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do patients have to consent to an AI scribe in BC?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, plan on asking every patient before you record. Guidance from BC's privacy commissioner says private healthcare organizations should get express consent, spoken or written, and recommends noting the decision in the patient's file. The patient can say no or change their mind without it affecting their care."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is a HIPAA-compliant AI scribe good enough for a BC clinic?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not on its own. HIPAA is an American law. Private clinics in BC are generally covered by PIPA, so ask the vendor how it handles consent, storage, retention, secondary uses and breaches in a way that lets your clinic meet PIPA."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should we keep the audio recording of the visit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually not for long. The BC privacy commissioner's guidance says voice recordings should not be kept after transcription unless the clinic has a clear and reasonable purpose. Check what your regulatory college expects, especially if there is an open request or complaint about the visit."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a clinician use an AI scribe on a personal phone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only if the clinic has approved it and knows where the audio goes. Check whether the app stores recordings on the phone, whether backups copy them to a personal cloud account, and how access is removed when the person leaves. A clinic-owned device is easier to control."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/">
+      <svg class="brand-mark" viewBox="0 0 40 40" role="img" aria-label="Clearpine Technologies logo" xmlns="http://www.w3.org/2000/svg">
+        <rect width="40" height="40" rx="9" fill="#123b2f"/>
+        <path d="M20 8l6.5 11h-3.6L27 26.5h-4.4L20 32l-2.6-5.5H13L17.1 19h-3.6L20 8z" fill="#2d8a6b"/>
+        <rect x="18.7" y="27" width="2.6" height="6" rx="1.1" fill="#c9a227"/>
+      </svg>
+      <span class="brand-text">
+        <span class="brand-name">Clearpine</span>
+        <span class="brand-tag">Technologies</span>
+      </span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu">☰</button>
+    <nav class="site-nav" id="site-nav" aria-label="Primary">
+      <ul>
+        <li class="has-dropdown">
+          <a href="/services">Services</a>
+          <ul class="submenu">
+            <li><a href="/services">All services</a></li>
+            <li><a href="/managed-it-services">Managed IT services</a></li>
+            <li><a href="/business-it-support">Business IT support</a></li>
+            <li><a href="/blog/how-to-choose-managed-it-provider-bc">How to choose a provider</a></li>
+          </ul>
+        </li>
+        <li><a href="/industries">Industries</a></li>
+        <li><a href="/projects">Case studies</a></li>
+        <li><a href="/capabilities">Capabilities</a></li>
+        <li><a href="/about">About</a></li>
+        <li class="nav-phone"><a href="tel:+12362583060">(236) 258-3060</a></li>
+        <li><a class="btn btn-primary" href="/contact">Contact us</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-header">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="/">Home</a></li>
+          <li><a href="/blog/">Insights</a></li>
+          <li>Can a BC clinic use an AI scribe? Privacy, consent and setup</li>
+        </ol>
+      </nav>
+      <h1>Can a BC clinic use an AI scribe? Privacy, consent and setup</h1>
+      <p class="post-meta">Healthcare clinics &middot; <time datetime="2027-01-02">2 January 2027</time></p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <article class="post-content">
+
+        <p><strong>Short answer:</strong> yes, a private clinic in BC can use an AI scribe, as long as patients agree first, the clinic knows what the vendor does with the recording, and a clinician checks every note. BC's privacy commissioner published guidance on this in January 2026, and the College of Physicians and Surgeons of BC covers AI scribes in its own guideline. Most of the work is in choosing the product and setting it up, before the first appointment is recorded.</p>
+
+        <p>This guide is for clinic owners and managers, and it concentrates on the technical and practical side. It is general information, not legal or medical advice. Confirm your obligations with your regulatory college, your professional association and your own counsel. It covers private practices under BC's Personal Information Protection Act (PIPA). Health authorities and other public bodies follow a different law.</p>
+
+        <h2>What an AI scribe does with a visit</h2>
+        <p>An AI scribe listens to an appointment through a phone, tablet or computer microphone, turns the speech into text and drafts a clinical note. That one visit can leave several pieces of information behind:</p>
+        <ul>
+          <li>the audio recording</li>
+          <li>the full transcript</li>
+          <li>the draft note, and any letter or summary made from it</li>
+          <li>the final note in your EMR</li>
+          <li>account details and usage logs held by the vendor</li>
+        </ul>
+        <p>Each may be stored in a different place and kept for a different length of time. Before comparing features, ask the vendor to walk you through that list. If they can't say where each item goes and when it is deleted, choose another product.</p>
+
+        <h2>What BC's privacy commissioner says</h2>
+        <!-- TODO owner: oipc.bc.ca was blocked from the automated session, so this section was written from search excerpts and law-firm summaries. Open the linked guidance and confirm each bullet before merging. -->
+        <p>The Office of the Information and Privacy Commissioner for BC (OIPC) released <a href="https://www.oipc.bc.ca/documents/guidance-documents/3082" rel="noopener">PIPA and AI scribes: best practices for healthcare organizations in BC</a> on January 28, 2026. It is guidance, not a ruling on any product, and it includes a self-assessment checklist. The main points for a small clinic are:</p>
+        <ul>
+          <li><strong>The clinic stays responsible.</strong> Handing the recording to a vendor does not hand over your duties under PIPA.</li>
+          <li><strong>Consent should be express.</strong> The patient says or writes yes after hearing what the tool does, and the decision is noted in their file. They can change their mind later without it affecting their care.</li>
+          <li><strong>Voice recordings are sensitive.</strong> They should not be kept once the transcript is done unless the clinic has a clear and reasonable purpose.</li>
+          <li><strong>Do a privacy impact assessment first.</strong> Update it when the tool or the vendor's policies change.</li>
+          <li><strong>Look closely at secondary uses.</strong> Find out whether recordings or "de-identified" data are used for anything else, such as training a model.</li>
+          <li><strong>"HIPAA compliant" does not answer the question.</strong> HIPAA is an American law. For a private clinic here, the vendor needs to help you meet PIPA.</li>
+        </ul>
+
+        <h2>What your regulatory college may add</h2>
+        <!-- TODO owner: cpsbc.ca was read only as search excerpts. Open the PDF and confirm the version date (April 1, 2026) and the three points below before merging. -->
+        <p>For physicians, the College of Physicians and Surgeons of BC has a professional guideline, <a href="https://www.cpsbc.ca/files/pdf/CPSBC-PG-Artificial-Intelligence.pdf" rel="noopener">Ethical Principles for Artificial Intelligence in Medicine</a>, last revised in April 2026. It says to get informed consent before using an AI scribe, and it holds the physician accountable for reviewing the note and for any errors in it. If the software stores audio, the College's standard on recording patients also applies. The College does not endorse any particular product.</p>
+        <p>Doctors of BC also has <a href="https://www.doctorsofbc.ca/advice-support/doctors-technology-office/ai-scribe-technologies/practical-considerations-using-ai-scribes" rel="noopener">practical advice on AI scribes</a> for its members, along with a consent toolkit. Dentists, physiotherapists, chiropractors, massage therapists, naturopaths, optometrists and psychologists should check with their own college. Don't assume the physician guideline covers you, or that no published position means no rules.</p>
+
+        <h2>Ten questions to ask an AI scribe vendor</h2>
+        <p>Ask for answers in writing, and check them against the contract and privacy policy. Keep a dated copy of everything with your privacy impact assessment.</p>
+        <ol>
+          <li>Is the audio stored at all? If so, where, and when is it deleted?</li>
+          <li>How long are transcripts and draft notes kept, and can we set a shorter period?</li>
+          <li>Is any patient information, including de-identified information, used to train or improve a model?</li>
+          <li>Which other companies process the data, and in which countries?</li>
+          <li>Can your staff open our recordings or transcripts, and is that access logged?</li>
+          <li>Can we require multi-factor authentication and manage every account from one place?</li>
+          <li>How does the note get into our EMR: a direct connection, a browser extension, or copy and paste?</li>
+          <li>Will you tell us before a new feature changes how patient data is handled, and can we refuse it?</li>
+          <li>How quickly will you tell us about a breach, and what will you give us?</li>
+          <li>If we cancel, how do we get our data out, and how do you confirm the rest is deleted?</li>
+        </ol>
+        <p>Be careful with free trials. A clinician can sign up in minutes with a personal email address and record a real patient the same afternoon, before anyone has read the terms. Test with made-up conversations between staff until the review is finished.</p>
+
+        <h2>Setting it up on clinic devices</h2>
+        <p>A good product can still be set up badly. These are the parts your clinic, or your IT provider, controls.</p>
+
+        <h3>Accounts</h3>
+        <p>Give each clinician a named account on a clinic email address, with multi-factor authentication. A shared login makes it hard to show who recorded which visit. Add the scribe to your joining and leaving checklist, including for <a href="/blog/locum-relief-staff-access-bc-clinics">locums and relief staff</a>, who may arrive with a scribe of their own that your clinic has never reviewed.</p>
+
+        <h3>Phones and tablets</h3>
+        <p>Many scribes run on a phone, often the clinician's own. Check whether the app keeps audio on the phone when the Wi-Fi drops, whether phone backups copy it to a personal cloud account, and whether previews appear on the lock screen. A clinic-owned device used only for this is simpler to control. If personal phones are allowed, cover them in your <a href="/blog/byod-policy-clinic-law-firm-bc">BYOD policy</a>.</p>
+
+        <h3>Browser extensions</h3>
+        <p>Some scribes add a browser extension that types into the EMR for you. To do that, it may need permission to read the pages you have open, including the chart. Allow only the approved extension, install it from a central list, and block staff from adding others. Ask your EMR vendor whether it supports the connection, so an update on either side doesn't leave you without notes on a Monday morning.</p>
+
+        <h3>Microphones and Wi-Fi</h3>
+        <p>Poor audio makes poor notes. Test in the actual exam room, with the door closed, the fan running and two people talking. Check the Wi-Fi signal where the device will sit. Then make sure the microphone can't pick up the front desk or the next room, because those people haven't agreed to anything.</p>
+
+        <h3>Video visits</h3>
+        <p>Your video platform may have its own AI notes feature, separate from the scribe you chose. Decide on one and switch the other off for the whole clinic. Our guide to <a href="/blog/virtual-care-video-security-bc-clinics">securing virtual care</a> covers the other meeting settings.</p>
+
+        <h2>Making consent work at a busy front desk</h2>
+        <p>Consent is easier when everybody uses the same words. Here is a starting point to adapt with your college or association:</p>
+        <blockquote>
+          <p>"I'd like to use a tool that listens to our visit and drafts my notes, so I can pay attention to you and not the keyboard. I check and correct the note before it goes in your chart. The recording is [deleted after the note is written]. It's fine to say no, and your care will be the same. Is that okay with you?"</p>
+        </blockquote>
+        <p>Replace the part in brackets with what your vendor has confirmed. Then decide how the clinic will handle the details:</p>
+        <ul>
+          <li><strong>Where the answer is recorded.</strong> A consistent line or field in the EMR lets the next clinician see it.</li>
+          <li><strong>Who else is in the room.</strong> A parent, partner, interpreter or student will be recorded too. Tell them and ask.</li>
+          <li><strong>How to pause.</strong> Everyone should know how to stop the recording if the conversation turns to something the patient wants left out.</li>
+          <li><strong>What happens after a no.</strong> The clinician writes the note the usual way, with no fuss.</li>
+          <li><strong>When to ask again.</strong> If the tool starts doing something new, such as suggesting a diagnosis, the earlier yes may not cover it.</li>
+        </ul>
+        <p>A poster or a line on the intake form helps people know what to expect, but it does not replace asking.</p>
+
+        <h2>Check the note before it is signed</h2>
+        <p>AI scribes can mishear, leave things out or add something that was never said, and the result still reads well. Build the review into the appointment, while the visit is fresh. Pay particular attention to:</p>
+        <ul>
+          <li>medication names, doses and allergies</li>
+          <li>left and right</li>
+          <li>"no" and "not", as in symptoms the patient denied</li>
+          <li>who said what, when a family member was speaking</li>
+          <li>exam findings that nobody said out loud</li>
+          <li>follow-up dates and referrals</li>
+        </ul>
+        <p>Keep a short list of mistakes during the first month. If the same kind keeps appearing, report it to the vendor and decide whether the tool is right for that type of visit.</p>
+
+        <h2>Decide what you keep and what you delete</h2>
+        <p>The signed note belongs in the patient's record and follows your normal retention rules. The audio, transcript and drafts need their own decision. Write down how long each is kept and who checks that deletion actually happens. Don't rely on the default setting, which may be "keep until the user deletes it".</p>
+        <p>Colleges do not all say whether a transcript forms part of the record, so ask yours before choosing a deletion period. Also ask what to do with existing recordings when a patient withdraws consent or has made a request or complaint about that visit. In those cases, pause deletion until you have advice.</p>
+        <p>Your note also needs to survive without the scribe. Confirm that finished notes are saved in the EMR and included in <a href="/blog/emr-backup-best-practices-bc-clinics">your EMR backup</a>, and not only in the vendor's app.</p>
+
+        <h2>A sensible four-week trial</h2>
+        <ol>
+          <li><strong>Week 1: review.</strong> Find out who already uses a scribe. Pick one product, get the vendor's answers and complete the privacy impact assessment.</li>
+          <li><strong>Week 2: set up.</strong> Create named accounts, set retention, lock down extensions and test with pretend visits.</li>
+          <li><strong>Week 3: start small.</strong> One or two clinicians use it for routine visits, with consent recorded each time.</li>
+          <li><strong>Week 4: decide.</strong> Look at the errors, the time saved, the patients who declined and whether recordings were deleted on schedule. Then expand, adjust or stop.</li>
+        </ol>
+        <p>Put a review in the calendar for six months later, because these products change quickly.</p>
+
+        <h2>If something goes wrong</h2>
+        <p>Likely problems include a recording left running into the next appointment, a note filed in the wrong chart, a lost phone, or a clinician using an unapproved app. Ask staff to report these the same day. Stop the recording or lock the account, write down what happened and which patients are affected, and keep the evidence before deleting anything. Our guide to <a href="/blog/clinic-cyber-incident-response-bc">incident response for BC clinics</a> covers the next steps, including who may need to be told.</p>
+
+        <h2>Where Clearpine fits in</h2>
+        <p>Clearpine Technologies is an Abbotsford-based managed IT provider working with clinics across the Lower Mainland and Fraser Valley. We can help with the technical side of a scribe: accounts and multi-factor authentication, phones and tablets, browser controls, exam-room Wi-Fi and backups. We don't write clinical policy or give legal advice. Read more about our <a href="/industries/medical-clinics">IT support for medical clinics</a>, <a href="/industries/allied-health">allied health practices</a> and <a href="/industries/counselling">counselling practices</a>.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Questions</span>
+        <h2>Common questions about AI scribes in BC clinics</h2>
+      </div>
+      <div class="post-content">
+        <h3>Do patients have to consent to an AI scribe in BC?</h3>
+        <p>Yes, plan on asking every patient before you record. Guidance from BC's privacy commissioner says private healthcare organizations should get express consent, spoken or written, and recommends noting the decision in the patient's file. The patient can say no or change their mind without it affecting their care.</p>
+        <h3>Is a HIPAA-compliant AI scribe good enough for a BC clinic?</h3>
+        <p>Not on its own. HIPAA is an American law. Private clinics in BC are generally covered by PIPA, so ask the vendor how it handles consent, storage, retention, secondary uses and breaches in a way that lets your clinic meet PIPA.</p>
+        <h3>Should we keep the audio recording of the visit?</h3>
+        <p>Usually not for long. The BC privacy commissioner's guidance says voice recordings should not be kept after transcription unless the clinic has a clear and reasonable purpose. Check what your regulatory college expects, especially if there is an open request or complaint about the visit.</p>
+        <h3>Can a clinician use an AI scribe on a personal phone?</h3>
+        <p>Only if the clinic has approved it and knows where the audio goes. Check whether the app stores recordings on the phone, whether backups copy them to a personal cloud account, and how access is removed when the person leaves. A clinic-owned device is easier to control.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="cta">
+        <h2>Thinking about an AI scribe?</h2>
+        <p>Book a free IT assessment, on site within 300 km of Abbotsford or remotely. We will look at your accounts, devices, Wi-Fi and backups and tell you what to fix first.</p>
+        <div class="cta-actions">
+          <a class="btn btn-light" href="/free-it-assessment">Book a free IT assessment</a>
+          <a class="btn btn-light" href="tel:+12362583060">Call (236) 258-3060</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4>Clearpine Technologies</h4>
+        <p>Managed IT, cybersecurity and infrastructure deployment for Canadian clinics and public sector. Abbotsford, British Columbia.</p>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="/services#managed-it">Managed IT support</a></li>
+          <li><a href="/managed-it-services">Managed IT services</a></li>
+          <li><a href="/business-it-support">Business IT support</a></li>
+          <li><a href="/free-it-assessment">Free IT assessment</a></li>
+          <li><a href="/services#cybersecurity">Cybersecurity</a></li>
+          <li><a href="/services#deployment">Hardware deployment</a></li>
+          <li><a href="/services#project-management">Project management</a></li>
+          <li><a href="/services#additional">Additional services</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="/industries">Industries</a></li>
+          <li><a href="/projects">Case studies</a></li>
+          <li><a href="/capabilities">Capabilities statement</a></li>
+          <li><a href="/about">About us</a></li>
+          <li><a href="/blog/">Insights</a></li>
+          <li><a href="/contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+12362583060">(236) 258-3060</a></li>
+          <li><a href="mailto:info@clearpinetech.ca">info@clearpinetech.ca</a></li>
+          <li>Abbotsford, BC, Canada &middot; <a href="https://maps.app.goo.gl/QUKnd2QTRrVnYjWF9" rel="noopener">Google Maps</a></li>
+          <li><a href="https://g.page/r/CSSKcdn393goEBM/review" rel="noopener">Leave us a Google review</a></li>
+          <li>Serving the Fraser Valley,<br>Lower Mainland &amp; Canada-wide</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span data-year>2027</span> Clearpine Technologies Inc. All rights reserved.</span>
+      <span>Corporation number 1818348-1 &middot; BC registration A0143401</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

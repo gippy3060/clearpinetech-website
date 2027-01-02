@@ -1035,3 +1035,19 @@ Separate from the business/MSP SEO work. Scope: `/home-support/` URLs only.
 ### Next steps
 1. **March 14, 2027:** switch to summer hours (US Pacific 8–8, US Mountain 9–9, US Central 10–10, Eastern 11–11, Atlantic 12 pm – 12 am; Alberta, Saskatchewan and Manitoba unchanged). Switch back on November 7, 2027.
 2. The routine's stored instructions still list the old equivalents; the owner should update them.
+
+## 2027-01-01
+- Priority items 1–6 are on `main` and no home-support PRs are open. Took the iCloud idea from the 12-31 list. The iPhone page has one short FAQ on it; no page covered the full answer.
+- Added `/blog/icloud-storage-full` ("iCloud Storage Full: Real Message or Scam? What to Do", BlogPosting + Breadcrumb JSON-LD). Covers checking in Settings, signs of a fake, what to do after clicking or paying, what stops when iCloud is full, the risk of deleting synced photos, and five ways to make room.
+- Sources: search summaries of Apple's "Manage your iCloud storage" (108922), iCloud backups guide and scam guidance (102568), and April 2026 Malwarebytes coverage of the scam. support.apple.com is blocked in this session, so no Apple page was opened and no step was checked on a live iPhone. The small-versions warning, email clean-up steps and 30-day Recently Deleted figure are general knowledge (the last is already on the iPhone page).
+- Brand notice (Apple) at top and bottom, never-call-first statement, $100 CAD, no charge if not fixed, US price and phone notes, standard winter hours.
+- Linked from the iPhone page, the new-iPhone post, the Gmail storage post, the email-help page and the blog index (list and JSON-LD). Added to `sitemap.xml`; bumped lastmod for those five pages.
+- The Gmail and Bluetooth posts had missed the 12-31 winter-hours pass; both now have the standard wording.
+- Target keywords (CA + US): iCloud storage full scam, is the iCloud storage full message real, iCloud storage full what to do, iCloud full email scam, free up iCloud storage without losing photos.
+- `scripts/seo_audit.py`: 0 errors. No new owner TODOs.
+
+### Next steps
+1. Blog ideas: "Yahoo Mail not working", "Why won't my computer turn on?" (safe checks first; many causes need a local shop).
+2. Link the new computer setup page from the Mac, ASUS, Acer and Surface pages.
+3. Leave the iPhone and printer-offline post titles alone until late January 2027.
+4. March 14, 2027: switch the hours wording to summer (figures in the 12-31 owner-decision entry).

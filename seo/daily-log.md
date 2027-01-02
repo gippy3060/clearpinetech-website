@@ -733,3 +733,13 @@
 - Sources: Law Society of BC AI page; news and law-firm summaries of Zhang v. Chen, 2024 BCSC 285; BC Provincial Court and Employment Standards Tribunal AI pages; OpenAI and Microsoft data-protection pages. **Read only as search excerpts, not opened: lawsociety.bc.ca, canlii.org and learn.microsoft.com were tested and are blocked by this session's network settings; the others were not tried.**
 - TODO owner (in the page): confirm the Law Society summary, the Zhang v. Chen outcome, the OpenAI and Microsoft terms and the two court and tribunal links before merging.
 - Next steps: a companion post on AI scribes for BC clinics under PIPA (ideally once oipc.bc.ca can be opened); BC College of Oral Health Professionals record rules for `/industries/dental`; the TODO in `/blog/chiropractic-billing-portal-security-bc` that names former colleges.
+
+## 2027-01-02
+- Audit: 0 errors at start (166 pages, 122 warnings); 0 errors at end (167 pages, 121 warnings).
+- Checked the log and open PRs first (REST). No PRs were open.
+- New blog post `/blog/ai-scribe-privacy-bc-clinics` (about 1,850 words plus FAQs, BlogPosting + Breadcrumb + FAQPage JSON-LD): "Can a BC clinic use an AI scribe?" Covers the privacy commissioner's guidance, the physicians' college guideline, ten vendor questions, device and browser setup, a sample consent script, note review, retention and a four-week trial. This is the companion to the 2027-01-01 law-firm post and fills the gap listed since 2026-12-30.
+- Internal links: `/industries/medical-clinics`, `/industries/counselling` and `/blog/virtual-care-video-security-bc-clinics` link to the post. Sitemap lastmod bumped for the three pages and the blog index, dateModified for the virtual care post.
+- Target keywords: AI scribe BC, AI scribe PIPA, AI scribe patient consent BC, AI medical scribe privacy clinic, AI scribe vendor questions, CPSBC AI scribe.
+- Sources: OIPC guidance document 3082 and infographic 3139; CPSBC "Ethical Principles for Artificial Intelligence in Medicine"; Doctors of BC pages on AI scribes; CMPA FAQ; law-firm summaries (Aird & Berlis, BLG). **Read only as search excerpts, not opened: oipc.bc.ca was tested and is blocked by this session's network settings; the others were not tried.**
+- TODO owner (in the page): open the linked OIPC and CPSBC documents and confirm the summaries before merging.
+- Next steps: BC College of Oral Health Professionals record rules for `/industries/dental`; the TODO in `/blog/chiropractic-billing-portal-security-bc` that names former colleges; a location page improvement, since recent runs have all been industry pages and posts.

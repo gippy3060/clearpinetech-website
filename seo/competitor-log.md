@@ -109,3 +109,66 @@ Added five owner-requested keyword groups to `seo/keyword-map.md` (section 4): B
 **Owner:** claim or create listings on Clutch, BBB and Yellow Pages, and ask clients for reviews. These sites own the "best MSP" results.
 
 **Limits:** Clutch could not be opened directly (blocked by the session's network settings), so whether Clearpine has a listing there is unconfirmed.
+
+## 2026-12-30
+
+**Phrases checked (standard web search):** best MSP Lower Mainland; small business IT support Abbotsford / Surrey / Langley; business IT support Vancouver / Burnaby pricing; IT support Burnaby; and our own name.
+
+**Findings**
+- Clutch and BBB listings still fill most results for "best MSP" and Burnaby phrases. Clearpine did not appear in any sampled result, including the search for our own name. This is a sampled search tool, not Google rank data.
+- Burnaby names not yet in the keyword map: Core IT, Adaptive, OnPoint ONE, Rent-A-Nerd, Genieall. Smartt has a Burnaby page and advertises a 24/7 helpdesk. WildFrog Systems (Chilliwack to Langley) is new on the Fraser Valley side.
+- Hexafusion's pricing guide puts Metro Vancouver at about $70 to $200 per user per month (from a search summary). Our $95 is inside that range.
+
+**Changes in this run**
+- `/locations/burnaby`: new title, description, H1 and intro; new sections on small business IT support and comparing Burnaby MSPs; price examples for 6 and 15 users; two FAQs, also in the schema. Uses only prices and response targets the owner already confirmed. No "best" claim about Clearpine.
+- `/business-it-support`: link to the Burnaby page.
+
+**Next:** `/locations/vancouver`, then New Westminster and North Vancouver.
+
+**Owner:** claim or create listings on Clutch, BBB and Yellow Pages, and ask clients for reviews.
+
+**Limits:** competitor sites could not be opened (blocked by the session's network settings), so competitor details come from search summaries.
+
+## 2026-12-31
+
+**Phrases checked (standard web search):** best MSP Lower Mainland; best managed IT provider Vancouver small business; small business IT support Vancouver / Abbotsford / Surrey / Langley; business IT support Vancouver pricing; and our own name.
+
+**Findings**
+- Clutch, DesignRush, The Manifest, GoodFirms and BBB listings fill most "best" results. Clearpine did not appear in any sampled result, including the search for our own name. This is a sampled search tool, not Google rank data.
+- Vancouver names not yet in the keyword map: Dyrand Systems, Neish Networks, Purplo Consulting (small-business focus), ITBCPRO Solutions (Burnaby), NYRO Dynamics, CyberITEX (sells single support sessions, $79 per 30 minutes, self-reported).
+- Hexafusion publishes small-business plans by endpoint count ($599 a month for 5 to 7, from a search summary).
+- The Vancouver page led with clinics and law firms and had no section for other small businesses.
+
+**Changes in this run**
+- `/locations/vancouver`: new title, description, H1 and intro; new sections on small business IT support and choosing between a downtown and a remote-first MSP; price examples for 10 and 25 users; two FAQs, also in the schema. Uses only prices and response targets the owner already confirmed. No "best" claim about Clearpine.
+- `/business-it-support`: link to the Vancouver page.
+- The 2026-12-30 Burnaby work was not merged, so it is included in this branch.
+
+**Next:** `/locations/new-westminster`, then `/locations/north-vancouver`.
+
+**Owner:** merge this branch, and say whether this routine may open a pull request each day. Claim or create listings on Clutch, BBB and Yellow Pages, and ask clients for reviews.
+
+**Limits:** competitor details come from search summaries. The one competitor site tried (hexafusion.com) was blocked by the session's network settings.
+
+## 2027-01-01
+
+**Phrases checked (standard web search):** best MSP Lower Mainland; small business IT support Fraser Valley / Abbotsford / Langley / Surrey; business IT support Vancouver / Lower Mainland pricing; IT support New Westminster; IT support Maple Ridge / Pitt Meadows; and our own name, "Clearpine Technologies Abbotsford managed IT".
+
+**Findings**
+- Clutch and BBB listings still fill most "best MSP" results. Clearpine did not appear in any sampled result, including the search for our own name. This is a sampled search tool, not Google rank data.
+- Hexafusion has three separate pages each for New Westminster and Maple Ridge (IT support, managed IT, IT services). Its New Westminster page advertises a 15-minute first response in business hours.
+- New Westminster results also show NetDigix, ITBCPRO Solutions, Runabout Technology Services and DTM Systems (Clutch). Maple Ridge results show 2Tech Computing, Multitrends ITnet (Pitt Meadows) and Cloud9.
+- WildFrog Systems (Chilliwack, Abbotsford, Langley) appears through its Abbotsford chamber listing, and Integrity Tech through its Langley chamber listing.
+- All competitor details are self-reported or from directories, read as search excerpts only.
+
+**Changes in this run**
+- `/locations/new-westminster`: new title, description, H1 and intro; new small business IT support and choosing-an-MSP sections; worked prices, owner-confirmed response targets, and two FAQs (page and JSON-LD).
+- `/business-it-support`: link to the New Westminster page.
+- Carries the unmerged 2026-12-30 and 2026-12-31 Burnaby and Vancouver work from `claude/kind-cray-p45tyr`.
+- No new prices, response times or "best" claims.
+
+**Owner decisions needed**
+1. Merge this branch, and decide whether this routine may open a pull request each day.
+2. List Clearpine on Clutch and the Abbotsford and Langley chamber directories, and ask clients for reviews.
+
+**Next:** `/locations/north-vancouver`, then `/locations/maple-ridge`.
